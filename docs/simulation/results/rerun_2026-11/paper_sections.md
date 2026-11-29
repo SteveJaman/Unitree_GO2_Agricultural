@@ -129,7 +129,9 @@ Figure: `cluttered/foot_clearance.png`.
 - Foot strikes on step-over items: 2.0 vs 0.7 per trial (Welch p = 0.11).
 
 In W2 every height-aware mode cleared 84–91 % of passes. The hose alone gives each
-trial at least four passes.
+trial at least four passes. W2 has no baseline (fixed-gait) mode, so these numbers show
+that the gait works in the aisle, not that it is better than a fixed gait there. The
+comparison rests on W1 alone.
 
 **Caveats.**
 - The legs are kinematic: a foot that "clears" by 3 cm in simulation has not been
@@ -270,7 +272,16 @@ The pipeline faults behind the second and third causes:
 3. **No recovery from lethal cost under the robot.** When an AVOID disc arrives while
    the robot is beside the object, Nav2 refuses every plan ("Starting point in lethal
    space": 3.0 per trial with the VLM, 4.6 with the oracle, 0 with height only) and the
-   leg times out.
+   leg times out. This is the smaller cause. The stalls inspected end in "No valid path",
+   because the discs had closed the aisle ahead of the robot. Recovery alone would not
+   have saved those legs; the disc shape (fault 1) is the main fix.
+
+The P3 count (VLM 7/10) is wider than the VLM's own errors. P3 counts a trial when any
+true STEP_OVER object on the route carried an AVOID while a leg was lost. By where the
+robot stopped, the VLM's error closed the aisle in 4 of 10 trials (the power strip). The
+other 3 stalled between correctly labelled discs, as the oracle did. Likewise, the
+oracle's "perfect labels" are perfect on real objects only: 6 of its 13 lost legs involve
+discs on YOLO false-positive tracks.
 
 The VLM mode also aborted more often in W1 (5.0 Nav2 collision aborts per trial vs 0.5)
 and walked less (13.5 m vs 19.4 m). In W1 those losses come from the VLM's labels,
@@ -333,9 +344,12 @@ Not part of this campaign. To write this section from what was actually done:
 3. **Make the oracle label only tracks that match a true object**, so stray YOLO tracks
    are not labelled.
 4. **Constrain the VLM's output** to the three labels (structured or JSON output, or
-   logit-restricted decoding), then report accuracy again.
+   logit-restricted decoding), then report accuracy again. This removes the 16–33 %
+   out-of-format replies, but answers in the format were still only 54–61 % correct, so
+   accuracy needs its own fix (a better prompt or model, or a few labelled examples).
 5. **Run a second, pre-registered aisle** with protected objects 0.3 m off the bench, so
-   P1 can differ between modes.
+   P1 can differ between modes. First confirm in a smoke trial that the height-only mode
+   actually touches the plants in that layout; otherwise P1 has the same floor effect.
 6. **Run a `traversability_nobackstop` ablation** so 5.3 can make a causal claim.
 7. **Record one real-robot rosbag** with camera, costmap and gait together for 5.5.
 
@@ -345,7 +359,9 @@ Not part of this campaign. To write this section from what was actually done:
   seed (2001) and settings as the counted trials. Per-mode clips are in the same folders.
   - **Top view:** `~/trav_results/video_top/side_by_side.mp4`. The camera follows the
     robot from behind and 1.5 m above, like a third-person game camera, so the aisle and
-    the objects about 3 m ahead are in view. Best for presentations.
+    the objects about 3 m ahead are in view. Best for presentations. These filmed trials
+    are not counted. Outcomes: height only 3/3 legs; VLM 1/3; true labels 1/3. They show
+    the same failure as the counted runs.
   - **Side view:** `~/trav_results/video/side_by_side.mp4`. The camera is beside the
     robot at leg height, to show the feet over the objects.
 - **Video stills:** [`video/`](video/) (side) and [`video_top/`](video_top/) (top).
