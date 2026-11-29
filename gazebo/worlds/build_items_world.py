@@ -53,7 +53,7 @@ ITEMS = [
     ("cabinet_1", "file_cabinet", "model:file_cabinet_small", 6.0, 2.6, 0, (0.61, 0.75, 0.65), {"origin": (0.045, 0.015)}),
     ("trash_bin_1", "trash_bin", "model:trash_bin", 8.2, 1.8, 0, (0.24, 0.24, 0.30), {"origin": (0.0, 0.0)}),
     ("backpack_1", "backpack", "scan:Jansport_School_Backpack_Blue_Streak", 5.6, 1.5, 120, (0.358, 0.369, 0.44), {}),
-    ("toolbox_1", "toolbox", "mesh:Toolbox/meshes/Toolbox.dae", 6.8, -1.7, 20, (0.51, 0.218, 0.299), {"scale": 0.01}),
+    ("toolbox_1", "toolbox", "mesh:Toolbox/meshes/Toolbox.dae", 6.8, -1.7, 20, (0.51, 0.218, 0.299), {}),  # Toolbox.dae declares centimetres; gz converts
     ("side_table_1", "side_table", "model:side_table_1", 9.0, -2.6, 0, (0.45, 0.45, 0.64), {"origin": (-0.005, 0.045)}),
 ]
 

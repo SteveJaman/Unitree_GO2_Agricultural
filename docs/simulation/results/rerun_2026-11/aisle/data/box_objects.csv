@@ -1,0 +1,13 @@
+object,class,true_h,true_band,seen_in_trials,mean_est_h,mean_err_xy,band_correct,mean_points
+hose_1,hose,0.035,step_over,26/30,0.046,0.167,26/26,52.1
+lettuce_1,lettuce,0.108,step_over,30/30,0.135,0.128,4/30,32.6
+bottle_1,bottle,0.208,caution,30/30,0.184,0.23,30/30,15.8
+cable_coil_1,cable,0.061,step_over,30/30,0.059,0.028,30/30,21.6
+seedling_tray_1,seedling_tray,0.07,step_over,29/30,0.12,0.183,10/29,18.7
+power_strip_1,power_strip,0.04,step_over,26/30,0.043,0.031,26/26,7.6
+toolbox_1,toolbox,0.299,blocked,30/30,0.307,0.15,28/30,105.4
+laptop_1,laptop,0.06,step_over,29/30,0.1,0.147,23/29,22.4
+puddle_1,puddle,0.003,step_over,0/30,,,,
+saucer_1,plant_saucer,0.046,step_over,27/30,0.049,0.077,27/27,25.5
+spinach_1,spinach,0.12,step_over,23/30,0.144,0.18,0/23,36.1
+bucket_1,bucket,0.3,blocked,24/30,0.303,0.107,24/24,50.4

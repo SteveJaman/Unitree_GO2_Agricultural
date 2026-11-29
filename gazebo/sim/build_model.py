@@ -413,10 +413,17 @@ def build(go2_root, d1_root, mesh_root, out_dir, mount, stand, sensor_from_base=
 </sensor></gazebo>""")
 
     if os.environ.get("SIM_CHASE", "0") == "1":
-        # A camera that travels beside the robot, for videos of the legs. Frames go to /tmp/chase.
+        # A camera that travels with the robot, for videos. Frames go to /tmp/chase.
+        #   SIM_CHASE_VIEW=side (default): beside the robot at leg height, for the feet.
+        #   SIM_CHASE_VIEW=top: behind and above, looking down over the robot's back
+        #   (third-person game view), for the route and the objects ahead.
         add_link(robot, "sim_chase")
-        add_fixed(robot, "sim_chase_joint", "base", "sim_chase",
-                  [0.0, -1.5, 0.12], [0.0, 0.0, math.pi / 2])
+        if os.environ.get("SIM_CHASE_VIEW", "side") == "top":
+            add_fixed(robot, "sim_chase_joint", "base", "sim_chase",
+                      [-1.8, 0.0, 1.5], [0.0, 0.6, 0.0])   # sees ~3 m of floor ahead of the robot
+        else:
+            add_fixed(robot, "sim_chase_joint", "base", "sim_chase",
+                      [0.0, -1.5, 0.12], [0.0, 0.0, math.pi / 2])
         gz(robot, """<gazebo reference="sim_chase"><sensor name="chase_camera" type="camera">
   <topic>/chase/image</topic><update_rate>12</update_rate><always_on>1</always_on>
   <camera><horizontal_fov>1.05</horizontal_fov><image><width>960</width><height>540</height><format>R8G8B8</format></image>

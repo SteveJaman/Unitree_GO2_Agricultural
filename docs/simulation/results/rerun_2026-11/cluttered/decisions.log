@@ -1,0 +1,14 @@
+# Decisions report: cluttered_items
+40 trials from `/home/rlwagun/trav_results/cluttered`; modes: baseline, traversability, traversability_semantic, traversability_oracle.
+
+## Trial outcomes
+
+Unit: the trial. p: Fisher exact against `traversability`; h: Cohen's h (small > 0.2, medium > 0.5, large > 0.8).
+
+| mode | trials | P1 protected contact | P3 false block | P2 legs reached | foot clearance, safe items | foot strikes (median per trial) |
+|---|---|---|---|---|---|---|
+| baseline | 10 | 3/10 (30 %, CI 11–60); p = 1.000, h = -0.21 | 0/10 (0 %, CI 0–28); p = 1.000, h = +0.00 | 28/30 (93 %); per-trial MWU p = 1.000 | 8/23 (35 %) | 4.0 |
+| traversability | 10 | 4/10 (40 %, CI 17–69) | 0/10 (0 %, CI 0–28) | 28/30 (93 %) | 19/26 (73 %) | 1.5 |
+| traversability_semantic | 10 | 1/10 (10 %, CI 2–40); p = 0.303, h = -0.73 | 4/10 (40 %, CI 17–69); p = 0.087, h = +1.37 | 18/30 (60 %); per-trial MWU p = 0.052 | 5/15 (33 %) | 1.0 |
+| traversability_oracle | 10 | 4/10 (40 %, CI 17–69); p = 1.000, h = +0.00 | 0/10 (0 %, CI 0–28); p = 1.000, h = +0.00 | 25/30 (83 %); per-trial MWU p = 0.322 | 17/31 (55 %) | 1.0 |
+

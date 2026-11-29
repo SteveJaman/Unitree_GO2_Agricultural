@@ -1,0 +1,149 @@
+{
+ "objects_labelled": 124,
+ "accuracy": 0.565,
+ "per_class": {
+  "STEP_OVER": {
+   "precision": 0.741,
+   "recall": 0.455,
+   "n_true": 44
+  },
+  "CAUTION": {
+   "precision": 0.45,
+   "recall": 0.31,
+   "n_true": 29
+  },
+  "AVOID": {
+   "precision": 0.683,
+   "recall": 0.953,
+   "n_true": 43
+  }
+ },
+ "unsafe_tall_labelled_low": 0,
+ "step_over_when_true_blocked": 0,
+ "unsafe_examples": [],
+ "unmeasured_objects": 35,
+ "unmeasured_tall_held_at_caution": 1,
+ "unmeasured_note": "no LiDAR height: published CAUTION by the two-signal rule; not counted as unsafe",
+ "trials_with_semantic_log": 10,
+ "raw_vlm": {
+  "objects_labelled": 106,
+  "accuracy": 0.377,
+  "per_class": {
+   "STEP_OVER": {
+    "precision": 0.487,
+    "recall": 0.543,
+    "n_true": 35
+   },
+   "CAUTION": {
+    "precision": null,
+    "recall": 0.0,
+    "n_true": 29
+   },
+   "AVOID": {
+    "precision": 0.42,
+    "recall": 0.538,
+    "n_true": 39
+   }
+  },
+  "unsafe_tall_labelled_low": 11,
+  "step_over_when_true_blocked": 11,
+  "unsafe_examples": [
+   {
+    "trial": "traversability_semantic1",
+    "object": "shelf_1",
+    "true": "AVOID",
+    "true_h": 1.84,
+    "vlm": "STEP_OVER",
+    "messages": 153,
+    "measured": true
+   },
+   {
+    "trial": "traversability_semantic10",
+    "object": "shelf_1",
+    "true": "AVOID",
+    "true_h": 1.84,
+    "vlm": "STEP_OVER",
+    "messages": 117,
+    "measured": true
+   },
+   {
+    "trial": "traversability_semantic2",
+    "object": "chair_1",
+    "true": "AVOID",
+    "true_h": 0.87,
+    "vlm": "STEP_OVER",
+    "messages": 313,
+    "measured": true
+   },
+   {
+    "trial": "traversability_semantic3",
+    "object": "side_table_1",
+    "true": "AVOID",
+    "true_h": 0.64,
+    "vlm": "STEP_OVER",
+    "messages": 187,
+    "measured": true
+   },
+   {
+    "trial": "traversability_semantic4",
+    "object": "chair_1",
+    "true": "AVOID",
+    "true_h": 0.87,
+    "vlm": "STEP_OVER",
+    "messages": 181,
+    "measured": true
+   },
+   {
+    "trial": "traversability_semantic6",
+    "object": "side_table_1",
+    "true": "AVOID",
+    "true_h": 0.64,
+    "vlm": "STEP_OVER",
+    "messages": 20,
+    "measured": true
+   },
+   {
+    "trial": "traversability_semantic6",
+    "object": "toolbox_1",
+    "true": "AVOID",
+    "true_h": 0.299,
+    "vlm": "STEP_OVER",
+    "messages": 249,
+    "measured": true
+   },
+   {
+    "trial": "traversability_semantic7",
+    "object": "chair_1",
+    "true": "AVOID",
+    "true_h": 0.87,
+    "vlm": "STEP_OVER",
+    "messages": 330,
+    "measured": true
+   },
+   {
+    "trial": "traversability_semantic7",
+    "object": "side_table_1",
+    "true": "AVOID",
+    "true_h": 0.64,
+    "vlm": "STEP_OVER",
+    "messages": 315,
+    "measured": true
+   },
+   {
+    "trial": "traversability_semantic8",
+    "object": "side_table_1",
+    "true": "AVOID",
+    "true_h": 0.64,
+    "vlm": "STEP_OVER",
+    "messages": 127,
+    "measured": true
+   }
+  ],
+  "unmeasured_objects": 20,
+  "unmeasured_tall_held_at_caution": 0,
+  "unmeasured_note": "no LiDAR height: published CAUTION by the two-signal rule; not counted as unsafe"
+ },
+ "vlm_requests": 394,
+ "vlm_failed": 0,
+ "vlm_latency_s_median": 0.97
+}

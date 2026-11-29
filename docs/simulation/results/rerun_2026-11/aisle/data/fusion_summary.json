@@ -1,0 +1,10 @@
+{
+ "box_observations": 304,
+ "mean_abs_height_err_m": 0.021,
+ "median_abs_height_err_m": 0.015,
+ "mean_xy_err_m": 0.13,
+ "band_correct": 228,
+ "gait_samples": 17294,
+ "gait_match_boxes": 0.12,
+ "gait_match_costmap": 0.227
+}

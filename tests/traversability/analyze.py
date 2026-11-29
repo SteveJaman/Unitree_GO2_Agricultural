@@ -33,10 +33,11 @@ BAND = {"step_over": "#0ca30c", "caution": "#fab219", "blocked": "#d03b3b"}
 GAIT_ORDER = ["NORMAL", "HIGH_STEP", "CAREFUL", "STOP"]
 GAIT_COLOR = {"NORMAL": "#c3c2b7", "HIGH_STEP": "#1baf7a", "CAREFUL": "#eda100", "STOP": "#6250d6"}
 # Modes in this order when present; main() keeps the ones the results contain.
-ALL_MODES = ["baseline", "traversability", "traversability_semantic", "traversability_mppi_stepover",
+ALL_MODES = ["baseline", "traversability", "traversability_semantic", "traversability_oracle", "traversability_mppi_stepover",
              "traversability_mppi", "traversability_nobackstop"]
 MODES = list(ALL_MODES)
 MODE_COLOR = {"baseline": BLUE, "traversability": ORANGE, "traversability_semantic": "#6250d6",
+              "traversability_oracle": "#1f8a8a",
               "traversability_mppi_stepover": "#1baf7a", "traversability_mppi": "#7a9a3a",
               "traversability_nobackstop": "#898781"}
 FOOT_HIGH, MARGIN = 0.12, 0.02
@@ -820,6 +821,10 @@ def main():
     res, out, world = sys.argv[1:4]
     os.makedirs(os.path.join(out, "data"), exist_ok=True)
     objects, walls = load_objects(world), load_walls(world)
+    # Plot and band-grid extent from the world's walls (cluttered_items: the original limits).
+    global XLIM, YLIM
+    XLIM = (min(w["x"] for w in walls) - 0.3, max(w["x"] for w in walls) + 0.3)
+    YLIM = (min(w["y"] for w in walls) - 0.3, max(w["y"] for w in walls) + 0.3)
     names = sorted(d for d in os.listdir(res) if os.path.exists(os.path.join(res, d, "legs.json")))
     trials = [load_trial(os.path.join(res, d)) for d in names]
     present = {t["mode"] for t in trials}
@@ -906,7 +911,9 @@ def main():
         f.write("\n### First contact with each object (trajectories.png)\n\n" + md_table(contacts))
         f.write("\n### Fused boxes per object (box_accuracy.png)\n\n" + md_table(obj_rows))
 
-    goals = [(5, 0, "goal 1"), (10, 0, "goal 2"), (0, 0, "start / goal 3")]
+    wg = json.load(open(world)).get("goals") if world.endswith(".json") else None
+    goals = ([(g[1], g[2], f"goal {k + 1}") for k, g in enumerate(wg)] if wg
+             else [(5, 0, "goal 1"), (10, 0, "goal 2"), (0, 0, "start / goal 3")])
     passes = [r for t in trials for r in foot_passes(t, [o for o in objects if object_band(o) != "blocked"])]
     write_csv(os.path.join(out, "data", "foot_passes.csv"), passes)
     sem_unsafe = {}

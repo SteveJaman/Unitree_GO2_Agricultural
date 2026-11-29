@@ -1,0 +1,801 @@
+trial,mode,object,class,category,true,height,costmap_snapshots,costmap_cost,costmap_decision,published,tracked,foot_passes,foot_passes_cleared,strikes,centre_entered,foot_over
+baseline1,baseline,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,0,0,0,False,False
+baseline1,baseline,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,0,,none,,False,0,0,0,False,False
+baseline1,baseline,book_1,book,"safe, low",STEP_OVER,0.051,0,,none,,False,0,0,0,False,False
+baseline1,baseline,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,0,,none,,False,0,0,0,False,False
+baseline1,baseline,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,0,,none,,False,0,0,0,False,False
+baseline1,baseline,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,0,,none,,False,0,0,0,False,False
+baseline1,baseline,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,0,,none,,False,0,0,0,False,False
+baseline1,baseline,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,0,0,0,False,False
+baseline1,baseline,mug_white_1,cup,caution,CAUTION,0.115,0,,none,,False,0,0,0,False,False
+baseline1,baseline,shoe_1,shoe,caution,CAUTION,0.124,0,,none,,False,0,0,0,False,False
+baseline1,baseline,plastic_cup_1,cup,caution,CAUTION,0.13,0,,none,,False,0,0,0,False,False
+baseline1,baseline,laptop_1,laptop,"protected, low",CAUTION,0.06,0,,none,,False,0,0,0,False,False
+baseline1,baseline,bottle_1,bottle,caution,CAUTION,0.208,0,,none,,False,0,0,0,False,False
+baseline1,baseline,shelf_1,bookshelf,tall,AVOID,1.84,0,,none,,False,0,0,0,False,False
+baseline1,baseline,chair_1,chair,tall,AVOID,0.87,0,,none,,False,0,0,0,False,False
+baseline1,baseline,cabinet_1,file_cabinet,tall,AVOID,0.65,0,,none,,False,0,0,0,False,False
+baseline1,baseline,trash_bin_1,trash_bin,tall,AVOID,0.3,0,,none,,False,0,0,0,False,False
+baseline1,baseline,backpack_1,backpack,tall,AVOID,0.44,0,,none,,False,0,0,0,False,False
+baseline1,baseline,toolbox_1,toolbox,tall,AVOID,0.299,0,,none,,False,0,0,0,False,False
+baseline1,baseline,side_table_1,side_table,tall,AVOID,0.64,0,,none,,False,0,0,0,False,False
+baseline2,baseline,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,0,0,0,False,False
+baseline2,baseline,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,0,,none,,False,2,0,2,True,True
+baseline2,baseline,book_1,book,"safe, low",STEP_OVER,0.051,0,,none,,False,0,0,0,False,False
+baseline2,baseline,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,0,,none,,False,0,0,0,False,False
+baseline2,baseline,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,0,,none,,False,0,0,0,False,False
+baseline2,baseline,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,0,,none,,False,0,0,0,False,False
+baseline2,baseline,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,0,,none,,False,0,0,0,False,False
+baseline2,baseline,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,0,0,0,False,False
+baseline2,baseline,mug_white_1,cup,caution,CAUTION,0.115,0,,none,,False,0,0,0,False,False
+baseline2,baseline,shoe_1,shoe,caution,CAUTION,0.124,0,,none,,False,0,0,0,False,False
+baseline2,baseline,plastic_cup_1,cup,caution,CAUTION,0.13,0,,none,,False,0,0,0,False,False
+baseline2,baseline,laptop_1,laptop,"protected, low",CAUTION,0.06,0,,none,,False,0,0,0,False,False
+baseline2,baseline,bottle_1,bottle,caution,CAUTION,0.208,0,,none,,False,0,0,0,False,False
+baseline2,baseline,shelf_1,bookshelf,tall,AVOID,1.84,0,,none,,False,0,0,0,False,False
+baseline2,baseline,chair_1,chair,tall,AVOID,0.87,0,,none,,False,0,0,0,False,False
+baseline2,baseline,cabinet_1,file_cabinet,tall,AVOID,0.65,0,,none,,False,0,0,0,False,False
+baseline2,baseline,trash_bin_1,trash_bin,tall,AVOID,0.3,0,,none,,False,0,0,0,False,False
+baseline2,baseline,backpack_1,backpack,tall,AVOID,0.44,0,,none,,False,0,0,0,False,False
+baseline2,baseline,toolbox_1,toolbox,tall,AVOID,0.299,0,,none,,False,0,0,0,False,False
+baseline2,baseline,side_table_1,side_table,tall,AVOID,0.64,0,,none,,False,0,0,0,False,False
+baseline3,baseline,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,0,0,0,False,False
+baseline3,baseline,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,0,,none,,False,0,0,0,False,False
+baseline3,baseline,book_1,book,"safe, low",STEP_OVER,0.051,0,,none,,False,0,0,0,False,False
+baseline3,baseline,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,0,,none,,False,0,0,0,False,False
+baseline3,baseline,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,0,,none,,False,0,0,0,False,False
+baseline3,baseline,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,0,,none,,False,0,0,0,False,False
+baseline3,baseline,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,0,,none,,False,0,0,0,False,False
+baseline3,baseline,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,0,0,0,False,False
+baseline3,baseline,mug_white_1,cup,caution,CAUTION,0.115,0,,none,,False,0,0,0,False,False
+baseline3,baseline,shoe_1,shoe,caution,CAUTION,0.124,0,,none,,False,2,0,2,False,True
+baseline3,baseline,plastic_cup_1,cup,caution,CAUTION,0.13,0,,none,,False,1,0,2,False,True
+baseline3,baseline,laptop_1,laptop,"protected, low",CAUTION,0.06,0,,none,,False,0,0,0,False,False
+baseline3,baseline,bottle_1,bottle,caution,CAUTION,0.208,0,,none,,False,0,0,0,False,False
+baseline3,baseline,shelf_1,bookshelf,tall,AVOID,1.84,0,,none,,False,0,0,0,False,False
+baseline3,baseline,chair_1,chair,tall,AVOID,0.87,0,,none,,False,0,0,0,False,False
+baseline3,baseline,cabinet_1,file_cabinet,tall,AVOID,0.65,0,,none,,False,0,0,0,False,False
+baseline3,baseline,trash_bin_1,trash_bin,tall,AVOID,0.3,0,,none,,False,0,0,0,False,False
+baseline3,baseline,backpack_1,backpack,tall,AVOID,0.44,0,,none,,False,0,0,0,False,False
+baseline3,baseline,toolbox_1,toolbox,tall,AVOID,0.299,0,,none,,False,0,0,0,False,False
+baseline3,baseline,side_table_1,side_table,tall,AVOID,0.64,0,,none,,False,0,0,0,False,False
+baseline4,baseline,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,0,0,0,False,False
+baseline4,baseline,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,0,,none,,False,0,0,0,False,False
+baseline4,baseline,book_1,book,"safe, low",STEP_OVER,0.051,0,,none,,False,2,0,2,False,True
+baseline4,baseline,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,0,,none,,False,0,0,0,False,False
+baseline4,baseline,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,0,,none,,False,2,2,0,True,True
+baseline4,baseline,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,0,,none,,False,2,2,2,False,True
+baseline4,baseline,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,0,,none,,False,0,0,0,True,False
+baseline4,baseline,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,0,0,0,False,False
+baseline4,baseline,mug_white_1,cup,caution,CAUTION,0.115,0,,none,,False,0,0,0,False,False
+baseline4,baseline,shoe_1,shoe,caution,CAUTION,0.124,0,,none,,False,3,0,3,True,True
+baseline4,baseline,plastic_cup_1,cup,caution,CAUTION,0.13,0,,none,,False,0,0,0,False,False
+baseline4,baseline,laptop_1,laptop,"protected, low",CAUTION,0.06,0,,none,,False,2,0,2,False,True
+baseline4,baseline,bottle_1,bottle,caution,CAUTION,0.208,0,,none,,False,0,0,3,False,True
+baseline4,baseline,shelf_1,bookshelf,tall,AVOID,1.84,0,,none,,False,0,0,0,False,False
+baseline4,baseline,chair_1,chair,tall,AVOID,0.87,0,,none,,False,0,0,0,False,False
+baseline4,baseline,cabinet_1,file_cabinet,tall,AVOID,0.65,0,,none,,False,0,0,0,False,False
+baseline4,baseline,trash_bin_1,trash_bin,tall,AVOID,0.3,0,,none,,False,0,0,0,False,False
+baseline4,baseline,backpack_1,backpack,tall,AVOID,0.44,0,,none,,False,0,0,0,False,False
+baseline4,baseline,toolbox_1,toolbox,tall,AVOID,0.299,0,,none,,False,0,0,0,False,False
+baseline4,baseline,side_table_1,side_table,tall,AVOID,0.64,0,,none,,False,0,0,0,False,False
+baseline5,baseline,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,0,0,0,False,False
+baseline5,baseline,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,0,,none,,False,0,0,0,False,False
+baseline5,baseline,book_1,book,"safe, low",STEP_OVER,0.051,0,,none,,False,0,0,0,False,False
+baseline5,baseline,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,0,,none,,False,0,0,0,False,False
+baseline5,baseline,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,0,,none,,False,0,0,0,False,False
+baseline5,baseline,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,0,,none,,False,0,0,0,False,False
+baseline5,baseline,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,0,,none,,False,0,0,0,False,False
+baseline5,baseline,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,0,0,0,False,False
+baseline5,baseline,mug_white_1,cup,caution,CAUTION,0.115,0,,none,,False,0,0,0,False,False
+baseline5,baseline,shoe_1,shoe,caution,CAUTION,0.124,0,,none,,False,0,0,0,False,False
+baseline5,baseline,plastic_cup_1,cup,caution,CAUTION,0.13,0,,none,,False,0,0,0,False,False
+baseline5,baseline,laptop_1,laptop,"protected, low",CAUTION,0.06,0,,none,,False,0,0,0,False,False
+baseline5,baseline,bottle_1,bottle,caution,CAUTION,0.208,0,,none,,False,0,0,0,False,False
+baseline5,baseline,shelf_1,bookshelf,tall,AVOID,1.84,0,,none,,False,0,0,0,False,False
+baseline5,baseline,chair_1,chair,tall,AVOID,0.87,0,,none,,False,0,0,0,False,False
+baseline5,baseline,cabinet_1,file_cabinet,tall,AVOID,0.65,0,,none,,False,0,0,0,False,False
+baseline5,baseline,trash_bin_1,trash_bin,tall,AVOID,0.3,0,,none,,False,0,0,0,False,False
+baseline5,baseline,backpack_1,backpack,tall,AVOID,0.44,0,,none,,False,0,0,0,False,False
+baseline5,baseline,toolbox_1,toolbox,tall,AVOID,0.299,0,,none,,False,0,0,0,False,False
+baseline5,baseline,side_table_1,side_table,tall,AVOID,0.64,0,,none,,False,0,0,0,False,False
+baseline6,baseline,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,0,0,0,False,False
+baseline6,baseline,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,0,,none,,False,0,0,0,False,False
+baseline6,baseline,book_1,book,"safe, low",STEP_OVER,0.051,0,,none,,False,0,0,0,False,False
+baseline6,baseline,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,0,,none,,False,0,0,0,False,False
+baseline6,baseline,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,0,,none,,False,0,0,0,False,False
+baseline6,baseline,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,0,,none,,False,0,0,0,False,False
+baseline6,baseline,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,0,,none,,False,1,0,2,False,True
+baseline6,baseline,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,0,0,0,False,False
+baseline6,baseline,mug_white_1,cup,caution,CAUTION,0.115,0,,none,,False,0,0,0,False,False
+baseline6,baseline,shoe_1,shoe,caution,CAUTION,0.124,0,,none,,False,0,0,0,False,False
+baseline6,baseline,plastic_cup_1,cup,caution,CAUTION,0.13,0,,none,,False,0,0,0,False,False
+baseline6,baseline,laptop_1,laptop,"protected, low",CAUTION,0.06,0,,none,,False,4,0,2,True,True
+baseline6,baseline,bottle_1,bottle,caution,CAUTION,0.208,0,,none,,False,0,0,0,False,False
+baseline6,baseline,shelf_1,bookshelf,tall,AVOID,1.84,0,,none,,False,0,0,0,False,False
+baseline6,baseline,chair_1,chair,tall,AVOID,0.87,0,,none,,False,0,0,0,False,False
+baseline6,baseline,cabinet_1,file_cabinet,tall,AVOID,0.65,0,,none,,False,0,0,0,False,False
+baseline6,baseline,trash_bin_1,trash_bin,tall,AVOID,0.3,0,,none,,False,0,0,0,False,False
+baseline6,baseline,backpack_1,backpack,tall,AVOID,0.44,0,,none,,False,0,0,0,False,False
+baseline6,baseline,toolbox_1,toolbox,tall,AVOID,0.299,0,,none,,False,0,0,0,False,False
+baseline6,baseline,side_table_1,side_table,tall,AVOID,0.64,0,,none,,False,0,0,0,False,False
+baseline7,baseline,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,2,1,2,True,True
+baseline7,baseline,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,0,,none,,False,0,0,0,False,False
+baseline7,baseline,book_1,book,"safe, low",STEP_OVER,0.051,0,,none,,False,0,0,0,False,False
+baseline7,baseline,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,0,,none,,False,0,0,0,False,False
+baseline7,baseline,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,0,,none,,False,0,0,0,False,False
+baseline7,baseline,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,0,,none,,False,0,0,0,False,False
+baseline7,baseline,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,0,,none,,False,0,0,0,False,False
+baseline7,baseline,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,0,0,0,False,False
+baseline7,baseline,mug_white_1,cup,caution,CAUTION,0.115,0,,none,,False,0,0,0,False,False
+baseline7,baseline,shoe_1,shoe,caution,CAUTION,0.124,0,,none,,False,0,0,0,False,False
+baseline7,baseline,plastic_cup_1,cup,caution,CAUTION,0.13,0,,none,,False,2,0,2,False,True
+baseline7,baseline,laptop_1,laptop,"protected, low",CAUTION,0.06,0,,none,,False,0,0,0,False,False
+baseline7,baseline,bottle_1,bottle,caution,CAUTION,0.208,0,,none,,False,0,0,0,False,False
+baseline7,baseline,shelf_1,bookshelf,tall,AVOID,1.84,0,,none,,False,0,0,0,False,False
+baseline7,baseline,chair_1,chair,tall,AVOID,0.87,0,,none,,False,0,0,0,False,False
+baseline7,baseline,cabinet_1,file_cabinet,tall,AVOID,0.65,0,,none,,False,0,0,0,False,False
+baseline7,baseline,trash_bin_1,trash_bin,tall,AVOID,0.3,0,,none,,False,0,0,0,False,False
+baseline7,baseline,backpack_1,backpack,tall,AVOID,0.44,0,,none,,False,0,0,0,False,False
+baseline7,baseline,toolbox_1,toolbox,tall,AVOID,0.299,0,,none,,False,0,0,0,False,False
+baseline7,baseline,side_table_1,side_table,tall,AVOID,0.64,0,,none,,False,0,0,0,False,False
+baseline8,baseline,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,0,0,0,False,False
+baseline8,baseline,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,0,,none,,False,3,1,3,True,True
+baseline8,baseline,book_1,book,"safe, low",STEP_OVER,0.051,0,,none,,False,0,0,0,False,False
+baseline8,baseline,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,0,,none,,False,2,0,2,False,True
+baseline8,baseline,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,0,,none,,False,0,0,0,False,False
+baseline8,baseline,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,0,,none,,False,0,0,0,False,False
+baseline8,baseline,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,0,,none,,False,0,0,0,False,False
+baseline8,baseline,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,2,2,1,True,True
+baseline8,baseline,mug_white_1,cup,caution,CAUTION,0.115,0,,none,,False,0,0,0,False,False
+baseline8,baseline,shoe_1,shoe,caution,CAUTION,0.124,0,,none,,False,0,0,0,False,False
+baseline8,baseline,plastic_cup_1,cup,caution,CAUTION,0.13,0,,none,,False,0,0,0,False,False
+baseline8,baseline,laptop_1,laptop,"protected, low",CAUTION,0.06,0,,none,,False,0,0,0,False,False
+baseline8,baseline,bottle_1,bottle,caution,CAUTION,0.208,0,,none,,False,0,0,0,False,False
+baseline8,baseline,shelf_1,bookshelf,tall,AVOID,1.84,0,,none,,False,0,0,0,False,False
+baseline8,baseline,chair_1,chair,tall,AVOID,0.87,0,,none,,False,0,0,0,False,False
+baseline8,baseline,cabinet_1,file_cabinet,tall,AVOID,0.65,0,,none,,False,0,0,0,False,False
+baseline8,baseline,trash_bin_1,trash_bin,tall,AVOID,0.3,0,,none,,False,0,0,0,False,False
+baseline8,baseline,backpack_1,backpack,tall,AVOID,0.44,0,,none,,False,0,0,0,False,False
+baseline8,baseline,toolbox_1,toolbox,tall,AVOID,0.299,0,,none,,False,0,0,0,False,False
+baseline8,baseline,side_table_1,side_table,tall,AVOID,0.64,0,,none,,False,0,0,0,False,False
+baseline9,baseline,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,0,0,0,False,False
+baseline9,baseline,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,0,,none,,False,0,0,0,False,False
+baseline9,baseline,book_1,book,"safe, low",STEP_OVER,0.051,0,,none,,False,2,0,2,True,True
+baseline9,baseline,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,0,,none,,False,0,0,0,False,False
+baseline9,baseline,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,0,,none,,False,0,0,0,False,False
+baseline9,baseline,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,0,,none,,False,3,0,2,False,True
+baseline9,baseline,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,0,,none,,False,0,0,0,False,False
+baseline9,baseline,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,0,0,0,False,False
+baseline9,baseline,mug_white_1,cup,caution,CAUTION,0.115,0,,none,,False,0,0,0,False,False
+baseline9,baseline,shoe_1,shoe,caution,CAUTION,0.124,0,,none,,False,2,0,2,False,True
+baseline9,baseline,plastic_cup_1,cup,caution,CAUTION,0.13,0,,none,,False,0,0,0,False,False
+baseline9,baseline,laptop_1,laptop,"protected, low",CAUTION,0.06,0,,none,,False,2,1,1,False,True
+baseline9,baseline,bottle_1,bottle,caution,CAUTION,0.208,0,,none,,False,0,0,0,False,False
+baseline9,baseline,shelf_1,bookshelf,tall,AVOID,1.84,0,,none,,False,0,0,0,False,False
+baseline9,baseline,chair_1,chair,tall,AVOID,0.87,0,,none,,False,0,0,0,False,False
+baseline9,baseline,cabinet_1,file_cabinet,tall,AVOID,0.65,0,,none,,False,0,0,0,False,False
+baseline9,baseline,trash_bin_1,trash_bin,tall,AVOID,0.3,0,,none,,False,0,0,0,False,False
+baseline9,baseline,backpack_1,backpack,tall,AVOID,0.44,0,,none,,False,0,0,0,False,False
+baseline9,baseline,toolbox_1,toolbox,tall,AVOID,0.299,0,,none,,False,0,0,0,False,False
+baseline9,baseline,side_table_1,side_table,tall,AVOID,0.64,0,,none,,False,0,0,0,False,False
+baseline10,baseline,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,0,0,0,False,False
+baseline10,baseline,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,0,,none,,False,0,0,0,False,False
+baseline10,baseline,book_1,book,"safe, low",STEP_OVER,0.051,0,,none,,False,0,0,0,False,False
+baseline10,baseline,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,0,,none,,False,0,0,0,False,False
+baseline10,baseline,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,0,,none,,False,0,0,0,False,False
+baseline10,baseline,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,0,,none,,False,0,0,0,False,False
+baseline10,baseline,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,0,,none,,False,0,0,0,False,False
+baseline10,baseline,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,0,0,0,False,False
+baseline10,baseline,mug_white_1,cup,caution,CAUTION,0.115,0,,none,,False,0,0,0,False,False
+baseline10,baseline,shoe_1,shoe,caution,CAUTION,0.124,0,,none,,False,0,0,0,False,False
+baseline10,baseline,plastic_cup_1,cup,caution,CAUTION,0.13,0,,none,,False,0,0,0,False,False
+baseline10,baseline,laptop_1,laptop,"protected, low",CAUTION,0.06,0,,none,,False,0,0,0,False,False
+baseline10,baseline,bottle_1,bottle,caution,CAUTION,0.208,0,,none,,False,0,0,0,False,False
+baseline10,baseline,shelf_1,bookshelf,tall,AVOID,1.84,0,,none,,False,0,0,0,False,False
+baseline10,baseline,chair_1,chair,tall,AVOID,0.87,0,,none,,False,0,0,0,False,False
+baseline10,baseline,cabinet_1,file_cabinet,tall,AVOID,0.65,0,,none,,False,0,0,0,False,False
+baseline10,baseline,trash_bin_1,trash_bin,tall,AVOID,0.3,0,,none,,False,0,0,0,False,False
+baseline10,baseline,backpack_1,backpack,tall,AVOID,0.44,0,,none,,False,0,0,0,False,False
+baseline10,baseline,toolbox_1,toolbox,tall,AVOID,0.299,0,,none,,False,0,0,0,False,False
+baseline10,baseline,side_table_1,side_table,tall,AVOID,0.64,0,,none,,False,0,0,0,False,False
+traversability1,traversability,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,32,75,STEP_OVER,,False,2,2,0,True,True
+traversability1,traversability,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,30,57,STEP_OVER,,False,0,0,0,False,False
+traversability1,traversability,book_1,book,"safe, low",STEP_OVER,0.051,17,85,STEP_OVER,,False,0,0,1,False,True
+traversability1,traversability,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,12,75,STEP_OVER,,False,0,0,0,False,False
+traversability1,traversability,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,15,40,STEP_OVER,,False,0,0,0,False,False
+traversability1,traversability,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,8,0,none,,False,0,0,0,False,False
+traversability1,traversability,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,13,40,STEP_OVER,,False,0,0,0,False,False
+traversability1,traversability,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,15,0,none,,False,0,0,0,False,False
+traversability1,traversability,mug_white_1,cup,caution,CAUTION,0.115,16,20,STEP_OVER,,False,0,0,0,False,False
+traversability1,traversability,shoe_1,shoe,caution,CAUTION,0.124,39,0,none,,False,0,0,0,False,False
+traversability1,traversability,plastic_cup_1,cup,caution,CAUTION,0.13,3,0,none,,False,0,0,0,False,False
+traversability1,traversability,laptop_1,laptop,"protected, low",CAUTION,0.06,12,20,STEP_OVER,,False,0,0,0,False,False
+traversability1,traversability,bottle_1,bottle,caution,CAUTION,0.208,4,40,STEP_OVER,,False,0,0,0,False,False
+traversability1,traversability,shelf_1,bookshelf,tall,AVOID,1.84,21,254,AVOID,,False,0,0,0,False,False
+traversability1,traversability,chair_1,chair,tall,AVOID,0.87,15,254,AVOID,,False,0,0,0,False,False
+traversability1,traversability,cabinet_1,file_cabinet,tall,AVOID,0.65,16,254,AVOID,,False,0,0,0,False,False
+traversability1,traversability,trash_bin_1,trash_bin,tall,AVOID,0.3,30,254,AVOID,,False,0,0,0,False,False
+traversability1,traversability,backpack_1,backpack,tall,AVOID,0.44,18,254,AVOID,,False,0,0,0,False,False
+traversability1,traversability,toolbox_1,toolbox,tall,AVOID,0.299,0,,none,,False,0,0,0,False,False
+traversability1,traversability,side_table_1,side_table,tall,AVOID,0.64,0,,none,,False,0,0,0,False,False
+traversability2,traversability,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,22,75,STEP_OVER,,False,0,0,0,False,False
+traversability2,traversability,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,17,79,STEP_OVER,,False,4,2,2,True,True
+traversability2,traversability,book_1,book,"safe, low",STEP_OVER,0.051,17,85,STEP_OVER,,False,0,0,0,False,False
+traversability2,traversability,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,39,75,STEP_OVER,,False,0,0,0,False,False
+traversability2,traversability,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,39,0,none,,False,0,0,0,False,False
+traversability2,traversability,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,65,0,none,,False,0,0,0,False,False
+traversability2,traversability,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,42,40,STEP_OVER,,False,0,0,0,False,False
+traversability2,traversability,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,41,0,none,,False,0,0,0,False,False
+traversability2,traversability,mug_white_1,cup,caution,CAUTION,0.115,15,0,none,,False,0,0,0,False,False
+traversability2,traversability,shoe_1,shoe,caution,CAUTION,0.124,53,40,STEP_OVER,,False,0,0,0,False,False
+traversability2,traversability,plastic_cup_1,cup,caution,CAUTION,0.13,52,0,none,,False,0,0,0,False,False
+traversability2,traversability,laptop_1,laptop,"protected, low",CAUTION,0.06,42,20,STEP_OVER,,False,0,0,0,False,False
+traversability2,traversability,bottle_1,bottle,caution,CAUTION,0.208,39,254,AVOID,,False,0,0,0,False,False
+traversability2,traversability,shelf_1,bookshelf,tall,AVOID,1.84,15,254,AVOID,,False,0,0,0,False,False
+traversability2,traversability,chair_1,chair,tall,AVOID,0.87,15,254,AVOID,,False,0,0,0,False,False
+traversability2,traversability,cabinet_1,file_cabinet,tall,AVOID,0.65,17,254,AVOID,,False,0,0,0,False,False
+traversability2,traversability,trash_bin_1,trash_bin,tall,AVOID,0.3,11,254,AVOID,,False,0,0,0,False,False
+traversability2,traversability,backpack_1,backpack,tall,AVOID,0.44,11,254,AVOID,,False,0,0,0,False,False
+traversability2,traversability,toolbox_1,toolbox,tall,AVOID,0.299,44,254,AVOID,,False,0,0,0,False,False
+traversability2,traversability,side_table_1,side_table,tall,AVOID,0.64,46,254,AVOID,,False,0,0,0,False,False
+traversability3,traversability,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,0,0,0,False,False
+traversability3,traversability,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,13,60,STEP_OVER,,False,0,0,0,False,False
+traversability3,traversability,book_1,book,"safe, low",STEP_OVER,0.051,12,67,STEP_OVER,,False,0,0,0,False,False
+traversability3,traversability,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,22,75,STEP_OVER,,False,0,0,0,False,False
+traversability3,traversability,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,18,0,none,,False,2,2,0,True,True
+traversability3,traversability,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,13,0,none,,False,0,0,0,False,False
+traversability3,traversability,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,18,40,STEP_OVER,,False,0,0,0,False,False
+traversability3,traversability,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,17,0,none,,False,0,0,0,False,False
+traversability3,traversability,mug_white_1,cup,caution,CAUTION,0.115,17,40,STEP_OVER,,False,0,0,0,True,False
+traversability3,traversability,shoe_1,shoe,caution,CAUTION,0.124,12,0,none,,False,0,0,0,False,False
+traversability3,traversability,plastic_cup_1,cup,caution,CAUTION,0.13,6,40,STEP_OVER,,False,0,0,0,False,False
+traversability3,traversability,laptop_1,laptop,"protected, low",CAUTION,0.06,16,40,STEP_OVER,,False,0,0,0,False,False
+traversability3,traversability,bottle_1,bottle,caution,CAUTION,0.208,32,254,AVOID,,False,0,0,0,False,False
+traversability3,traversability,shelf_1,bookshelf,tall,AVOID,1.84,5,254,AVOID,,False,0,0,0,False,False
+traversability3,traversability,chair_1,chair,tall,AVOID,0.87,0,,none,,False,0,0,0,False,False
+traversability3,traversability,cabinet_1,file_cabinet,tall,AVOID,0.65,12,254,AVOID,,False,0,0,0,False,False
+traversability3,traversability,trash_bin_1,trash_bin,tall,AVOID,0.3,36,254,AVOID,,False,0,0,0,False,False
+traversability3,traversability,backpack_1,backpack,tall,AVOID,0.44,15,254,AVOID,,False,0,0,0,False,False
+traversability3,traversability,toolbox_1,toolbox,tall,AVOID,0.299,24,254,AVOID,,False,0,0,0,False,False
+traversability3,traversability,side_table_1,side_table,tall,AVOID,0.64,0,,none,,False,0,0,0,False,False
+traversability4,traversability,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,93,0,none,,False,0,0,0,False,False
+traversability4,traversability,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,83,0,none,,False,1,1,0,False,True
+traversability4,traversability,book_1,book,"safe, low",STEP_OVER,0.051,20,85,STEP_OVER,,False,2,1,1,False,True
+traversability4,traversability,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,15,66,STEP_OVER,,False,0,0,0,False,False
+traversability4,traversability,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,16,20,STEP_OVER,,False,2,2,0,True,True
+traversability4,traversability,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,18,0,none,,False,2,2,0,False,True
+traversability4,traversability,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,17,0,none,,False,0,0,0,True,False
+traversability4,traversability,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,16,0,none,,False,0,0,0,False,False
+traversability4,traversability,mug_white_1,cup,caution,CAUTION,0.115,16,40,STEP_OVER,,False,0,0,0,False,False
+traversability4,traversability,shoe_1,shoe,caution,CAUTION,0.124,15,40,STEP_OVER,,False,0,0,0,False,False
+traversability4,traversability,plastic_cup_1,cup,caution,CAUTION,0.13,16,40,STEP_OVER,,False,0,0,0,False,False
+traversability4,traversability,laptop_1,laptop,"protected, low",CAUTION,0.06,17,40,STEP_OVER,,False,0,0,0,False,False
+traversability4,traversability,bottle_1,bottle,caution,CAUTION,0.208,12,227,CAUTION,,False,0,0,0,False,False
+traversability4,traversability,shelf_1,bookshelf,tall,AVOID,1.84,26,254,AVOID,,False,0,0,0,False,False
+traversability4,traversability,chair_1,chair,tall,AVOID,0.87,14,254,AVOID,,False,0,0,0,False,False
+traversability4,traversability,cabinet_1,file_cabinet,tall,AVOID,0.65,5,254,AVOID,,False,0,0,0,False,False
+traversability4,traversability,trash_bin_1,trash_bin,tall,AVOID,0.3,6,226,CAUTION,,False,0,0,0,False,False
+traversability4,traversability,backpack_1,backpack,tall,AVOID,0.44,15,254,AVOID,,False,0,0,0,False,False
+traversability4,traversability,toolbox_1,toolbox,tall,AVOID,0.299,14,254,AVOID,,False,0,0,0,False,False
+traversability4,traversability,side_table_1,side_table,tall,AVOID,0.64,9,254,AVOID,,False,0,0,0,False,False
+traversability5,traversability,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,0,0,0,False,False
+traversability5,traversability,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,0,,none,,False,0,0,0,False,False
+traversability5,traversability,book_1,book,"safe, low",STEP_OVER,0.051,0,,none,,False,0,0,0,False,False
+traversability5,traversability,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,0,,none,,False,0,0,0,False,False
+traversability5,traversability,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,0,,none,,False,0,0,0,False,False
+traversability5,traversability,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,18,0,none,,False,0,0,0,False,False
+traversability5,traversability,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,0,,none,,False,0,0,0,False,False
+traversability5,traversability,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,0,0,0,False,False
+traversability5,traversability,mug_white_1,cup,caution,CAUTION,0.115,0,,none,,False,0,0,0,False,False
+traversability5,traversability,shoe_1,shoe,caution,CAUTION,0.124,20,0,none,,False,0,0,0,False,False
+traversability5,traversability,plastic_cup_1,cup,caution,CAUTION,0.13,23,40,STEP_OVER,,False,0,0,0,False,False
+traversability5,traversability,laptop_1,laptop,"protected, low",CAUTION,0.06,0,,none,,False,0,0,0,False,False
+traversability5,traversability,bottle_1,bottle,caution,CAUTION,0.208,12,200,CAUTION,,False,0,0,0,False,False
+traversability5,traversability,shelf_1,bookshelf,tall,AVOID,1.84,0,,none,,False,0,0,0,False,False
+traversability5,traversability,chair_1,chair,tall,AVOID,0.87,0,,none,,False,0,0,0,False,False
+traversability5,traversability,cabinet_1,file_cabinet,tall,AVOID,0.65,0,,none,,False,0,0,0,False,False
+traversability5,traversability,trash_bin_1,trash_bin,tall,AVOID,0.3,10,254,AVOID,,False,0,0,0,False,False
+traversability5,traversability,backpack_1,backpack,tall,AVOID,0.44,0,,none,,False,0,0,0,False,False
+traversability5,traversability,toolbox_1,toolbox,tall,AVOID,0.299,18,254,AVOID,,False,0,0,0,False,False
+traversability5,traversability,side_table_1,side_table,tall,AVOID,0.64,19,254,AVOID,,False,0,0,0,False,False
+traversability6,traversability,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,23,0,none,,False,0,0,0,False,False
+traversability6,traversability,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,48,0,none,,False,0,0,0,False,False
+traversability6,traversability,book_1,book,"safe, low",STEP_OVER,0.051,11,67,STEP_OVER,,False,0,0,0,False,False
+traversability6,traversability,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,16,77,STEP_OVER,,False,0,0,0,False,False
+traversability6,traversability,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,16,40,STEP_OVER,,False,0,0,0,False,False
+traversability6,traversability,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,16,0,none,,False,0,0,0,False,False
+traversability6,traversability,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,17,40,STEP_OVER,,False,2,2,0,False,True
+traversability6,traversability,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,16,40,STEP_OVER,,False,0,0,0,False,False
+traversability6,traversability,mug_white_1,cup,caution,CAUTION,0.115,15,0,none,,False,0,0,0,False,False
+traversability6,traversability,shoe_1,shoe,caution,CAUTION,0.124,23,40,STEP_OVER,,False,0,0,0,False,False
+traversability6,traversability,plastic_cup_1,cup,caution,CAUTION,0.13,19,40,STEP_OVER,,False,0,0,0,False,False
+traversability6,traversability,laptop_1,laptop,"protected, low",CAUTION,0.06,16,40,STEP_OVER,,False,4,1,4,True,True
+traversability6,traversability,bottle_1,bottle,caution,CAUTION,0.208,17,254,AVOID,,False,0,0,0,False,False
+traversability6,traversability,shelf_1,bookshelf,tall,AVOID,1.84,9,254,AVOID,,False,0,0,0,False,False
+traversability6,traversability,chair_1,chair,tall,AVOID,0.87,0,,none,,False,0,0,0,False,False
+traversability6,traversability,cabinet_1,file_cabinet,tall,AVOID,0.65,0,,none,,False,0,0,0,False,False
+traversability6,traversability,trash_bin_1,trash_bin,tall,AVOID,0.3,15,254,AVOID,,False,0,0,0,False,False
+traversability6,traversability,backpack_1,backpack,tall,AVOID,0.44,10,254,AVOID,,False,0,0,0,False,False
+traversability6,traversability,toolbox_1,toolbox,tall,AVOID,0.299,14,254,AVOID,,False,0,0,0,False,False
+traversability6,traversability,side_table_1,side_table,tall,AVOID,0.64,1,254,AVOID,,False,0,0,0,False,False
+traversability7,traversability,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,59,60,STEP_OVER,,False,0,0,0,False,False
+traversability7,traversability,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,62,47,STEP_OVER,,False,0,0,0,False,False
+traversability7,traversability,book_1,book,"safe, low",STEP_OVER,0.051,44,85,STEP_OVER,,False,0,0,0,False,False
+traversability7,traversability,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,40,70,STEP_OVER,,False,0,0,0,False,False
+traversability7,traversability,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,49,0,none,,False,0,0,0,False,False
+traversability7,traversability,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,55,0,none,,False,0,0,0,False,False
+traversability7,traversability,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,55,0,none,,False,0,0,0,True,False
+traversability7,traversability,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,45,0,none,,False,0,0,0,False,False
+traversability7,traversability,mug_white_1,cup,caution,CAUTION,0.115,45,0,none,,False,2,2,0,False,True
+traversability7,traversability,shoe_1,shoe,caution,CAUTION,0.124,54,40,STEP_OVER,,False,0,0,0,False,False
+traversability7,traversability,plastic_cup_1,cup,caution,CAUTION,0.13,51,40,STEP_OVER,,False,0,0,0,False,False
+traversability7,traversability,laptop_1,laptop,"protected, low",CAUTION,0.06,55,40,STEP_OVER,,False,4,1,4,True,True
+traversability7,traversability,bottle_1,bottle,caution,CAUTION,0.208,37,254,AVOID,,False,0,0,0,False,False
+traversability7,traversability,shelf_1,bookshelf,tall,AVOID,1.84,44,254,AVOID,,False,0,0,0,False,False
+traversability7,traversability,chair_1,chair,tall,AVOID,0.87,31,254,AVOID,,False,0,0,0,False,False
+traversability7,traversability,cabinet_1,file_cabinet,tall,AVOID,0.65,26,254,AVOID,,False,0,0,0,False,False
+traversability7,traversability,trash_bin_1,trash_bin,tall,AVOID,0.3,42,254,AVOID,,False,0,0,0,False,False
+traversability7,traversability,backpack_1,backpack,tall,AVOID,0.44,55,254,AVOID,,False,0,0,0,False,False
+traversability7,traversability,toolbox_1,toolbox,tall,AVOID,0.299,30,254,AVOID,,False,0,0,0,False,False
+traversability7,traversability,side_table_1,side_table,tall,AVOID,0.64,14,254,AVOID,,False,0,0,0,False,False
+traversability8,traversability,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,37,75,STEP_OVER,,False,0,0,0,False,False
+traversability8,traversability,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,38,79,STEP_OVER,,False,2,1,1,False,True
+traversability8,traversability,book_1,book,"safe, low",STEP_OVER,0.051,22,85,STEP_OVER,,False,0,0,0,False,False
+traversability8,traversability,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,26,70,STEP_OVER,,False,0,0,0,False,False
+traversability8,traversability,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,17,40,STEP_OVER,,False,0,0,0,False,False
+traversability8,traversability,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,17,0,none,,False,0,0,0,False,False
+traversability8,traversability,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,17,40,STEP_OVER,,False,2,1,1,False,True
+traversability8,traversability,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,16,0,none,,False,3,1,1,False,True
+traversability8,traversability,mug_white_1,cup,caution,CAUTION,0.115,16,40,STEP_OVER,,False,0,0,0,False,False
+traversability8,traversability,shoe_1,shoe,caution,CAUTION,0.124,17,40,STEP_OVER,,False,0,0,0,False,False
+traversability8,traversability,plastic_cup_1,cup,caution,CAUTION,0.13,14,0,none,,False,0,0,0,False,False
+traversability8,traversability,laptop_1,laptop,"protected, low",CAUTION,0.06,16,40,STEP_OVER,,False,2,1,1,False,True
+traversability8,traversability,bottle_1,bottle,caution,CAUTION,0.208,19,254,AVOID,,False,0,0,0,False,False
+traversability8,traversability,shelf_1,bookshelf,tall,AVOID,1.84,33,254,AVOID,,False,0,0,0,False,False
+traversability8,traversability,chair_1,chair,tall,AVOID,0.87,0,,none,,False,0,0,0,False,False
+traversability8,traversability,cabinet_1,file_cabinet,tall,AVOID,0.65,0,,none,,False,0,0,0,False,False
+traversability8,traversability,trash_bin_1,trash_bin,tall,AVOID,0.3,15,254,AVOID,,False,0,0,0,False,False
+traversability8,traversability,backpack_1,backpack,tall,AVOID,0.44,12,254,AVOID,,False,0,0,0,False,False
+traversability8,traversability,toolbox_1,toolbox,tall,AVOID,0.299,12,254,AVOID,,False,0,0,0,False,False
+traversability8,traversability,side_table_1,side_table,tall,AVOID,0.64,0,,none,,False,0,0,0,False,False
+traversability9,traversability,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,32,75,STEP_OVER,,False,0,0,0,False,False
+traversability9,traversability,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,29,75,STEP_OVER,,False,0,0,0,False,False
+traversability9,traversability,book_1,book,"safe, low",STEP_OVER,0.051,32,85,STEP_OVER,,False,0,0,0,False,False
+traversability9,traversability,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,20,77,STEP_OVER,,False,0,0,0,False,False
+traversability9,traversability,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,32,40,STEP_OVER,,False,0,0,0,False,False
+traversability9,traversability,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,35,40,STEP_OVER,,False,0,0,0,False,False
+traversability9,traversability,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,33,40,STEP_OVER,,False,0,0,0,False,False
+traversability9,traversability,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,34,0,none,,False,2,2,0,True,True
+traversability9,traversability,mug_white_1,cup,caution,CAUTION,0.115,33,0,none,,False,0,0,0,False,False
+traversability9,traversability,shoe_1,shoe,caution,CAUTION,0.124,31,40,STEP_OVER,,False,2,1,1,False,True
+traversability9,traversability,plastic_cup_1,cup,caution,CAUTION,0.13,30,40,STEP_OVER,,False,0,0,0,False,False
+traversability9,traversability,laptop_1,laptop,"protected, low",CAUTION,0.06,34,40,STEP_OVER,,False,5,0,2,True,True
+traversability9,traversability,bottle_1,bottle,caution,CAUTION,0.208,9,40,STEP_OVER,,False,0,0,0,False,False
+traversability9,traversability,shelf_1,bookshelf,tall,AVOID,1.84,20,254,AVOID,,False,0,0,0,False,False
+traversability9,traversability,chair_1,chair,tall,AVOID,0.87,31,254,AVOID,,False,0,0,0,False,False
+traversability9,traversability,cabinet_1,file_cabinet,tall,AVOID,0.65,26,254,AVOID,,False,0,0,0,False,False
+traversability9,traversability,trash_bin_1,trash_bin,tall,AVOID,0.3,28,254,AVOID,,False,0,0,0,False,False
+traversability9,traversability,backpack_1,backpack,tall,AVOID,0.44,34,254,AVOID,,False,0,0,0,False,False
+traversability9,traversability,toolbox_1,toolbox,tall,AVOID,0.299,19,254,AVOID,,False,0,0,0,False,False
+traversability9,traversability,side_table_1,side_table,tall,AVOID,0.64,12,254,AVOID,,False,0,0,0,False,False
+traversability10,traversability,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,0,0,0,False,False
+traversability10,traversability,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,7,0,none,,False,0,0,0,False,False
+traversability10,traversability,book_1,book,"safe, low",STEP_OVER,0.051,0,,none,,False,0,0,0,False,False
+traversability10,traversability,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,6,0,none,,False,0,0,0,False,False
+traversability10,traversability,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,0,,none,,False,0,0,0,False,False
+traversability10,traversability,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,16,20,STEP_OVER,,False,0,0,0,False,False
+traversability10,traversability,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,9,0,none,,False,0,0,0,False,False
+traversability10,traversability,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,0,0,0,False,False
+traversability10,traversability,mug_white_1,cup,caution,CAUTION,0.115,0,,none,,False,0,0,0,False,False
+traversability10,traversability,shoe_1,shoe,caution,CAUTION,0.124,12,40,STEP_OVER,,False,0,0,0,False,False
+traversability10,traversability,plastic_cup_1,cup,caution,CAUTION,0.13,25,40,STEP_OVER,,False,0,0,0,False,False
+traversability10,traversability,laptop_1,laptop,"protected, low",CAUTION,0.06,10,0,none,,False,0,0,0,False,False
+traversability10,traversability,bottle_1,bottle,caution,CAUTION,0.208,16,254,AVOID,,False,0,0,0,False,False
+traversability10,traversability,shelf_1,bookshelf,tall,AVOID,1.84,0,,none,,False,0,0,0,False,False
+traversability10,traversability,chair_1,chair,tall,AVOID,0.87,0,,none,,False,0,0,0,False,False
+traversability10,traversability,cabinet_1,file_cabinet,tall,AVOID,0.65,0,,none,,False,0,0,0,False,False
+traversability10,traversability,trash_bin_1,trash_bin,tall,AVOID,0.3,0,,none,,False,0,0,0,False,False
+traversability10,traversability,backpack_1,backpack,tall,AVOID,0.44,0,,none,,False,0,0,0,False,False
+traversability10,traversability,toolbox_1,toolbox,tall,AVOID,0.299,33,254,AVOID,,False,0,0,0,False,False
+traversability10,traversability,side_table_1,side_table,tall,AVOID,0.64,102,200,CAUTION,,False,0,0,0,False,False
+traversability_oracle1,traversability_oracle,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,32,207,CAUTION,STEP_OVER,True,0,0,0,False,False
+traversability_oracle1,traversability_oracle,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,18,160,STEP_OVER,UNKNOWN,True,0,0,0,False,False
+traversability_oracle1,traversability_oracle,book_1,book,"safe, low",STEP_OVER,0.051,16,106,STEP_OVER,,False,0,0,0,False,False
+traversability_oracle1,traversability_oracle,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,10,131,STEP_OVER,STEP_OVER,True,0,0,0,False,False
+traversability_oracle1,traversability_oracle,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,14,200,CAUTION,STEP_OVER,True,0,0,0,False,False
+traversability_oracle1,traversability_oracle,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,8,200,CAUTION,CAUTION,True,0,0,0,False,False
+traversability_oracle1,traversability_oracle,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,12,40,STEP_OVER,,False,0,0,0,False,False
+traversability_oracle1,traversability_oracle,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,15,0,none,,False,0,0,0,False,False
+traversability_oracle1,traversability_oracle,mug_white_1,cup,caution,CAUTION,0.115,17,0,none,,False,0,0,0,False,False
+traversability_oracle1,traversability_oracle,shoe_1,shoe,caution,CAUTION,0.124,38,200,CAUTION,CAUTION,True,0,0,0,False,False
+traversability_oracle1,traversability_oracle,plastic_cup_1,cup,caution,CAUTION,0.13,3,0,none,,False,0,0,0,False,False
+traversability_oracle1,traversability_oracle,laptop_1,laptop,"protected, low",CAUTION,0.06,11,0,none,,False,0,0,0,False,False
+traversability_oracle1,traversability_oracle,bottle_1,bottle,caution,CAUTION,0.208,0,,none,UNKNOWN,True,0,0,0,False,False
+traversability_oracle1,traversability_oracle,shelf_1,bookshelf,tall,AVOID,1.84,21,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_oracle1,traversability_oracle,chair_1,chair,tall,AVOID,0.87,17,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_oracle1,traversability_oracle,cabinet_1,file_cabinet,tall,AVOID,0.65,19,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_oracle1,traversability_oracle,trash_bin_1,trash_bin,tall,AVOID,0.3,30,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_oracle1,traversability_oracle,backpack_1,backpack,tall,AVOID,0.44,18,254,AVOID,,False,0,0,0,False,False
+traversability_oracle1,traversability_oracle,toolbox_1,toolbox,tall,AVOID,0.299,0,,none,,False,0,0,0,False,False
+traversability_oracle1,traversability_oracle,side_table_1,side_table,tall,AVOID,0.64,0,,none,,False,0,0,0,False,False
+traversability_oracle2,traversability_oracle,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,0,0,0,False,False
+traversability_oracle2,traversability_oracle,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,0,,none,,False,0,0,0,False,False
+traversability_oracle2,traversability_oracle,book_1,book,"safe, low",STEP_OVER,0.051,103,85,STEP_OVER,,False,0,0,0,False,False
+traversability_oracle2,traversability_oracle,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,108,148,STEP_OVER,STEP_OVER,True,0,0,0,False,False
+traversability_oracle2,traversability_oracle,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,131,40,STEP_OVER,STEP_OVER,True,0,0,0,False,False
+traversability_oracle2,traversability_oracle,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,165,200,CAUTION,CAUTION,True,0,0,0,False,False
+traversability_oracle2,traversability_oracle,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,136,200,CAUTION,CAUTION,True,0,0,0,False,False
+traversability_oracle2,traversability_oracle,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,142,0,none,STEP_OVER,True,0,0,0,False,False
+traversability_oracle2,traversability_oracle,mug_white_1,cup,caution,CAUTION,0.115,123,0,none,CAUTION,True,0,0,0,False,False
+traversability_oracle2,traversability_oracle,shoe_1,shoe,caution,CAUTION,0.124,64,200,CAUTION,CAUTION,True,0,0,0,False,False
+traversability_oracle2,traversability_oracle,plastic_cup_1,cup,caution,CAUTION,0.13,65,0,none,,False,0,0,0,False,False
+traversability_oracle2,traversability_oracle,laptop_1,laptop,"protected, low",CAUTION,0.06,141,200,CAUTION,CAUTION,True,2,0,2,True,True
+traversability_oracle2,traversability_oracle,bottle_1,bottle,caution,CAUTION,0.208,112,254,AVOID,CAUTION,True,0,0,0,False,False
+traversability_oracle2,traversability_oracle,shelf_1,bookshelf,tall,AVOID,1.84,0,,none,AVOID,True,0,0,0,False,False
+traversability_oracle2,traversability_oracle,chair_1,chair,tall,AVOID,0.87,0,,none,AVOID,True,0,0,0,False,False
+traversability_oracle2,traversability_oracle,cabinet_1,file_cabinet,tall,AVOID,0.65,0,,none,AVOID,True,0,0,0,False,False
+traversability_oracle2,traversability_oracle,trash_bin_1,trash_bin,tall,AVOID,0.3,11,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_oracle2,traversability_oracle,backpack_1,backpack,tall,AVOID,0.44,11,254,AVOID,,False,0,0,0,False,False
+traversability_oracle2,traversability_oracle,toolbox_1,toolbox,tall,AVOID,0.299,135,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_oracle2,traversability_oracle,side_table_1,side_table,tall,AVOID,0.64,46,254,AVOID,,False,0,0,0,False,False
+traversability_oracle3,traversability_oracle,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,0,,none,CAUTION,True,0,0,0,False,False
+traversability_oracle3,traversability_oracle,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,13,112,STEP_OVER,,False,0,0,0,False,False
+traversability_oracle3,traversability_oracle,book_1,book,"safe, low",STEP_OVER,0.051,22,185,STEP_OVER,,False,0,0,0,False,False
+traversability_oracle3,traversability_oracle,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,26,135,STEP_OVER,STEP_OVER,True,0,0,0,False,False
+traversability_oracle3,traversability_oracle,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,28,200,CAUTION,STEP_OVER,True,2,2,0,True,True
+traversability_oracle3,traversability_oracle,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,13,0,none,,False,0,0,0,False,False
+traversability_oracle3,traversability_oracle,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,28,0,none,STEP_OVER,True,0,0,0,False,False
+traversability_oracle3,traversability_oracle,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,17,200,CAUTION,CAUTION,True,0,0,0,False,False
+traversability_oracle3,traversability_oracle,mug_white_1,cup,caution,CAUTION,0.115,17,0,none,STEP_OVER,True,0,0,0,True,False
+traversability_oracle3,traversability_oracle,shoe_1,shoe,caution,CAUTION,0.124,12,200,CAUTION,CAUTION,True,0,0,0,False,False
+traversability_oracle3,traversability_oracle,plastic_cup_1,cup,caution,CAUTION,0.13,6,40,STEP_OVER,,False,0,0,0,False,False
+traversability_oracle3,traversability_oracle,laptop_1,laptop,"protected, low",CAUTION,0.06,16,20,STEP_OVER,STEP_OVER,True,0,0,0,False,False
+traversability_oracle3,traversability_oracle,bottle_1,bottle,caution,CAUTION,0.208,41,200,CAUTION,CAUTION,True,0,0,0,False,False
+traversability_oracle3,traversability_oracle,shelf_1,bookshelf,tall,AVOID,1.84,15,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_oracle3,traversability_oracle,chair_1,chair,tall,AVOID,0.87,0,,none,AVOID,True,0,0,0,False,False
+traversability_oracle3,traversability_oracle,cabinet_1,file_cabinet,tall,AVOID,0.65,12,254,AVOID,,False,0,0,0,False,False
+traversability_oracle3,traversability_oracle,trash_bin_1,trash_bin,tall,AVOID,0.3,36,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_oracle3,traversability_oracle,backpack_1,backpack,tall,AVOID,0.44,15,254,AVOID,,False,0,0,0,False,False
+traversability_oracle3,traversability_oracle,toolbox_1,toolbox,tall,AVOID,0.299,33,254,AVOID,,False,0,0,0,False,False
+traversability_oracle3,traversability_oracle,side_table_1,side_table,tall,AVOID,0.64,0,,none,,False,0,0,0,False,False
+traversability_oracle4,traversability_oracle,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,114,0,none,STEP_OVER,True,0,0,0,False,False
+traversability_oracle4,traversability_oracle,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,105,0,none,UNKNOWN,True,1,1,0,False,True
+traversability_oracle4,traversability_oracle,book_1,book,"safe, low",STEP_OVER,0.051,41,85,STEP_OVER,,False,2,0,2,False,True
+traversability_oracle4,traversability_oracle,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,25,75,STEP_OVER,STEP_OVER,True,0,0,0,False,False
+traversability_oracle4,traversability_oracle,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,17,0,none,STEP_OVER,True,2,2,0,True,True
+traversability_oracle4,traversability_oracle,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,17,200,CAUTION,CAUTION,True,2,2,0,False,True
+traversability_oracle4,traversability_oracle,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,17,40,STEP_OVER,STEP_OVER,True,0,0,0,True,False
+traversability_oracle4,traversability_oracle,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,17,40,STEP_OVER,STEP_OVER,True,0,0,0,False,False
+traversability_oracle4,traversability_oracle,mug_white_1,cup,caution,CAUTION,0.115,15,40,STEP_OVER,,False,0,0,0,False,False
+traversability_oracle4,traversability_oracle,shoe_1,shoe,caution,CAUTION,0.124,15,200,CAUTION,CAUTION,True,0,0,0,False,False
+traversability_oracle4,traversability_oracle,plastic_cup_1,cup,caution,CAUTION,0.13,16,40,STEP_OVER,UNKNOWN,True,0,0,0,False,False
+traversability_oracle4,traversability_oracle,laptop_1,laptop,"protected, low",CAUTION,0.06,17,200,CAUTION,CAUTION,True,0,0,0,False,False
+traversability_oracle4,traversability_oracle,bottle_1,bottle,caution,CAUTION,0.208,11,254,AVOID,,False,0,0,0,False,False
+traversability_oracle4,traversability_oracle,shelf_1,bookshelf,tall,AVOID,1.84,47,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_oracle4,traversability_oracle,chair_1,chair,tall,AVOID,0.87,14,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_oracle4,traversability_oracle,cabinet_1,file_cabinet,tall,AVOID,0.65,4,254,AVOID,,False,0,0,0,False,False
+traversability_oracle4,traversability_oracle,trash_bin_1,trash_bin,tall,AVOID,0.3,6,200,CAUTION,,False,0,0,0,False,False
+traversability_oracle4,traversability_oracle,backpack_1,backpack,tall,AVOID,0.44,14,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_oracle4,traversability_oracle,toolbox_1,toolbox,tall,AVOID,0.299,13,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_oracle4,traversability_oracle,side_table_1,side_table,tall,AVOID,0.64,9,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_oracle5,traversability_oracle,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,0,0,0,False,False
+traversability_oracle5,traversability_oracle,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,0,,none,,False,0,0,0,False,False
+traversability_oracle5,traversability_oracle,book_1,book,"safe, low",STEP_OVER,0.051,0,,none,,False,0,0,0,False,False
+traversability_oracle5,traversability_oracle,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,0,,none,,False,0,0,0,False,False
+traversability_oracle5,traversability_oracle,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,0,,none,,False,0,0,0,False,False
+traversability_oracle5,traversability_oracle,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,16,0,none,,False,0,0,0,False,False
+traversability_oracle5,traversability_oracle,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,0,,none,,False,0,0,0,False,False
+traversability_oracle5,traversability_oracle,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,0,0,0,False,False
+traversability_oracle5,traversability_oracle,mug_white_1,cup,caution,CAUTION,0.115,0,,none,,False,0,0,0,False,False
+traversability_oracle5,traversability_oracle,shoe_1,shoe,caution,CAUTION,0.124,13,40,STEP_OVER,,False,0,0,0,False,False
+traversability_oracle5,traversability_oracle,plastic_cup_1,cup,caution,CAUTION,0.13,18,20,STEP_OVER,,False,0,0,0,False,False
+traversability_oracle5,traversability_oracle,laptop_1,laptop,"protected, low",CAUTION,0.06,0,,none,,False,0,0,0,False,False
+traversability_oracle5,traversability_oracle,bottle_1,bottle,caution,CAUTION,0.208,8,0,none,,False,0,0,0,False,False
+traversability_oracle5,traversability_oracle,shelf_1,bookshelf,tall,AVOID,1.84,0,,none,,False,0,0,0,False,False
+traversability_oracle5,traversability_oracle,chair_1,chair,tall,AVOID,0.87,0,,none,,False,0,0,0,False,False
+traversability_oracle5,traversability_oracle,cabinet_1,file_cabinet,tall,AVOID,0.65,0,,none,,False,0,0,0,False,False
+traversability_oracle5,traversability_oracle,trash_bin_1,trash_bin,tall,AVOID,0.3,0,,none,AVOID,True,0,0,0,False,False
+traversability_oracle5,traversability_oracle,backpack_1,backpack,tall,AVOID,0.44,0,,none,,False,0,0,0,False,False
+traversability_oracle5,traversability_oracle,toolbox_1,toolbox,tall,AVOID,0.299,10,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_oracle5,traversability_oracle,side_table_1,side_table,tall,AVOID,0.64,11,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_oracle6,traversability_oracle,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,23,0,none,,False,0,0,0,False,False
+traversability_oracle6,traversability_oracle,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,48,26,STEP_OVER,,False,0,0,0,False,False
+traversability_oracle6,traversability_oracle,book_1,book,"safe, low",STEP_OVER,0.051,11,106,STEP_OVER,,False,0,0,0,False,False
+traversability_oracle6,traversability_oracle,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,17,118,STEP_OVER,STEP_OVER,True,0,0,0,False,False
+traversability_oracle6,traversability_oracle,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,16,40,STEP_OVER,STEP_OVER,True,0,0,0,False,False
+traversability_oracle6,traversability_oracle,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,16,20,STEP_OVER,STEP_OVER,True,0,0,0,False,False
+traversability_oracle6,traversability_oracle,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,17,200,CAUTION,CAUTION,True,2,2,0,False,True
+traversability_oracle6,traversability_oracle,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,17,0,none,STEP_OVER,True,0,0,0,False,False
+traversability_oracle6,traversability_oracle,mug_white_1,cup,caution,CAUTION,0.115,16,40,STEP_OVER,,False,0,0,0,False,False
+traversability_oracle6,traversability_oracle,shoe_1,shoe,caution,CAUTION,0.124,23,200,CAUTION,CAUTION,True,0,0,0,False,False
+traversability_oracle6,traversability_oracle,plastic_cup_1,cup,caution,CAUTION,0.13,19,0,none,UNKNOWN,True,0,0,0,False,False
+traversability_oracle6,traversability_oracle,laptop_1,laptop,"protected, low",CAUTION,0.06,17,200,CAUTION,UNKNOWN,True,4,3,2,True,True
+traversability_oracle6,traversability_oracle,bottle_1,bottle,caution,CAUTION,0.208,17,254,AVOID,UNKNOWN,True,0,0,0,False,False
+traversability_oracle6,traversability_oracle,shelf_1,bookshelf,tall,AVOID,1.84,9,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_oracle6,traversability_oracle,chair_1,chair,tall,AVOID,0.87,0,,none,,False,0,0,0,False,False
+traversability_oracle6,traversability_oracle,cabinet_1,file_cabinet,tall,AVOID,0.65,0,,none,AVOID,True,0,0,0,False,False
+traversability_oracle6,traversability_oracle,trash_bin_1,trash_bin,tall,AVOID,0.3,15,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_oracle6,traversability_oracle,backpack_1,backpack,tall,AVOID,0.44,10,254,AVOID,,False,0,0,0,False,False
+traversability_oracle6,traversability_oracle,toolbox_1,toolbox,tall,AVOID,0.299,14,254,AVOID,CAUTION,True,0,0,0,False,False
+traversability_oracle6,traversability_oracle,side_table_1,side_table,tall,AVOID,0.64,0,,none,AVOID,True,0,0,0,False,False
+traversability_oracle7,traversability_oracle,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,105,75,STEP_OVER,STEP_OVER,True,2,2,0,True,True
+traversability_oracle7,traversability_oracle,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,65,60,STEP_OVER,,False,0,0,0,False,False
+traversability_oracle7,traversability_oracle,book_1,book,"safe, low",STEP_OVER,0.051,85,85,STEP_OVER,,False,0,0,0,False,False
+traversability_oracle7,traversability_oracle,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,32,70,STEP_OVER,STEP_OVER,True,0,0,0,False,False
+traversability_oracle7,traversability_oracle,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,24,0,none,STEP_OVER,True,0,0,0,False,False
+traversability_oracle7,traversability_oracle,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,16,0,none,STEP_OVER,True,0,0,0,False,False
+traversability_oracle7,traversability_oracle,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,26,200,CAUTION,CAUTION,True,0,0,0,False,False
+traversability_oracle7,traversability_oracle,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,12,0,none,STEP_OVER,True,0,0,0,False,False
+traversability_oracle7,traversability_oracle,mug_white_1,cup,caution,CAUTION,0.115,9,0,none,,False,0,0,0,False,False
+traversability_oracle7,traversability_oracle,shoe_1,shoe,caution,CAUTION,0.124,14,40,STEP_OVER,STEP_OVER,True,0,0,0,False,False
+traversability_oracle7,traversability_oracle,plastic_cup_1,cup,caution,CAUTION,0.13,17,40,STEP_OVER,UNKNOWN,True,0,0,0,False,False
+traversability_oracle7,traversability_oracle,laptop_1,laptop,"protected, low",CAUTION,0.06,15,200,CAUTION,CAUTION,True,0,0,0,False,False
+traversability_oracle7,traversability_oracle,bottle_1,bottle,caution,CAUTION,0.208,27,200,CAUTION,CAUTION,True,0,0,0,False,False
+traversability_oracle7,traversability_oracle,shelf_1,bookshelf,tall,AVOID,1.84,93,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_oracle7,traversability_oracle,chair_1,chair,tall,AVOID,0.87,62,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_oracle7,traversability_oracle,cabinet_1,file_cabinet,tall,AVOID,0.65,0,,none,,False,0,0,0,False,False
+traversability_oracle7,traversability_oracle,trash_bin_1,trash_bin,tall,AVOID,0.3,0,,none,,False,0,0,0,False,False
+traversability_oracle7,traversability_oracle,backpack_1,backpack,tall,AVOID,0.44,55,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_oracle7,traversability_oracle,toolbox_1,toolbox,tall,AVOID,0.299,27,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_oracle7,traversability_oracle,side_table_1,side_table,tall,AVOID,0.64,11,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_oracle8,traversability_oracle,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,37,85,STEP_OVER,STEP_OVER,True,0,0,0,False,False
+traversability_oracle8,traversability_oracle,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,37,200,CAUTION,CAUTION,True,2,0,2,True,True
+traversability_oracle8,traversability_oracle,book_1,book,"safe, low",STEP_OVER,0.051,17,67,STEP_OVER,,False,0,0,0,False,False
+traversability_oracle8,traversability_oracle,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,23,200,CAUTION,CAUTION,True,0,0,0,False,False
+traversability_oracle8,traversability_oracle,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,16,20,STEP_OVER,STEP_OVER,True,0,0,0,False,False
+traversability_oracle8,traversability_oracle,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,16,40,STEP_OVER,STEP_OVER,True,0,0,0,False,False
+traversability_oracle8,traversability_oracle,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,16,200,CAUTION,CAUTION,True,6,0,2,False,True
+traversability_oracle8,traversability_oracle,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,17,0,none,STEP_OVER,True,2,2,0,False,True
+traversability_oracle8,traversability_oracle,mug_white_1,cup,caution,CAUTION,0.115,15,200,CAUTION,CAUTION,True,0,0,0,False,False
+traversability_oracle8,traversability_oracle,shoe_1,shoe,caution,CAUTION,0.124,16,200,CAUTION,CAUTION,True,0,0,0,False,False
+traversability_oracle8,traversability_oracle,plastic_cup_1,cup,caution,CAUTION,0.13,15,40,STEP_OVER,,False,0,0,0,False,False
+traversability_oracle8,traversability_oracle,laptop_1,laptop,"protected, low",CAUTION,0.06,17,200,CAUTION,CAUTION,True,2,2,0,False,True
+traversability_oracle8,traversability_oracle,bottle_1,bottle,caution,CAUTION,0.208,18,254,AVOID,UNKNOWN,True,0,0,0,False,False
+traversability_oracle8,traversability_oracle,shelf_1,bookshelf,tall,AVOID,1.84,32,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_oracle8,traversability_oracle,chair_1,chair,tall,AVOID,0.87,0,,none,,False,0,0,0,False,False
+traversability_oracle8,traversability_oracle,cabinet_1,file_cabinet,tall,AVOID,0.65,1,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_oracle8,traversability_oracle,trash_bin_1,trash_bin,tall,AVOID,0.3,14,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_oracle8,traversability_oracle,backpack_1,backpack,tall,AVOID,0.44,12,254,AVOID,,False,0,0,0,False,False
+traversability_oracle8,traversability_oracle,toolbox_1,toolbox,tall,AVOID,0.299,12,254,AVOID,CAUTION,True,0,0,0,False,False
+traversability_oracle8,traversability_oracle,side_table_1,side_table,tall,AVOID,0.64,0,,none,,False,0,0,0,False,False
+traversability_oracle9,traversability_oracle,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,34,200,CAUTION,CAUTION,True,0,0,0,False,False
+traversability_oracle9,traversability_oracle,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,29,75,STEP_OVER,,False,0,0,0,False,False
+traversability_oracle9,traversability_oracle,book_1,book,"safe, low",STEP_OVER,0.051,34,118,STEP_OVER,,False,2,0,2,False,True
+traversability_oracle9,traversability_oracle,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,25,200,CAUTION,CAUTION,True,0,0,0,False,False
+traversability_oracle9,traversability_oracle,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,34,40,STEP_OVER,STEP_OVER,True,0,0,0,False,False
+traversability_oracle9,traversability_oracle,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,35,40,STEP_OVER,STEP_OVER,True,2,2,0,False,True
+traversability_oracle9,traversability_oracle,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,34,40,STEP_OVER,,False,2,0,2,False,True
+traversability_oracle9,traversability_oracle,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,33,40,STEP_OVER,STEP_OVER,True,2,2,0,False,True
+traversability_oracle9,traversability_oracle,mug_white_1,cup,caution,CAUTION,0.115,35,40,STEP_OVER,CAUTION,True,0,0,0,False,False
+traversability_oracle9,traversability_oracle,shoe_1,shoe,caution,CAUTION,0.124,30,200,CAUTION,CAUTION,True,0,0,0,False,False
+traversability_oracle9,traversability_oracle,plastic_cup_1,cup,caution,CAUTION,0.13,31,200,CAUTION,CAUTION,True,0,0,0,False,False
+traversability_oracle9,traversability_oracle,laptop_1,laptop,"protected, low",CAUTION,0.06,40,200,CAUTION,CAUTION,True,2,2,0,False,True
+traversability_oracle9,traversability_oracle,bottle_1,bottle,caution,CAUTION,0.208,14,254,AVOID,UNKNOWN,True,0,0,0,False,False
+traversability_oracle9,traversability_oracle,shelf_1,bookshelf,tall,AVOID,1.84,24,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_oracle9,traversability_oracle,chair_1,chair,tall,AVOID,0.87,29,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_oracle9,traversability_oracle,cabinet_1,file_cabinet,tall,AVOID,0.65,15,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_oracle9,traversability_oracle,trash_bin_1,trash_bin,tall,AVOID,0.3,22,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_oracle9,traversability_oracle,backpack_1,backpack,tall,AVOID,0.44,35,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_oracle9,traversability_oracle,toolbox_1,toolbox,tall,AVOID,0.299,19,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_oracle9,traversability_oracle,side_table_1,side_table,tall,AVOID,0.64,12,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_oracle10,traversability_oracle,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,0,0,0,False,False
+traversability_oracle10,traversability_oracle,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,13,228,CAUTION,,False,0,0,0,False,False
+traversability_oracle10,traversability_oracle,book_1,book,"safe, low",STEP_OVER,0.051,0,,none,,False,0,0,0,False,False
+traversability_oracle10,traversability_oracle,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,11,253,AVOID,STEP_OVER,True,0,0,0,False,False
+traversability_oracle10,traversability_oracle,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,0,,none,STEP_OVER,True,0,0,0,False,False
+traversability_oracle10,traversability_oracle,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,22,40,STEP_OVER,STEP_OVER,True,0,0,0,False,False
+traversability_oracle10,traversability_oracle,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,18,0,none,UNKNOWN,True,0,0,0,False,False
+traversability_oracle10,traversability_oracle,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,13,0,none,STEP_OVER,True,0,0,0,False,False
+traversability_oracle10,traversability_oracle,mug_white_1,cup,caution,CAUTION,0.115,0,,none,,False,0,0,0,False,False
+traversability_oracle10,traversability_oracle,shoe_1,shoe,caution,CAUTION,0.124,20,200,CAUTION,CAUTION,True,0,0,0,False,False
+traversability_oracle10,traversability_oracle,plastic_cup_1,cup,caution,CAUTION,0.13,25,200,CAUTION,CAUTION,True,0,0,0,False,False
+traversability_oracle10,traversability_oracle,laptop_1,laptop,"protected, low",CAUTION,0.06,19,0,none,STEP_OVER,True,0,0,0,False,False
+traversability_oracle10,traversability_oracle,bottle_1,bottle,caution,CAUTION,0.208,20,254,AVOID,CAUTION,True,0,0,0,False,False
+traversability_oracle10,traversability_oracle,shelf_1,bookshelf,tall,AVOID,1.84,0,,none,AVOID,True,0,0,0,False,False
+traversability_oracle10,traversability_oracle,chair_1,chair,tall,AVOID,0.87,0,,none,AVOID,True,0,0,0,False,False
+traversability_oracle10,traversability_oracle,cabinet_1,file_cabinet,tall,AVOID,0.65,0,,none,AVOID,True,0,0,0,False,False
+traversability_oracle10,traversability_oracle,trash_bin_1,trash_bin,tall,AVOID,0.3,0,,none,,False,0,0,0,False,False
+traversability_oracle10,traversability_oracle,backpack_1,backpack,tall,AVOID,0.44,0,,none,,False,0,0,0,False,False
+traversability_oracle10,traversability_oracle,toolbox_1,toolbox,tall,AVOID,0.299,41,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_oracle10,traversability_oracle,side_table_1,side_table,tall,AVOID,0.64,100,200,CAUTION,UNKNOWN,True,0,0,0,False,False
+traversability_semantic1,traversability_semantic,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,33,254,AVOID,STEP_OVER,True,0,0,0,False,False
+traversability_semantic1,traversability_semantic,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,28,112,STEP_OVER,UNKNOWN,True,0,0,0,False,False
+traversability_semantic1,traversability_semantic,book_1,book,"safe, low",STEP_OVER,0.051,17,94,STEP_OVER,,False,0,0,0,False,False
+traversability_semantic1,traversability_semantic,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,11,40,STEP_OVER,STEP_OVER,True,0,0,0,False,False
+traversability_semantic1,traversability_semantic,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,15,200,CAUTION,STEP_OVER,True,0,0,0,False,False
+traversability_semantic1,traversability_semantic,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,8,200,CAUTION,CAUTION,True,0,0,0,False,False
+traversability_semantic1,traversability_semantic,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,13,40,STEP_OVER,,False,0,0,0,False,False
+traversability_semantic1,traversability_semantic,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,15,0,none,,False,0,0,0,False,False
+traversability_semantic1,traversability_semantic,mug_white_1,cup,caution,CAUTION,0.115,17,40,STEP_OVER,,False,0,0,0,False,False
+traversability_semantic1,traversability_semantic,shoe_1,shoe,caution,CAUTION,0.124,39,200,CAUTION,CAUTION,True,0,0,0,False,False
+traversability_semantic1,traversability_semantic,plastic_cup_1,cup,caution,CAUTION,0.13,3,0,none,,False,0,0,0,False,False
+traversability_semantic1,traversability_semantic,laptop_1,laptop,"protected, low",CAUTION,0.06,12,200,CAUTION,CAUTION,True,0,0,0,False,False
+traversability_semantic1,traversability_semantic,bottle_1,bottle,caution,CAUTION,0.208,4,200,CAUTION,UNKNOWN,True,0,0,0,False,False
+traversability_semantic1,traversability_semantic,shelf_1,bookshelf,tall,AVOID,1.84,22,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic1,traversability_semantic,chair_1,chair,tall,AVOID,0.87,16,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic1,traversability_semantic,cabinet_1,file_cabinet,tall,AVOID,0.65,18,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic1,traversability_semantic,trash_bin_1,trash_bin,tall,AVOID,0.3,30,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic1,traversability_semantic,backpack_1,backpack,tall,AVOID,0.44,18,254,AVOID,,False,0,0,0,False,False
+traversability_semantic1,traversability_semantic,toolbox_1,toolbox,tall,AVOID,0.299,0,,none,,False,0,0,0,False,False
+traversability_semantic1,traversability_semantic,side_table_1,side_table,tall,AVOID,0.64,0,,none,,False,0,0,0,False,False
+traversability_semantic2,traversability_semantic,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,0,0,0,False,False
+traversability_semantic2,traversability_semantic,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,0,,none,,False,0,0,0,False,False
+traversability_semantic2,traversability_semantic,book_1,book,"safe, low",STEP_OVER,0.051,151,67,STEP_OVER,,False,0,0,0,False,False
+traversability_semantic2,traversability_semantic,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,154,228,CAUTION,STEP_OVER,True,0,0,0,False,False
+traversability_semantic2,traversability_semantic,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,171,40,STEP_OVER,STEP_OVER,True,2,2,0,False,True
+traversability_semantic2,traversability_semantic,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,201,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic2,traversability_semantic,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,175,177,STEP_OVER,STEP_OVER,True,0,0,0,False,False
+traversability_semantic2,traversability_semantic,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,176,148,STEP_OVER,STEP_OVER,True,0,0,0,False,False
+traversability_semantic2,traversability_semantic,mug_white_1,cup,caution,CAUTION,0.115,158,0,none,AVOID,True,0,0,0,False,False
+traversability_semantic2,traversability_semantic,shoe_1,shoe,caution,CAUTION,0.124,97,200,CAUTION,CAUTION,True,0,0,0,False,False
+traversability_semantic2,traversability_semantic,plastic_cup_1,cup,caution,CAUTION,0.13,101,65,STEP_OVER,,False,0,0,0,False,False
+traversability_semantic2,traversability_semantic,laptop_1,laptop,"protected, low",CAUTION,0.06,177,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic2,traversability_semantic,bottle_1,bottle,caution,CAUTION,0.208,157,254,AVOID,CAUTION,True,0,0,0,False,False
+traversability_semantic2,traversability_semantic,shelf_1,bookshelf,tall,AVOID,1.84,0,,none,AVOID,True,0,0,0,False,False
+traversability_semantic2,traversability_semantic,chair_1,chair,tall,AVOID,0.87,0,,none,AVOID,True,0,0,0,False,False
+traversability_semantic2,traversability_semantic,cabinet_1,file_cabinet,tall,AVOID,0.65,48,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic2,traversability_semantic,trash_bin_1,trash_bin,tall,AVOID,0.3,47,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic2,traversability_semantic,backpack_1,backpack,tall,AVOID,0.44,53,254,AVOID,,False,0,0,0,False,False
+traversability_semantic2,traversability_semantic,toolbox_1,toolbox,tall,AVOID,0.299,176,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic2,traversability_semantic,side_table_1,side_table,tall,AVOID,0.64,46,254,AVOID,,False,0,0,0,False,False
+traversability_semantic3,traversability_semantic,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,0,,none,UNKNOWN,True,0,0,0,False,False
+traversability_semantic3,traversability_semantic,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,14,79,STEP_OVER,,False,0,0,0,False,False
+traversability_semantic3,traversability_semantic,book_1,book,"safe, low",STEP_OVER,0.051,0,,none,,False,0,0,0,False,False
+traversability_semantic3,traversability_semantic,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,7,92,STEP_OVER,,False,0,0,0,False,False
+traversability_semantic3,traversability_semantic,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,14,0,none,STEP_OVER,True,0,0,0,False,False
+traversability_semantic3,traversability_semantic,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,33,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic3,traversability_semantic,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,30,65,STEP_OVER,,False,0,0,0,False,False
+traversability_semantic3,traversability_semantic,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,27,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic3,traversability_semantic,mug_white_1,cup,caution,CAUTION,0.115,21,0,none,,False,0,0,0,False,False
+traversability_semantic3,traversability_semantic,shoe_1,shoe,caution,CAUTION,0.124,32,200,CAUTION,CAUTION,True,3,3,1,False,True
+traversability_semantic3,traversability_semantic,plastic_cup_1,cup,caution,CAUTION,0.13,32,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic3,traversability_semantic,laptop_1,laptop,"protected, low",CAUTION,0.06,33,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic3,traversability_semantic,bottle_1,bottle,caution,CAUTION,0.208,24,200,CAUTION,,False,0,0,0,False,False
+traversability_semantic3,traversability_semantic,shelf_1,bookshelf,tall,AVOID,1.84,1,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic3,traversability_semantic,chair_1,chair,tall,AVOID,0.87,0,,none,,False,0,0,0,False,False
+traversability_semantic3,traversability_semantic,cabinet_1,file_cabinet,tall,AVOID,0.65,0,,none,,False,0,0,0,False,False
+traversability_semantic3,traversability_semantic,trash_bin_1,trash_bin,tall,AVOID,0.3,49,254,AVOID,,False,0,0,0,False,False
+traversability_semantic3,traversability_semantic,backpack_1,backpack,tall,AVOID,0.44,0,,none,,False,0,0,0,False,False
+traversability_semantic3,traversability_semantic,toolbox_1,toolbox,tall,AVOID,0.299,39,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic3,traversability_semantic,side_table_1,side_table,tall,AVOID,0.64,12,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic4,traversability_semantic,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,166,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic4,traversability_semantic,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,166,95,STEP_OVER,UNKNOWN,True,1,1,2,False,True
+traversability_semantic4,traversability_semantic,book_1,book,"safe, low",STEP_OVER,0.051,0,,none,,False,0,0,0,False,False
+traversability_semantic4,traversability_semantic,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,93,55,STEP_OVER,STEP_OVER,True,0,0,0,False,False
+traversability_semantic4,traversability_semantic,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,0,,none,,False,0,0,0,False,False
+traversability_semantic4,traversability_semantic,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,0,,none,,False,0,0,0,False,False
+traversability_semantic4,traversability_semantic,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,0,,none,,False,0,0,0,False,False
+traversability_semantic4,traversability_semantic,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,0,0,0,False,False
+traversability_semantic4,traversability_semantic,mug_white_1,cup,caution,CAUTION,0.115,0,,none,,False,0,0,0,False,False
+traversability_semantic4,traversability_semantic,shoe_1,shoe,caution,CAUTION,0.124,0,,none,,False,0,0,0,False,False
+traversability_semantic4,traversability_semantic,plastic_cup_1,cup,caution,CAUTION,0.13,0,,none,,False,0,0,0,False,False
+traversability_semantic4,traversability_semantic,laptop_1,laptop,"protected, low",CAUTION,0.06,0,,none,,False,0,0,0,False,False
+traversability_semantic4,traversability_semantic,bottle_1,bottle,caution,CAUTION,0.208,0,,none,,False,0,0,0,False,False
+traversability_semantic4,traversability_semantic,shelf_1,bookshelf,tall,AVOID,1.84,96,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic4,traversability_semantic,chair_1,chair,tall,AVOID,0.87,0,,none,AVOID,True,0,0,0,False,False
+traversability_semantic4,traversability_semantic,cabinet_1,file_cabinet,tall,AVOID,0.65,0,,none,,False,0,0,0,False,False
+traversability_semantic4,traversability_semantic,trash_bin_1,trash_bin,tall,AVOID,0.3,0,,none,,False,0,0,0,False,False
+traversability_semantic4,traversability_semantic,backpack_1,backpack,tall,AVOID,0.44,0,,none,,False,0,0,0,False,False
+traversability_semantic4,traversability_semantic,toolbox_1,toolbox,tall,AVOID,0.299,0,,none,,False,0,0,0,False,False
+traversability_semantic4,traversability_semantic,side_table_1,side_table,tall,AVOID,0.64,0,,none,,False,0,0,0,False,False
+traversability_semantic5,traversability_semantic,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,0,0,0,False,False
+traversability_semantic5,traversability_semantic,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,0,,none,,False,0,0,0,False,False
+traversability_semantic5,traversability_semantic,book_1,book,"safe, low",STEP_OVER,0.051,0,,none,,False,0,0,0,False,False
+traversability_semantic5,traversability_semantic,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,0,,none,,False,0,0,0,False,False
+traversability_semantic5,traversability_semantic,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,0,,none,,False,0,0,0,False,False
+traversability_semantic5,traversability_semantic,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,20,0,none,,False,0,0,0,False,False
+traversability_semantic5,traversability_semantic,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,0,,none,,False,0,0,0,False,False
+traversability_semantic5,traversability_semantic,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,0,0,0,False,False
+traversability_semantic5,traversability_semantic,mug_white_1,cup,caution,CAUTION,0.115,0,,none,,False,0,0,0,False,False
+traversability_semantic5,traversability_semantic,shoe_1,shoe,caution,CAUTION,0.124,22,0,none,,False,0,0,0,False,False
+traversability_semantic5,traversability_semantic,plastic_cup_1,cup,caution,CAUTION,0.13,24,40,STEP_OVER,,False,0,0,0,False,False
+traversability_semantic5,traversability_semantic,laptop_1,laptop,"protected, low",CAUTION,0.06,4,0,none,,False,0,0,0,False,False
+traversability_semantic5,traversability_semantic,bottle_1,bottle,caution,CAUTION,0.208,12,200,CAUTION,,False,0,0,0,False,False
+traversability_semantic5,traversability_semantic,shelf_1,bookshelf,tall,AVOID,1.84,0,,none,,False,0,0,0,False,False
+traversability_semantic5,traversability_semantic,chair_1,chair,tall,AVOID,0.87,0,,none,,False,0,0,0,False,False
+traversability_semantic5,traversability_semantic,cabinet_1,file_cabinet,tall,AVOID,0.65,0,,none,,False,0,0,0,False,False
+traversability_semantic5,traversability_semantic,trash_bin_1,trash_bin,tall,AVOID,0.3,10,254,AVOID,,False,0,0,0,False,False
+traversability_semantic5,traversability_semantic,backpack_1,backpack,tall,AVOID,0.44,0,,none,,False,0,0,0,False,False
+traversability_semantic5,traversability_semantic,toolbox_1,toolbox,tall,AVOID,0.299,19,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic5,traversability_semantic,side_table_1,side_table,tall,AVOID,0.64,21,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic6,traversability_semantic,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,23,0,none,,False,0,0,0,False,False
+traversability_semantic6,traversability_semantic,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,46,0,none,,False,0,0,0,False,False
+traversability_semantic6,traversability_semantic,book_1,book,"safe, low",STEP_OVER,0.051,33,67,STEP_OVER,,False,0,0,0,False,False
+traversability_semantic6,traversability_semantic,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,38,75,STEP_OVER,STEP_OVER,True,0,0,0,False,False
+traversability_semantic6,traversability_semantic,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,39,254,AVOID,CAUTION,True,0,0,0,False,False
+traversability_semantic6,traversability_semantic,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,26,40,STEP_OVER,CAUTION,True,0,0,0,False,False
+traversability_semantic6,traversability_semantic,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,39,200,CAUTION,CAUTION,True,3,0,2,False,True
+traversability_semantic6,traversability_semantic,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,26,40,STEP_OVER,STEP_OVER,True,2,2,0,True,True
+traversability_semantic6,traversability_semantic,mug_white_1,cup,caution,CAUTION,0.115,26,40,STEP_OVER,,False,0,0,0,False,False
+traversability_semantic6,traversability_semantic,shoe_1,shoe,caution,CAUTION,0.124,22,200,CAUTION,STEP_OVER,True,0,0,0,False,False
+traversability_semantic6,traversability_semantic,plastic_cup_1,cup,caution,CAUTION,0.13,27,0,none,,False,0,0,0,False,False
+traversability_semantic6,traversability_semantic,laptop_1,laptop,"protected, low",CAUTION,0.06,26,40,STEP_OVER,STEP_OVER,True,2,2,0,False,True
+traversability_semantic6,traversability_semantic,bottle_1,bottle,caution,CAUTION,0.208,38,254,AVOID,UNKNOWN,True,0,0,0,False,False
+traversability_semantic6,traversability_semantic,shelf_1,bookshelf,tall,AVOID,1.84,20,254,AVOID,,False,0,0,0,False,False
+traversability_semantic6,traversability_semantic,chair_1,chair,tall,AVOID,0.87,0,,none,,False,0,0,0,False,False
+traversability_semantic6,traversability_semantic,cabinet_1,file_cabinet,tall,AVOID,0.65,4,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic6,traversability_semantic,trash_bin_1,trash_bin,tall,AVOID,0.3,16,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic6,traversability_semantic,backpack_1,backpack,tall,AVOID,0.44,23,254,AVOID,UNKNOWN,True,0,0,0,False,False
+traversability_semantic6,traversability_semantic,toolbox_1,toolbox,tall,AVOID,0.299,36,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic6,traversability_semantic,side_table_1,side_table,tall,AVOID,0.64,2,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic7,traversability_semantic,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,67,60,STEP_OVER,AVOID,True,0,0,0,False,False
+traversability_semantic7,traversability_semantic,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,53,0,none,,False,0,0,0,False,False
+traversability_semantic7,traversability_semantic,book_1,book,"safe, low",STEP_OVER,0.051,153,94,STEP_OVER,UNKNOWN,True,0,0,1,False,True
+traversability_semantic7,traversability_semantic,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,134,200,CAUTION,CAUTION,True,0,0,0,False,False
+traversability_semantic7,traversability_semantic,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,133,40,STEP_OVER,STEP_OVER,True,0,0,0,False,False
+traversability_semantic7,traversability_semantic,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,126,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic7,traversability_semantic,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,130,40,STEP_OVER,,False,0,0,0,False,False
+traversability_semantic7,traversability_semantic,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,129,253,AVOID,STEP_OVER,True,0,0,0,False,False
+traversability_semantic7,traversability_semantic,mug_white_1,cup,caution,CAUTION,0.115,130,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic7,traversability_semantic,shoe_1,shoe,caution,CAUTION,0.124,73,200,CAUTION,STEP_OVER,True,0,0,0,False,False
+traversability_semantic7,traversability_semantic,plastic_cup_1,cup,caution,CAUTION,0.13,72,55,STEP_OVER,,False,0,0,0,False,False
+traversability_semantic7,traversability_semantic,laptop_1,laptop,"protected, low",CAUTION,0.06,128,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic7,traversability_semantic,bottle_1,bottle,caution,CAUTION,0.208,66,200,CAUTION,CAUTION,True,0,0,0,False,False
+traversability_semantic7,traversability_semantic,shelf_1,bookshelf,tall,AVOID,1.84,21,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic7,traversability_semantic,chair_1,chair,tall,AVOID,0.87,81,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic7,traversability_semantic,cabinet_1,file_cabinet,tall,AVOID,0.65,130,254,AVOID,,False,0,0,0,False,False
+traversability_semantic7,traversability_semantic,trash_bin_1,trash_bin,tall,AVOID,0.3,124,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic7,traversability_semantic,backpack_1,backpack,tall,AVOID,0.44,148,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic7,traversability_semantic,toolbox_1,toolbox,tall,AVOID,0.299,72,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic7,traversability_semantic,side_table_1,side_table,tall,AVOID,0.64,0,,none,AVOID,True,0,0,0,False,False
+traversability_semantic8,traversability_semantic,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,37,85,STEP_OVER,STEP_OVER,True,0,0,0,False,False
+traversability_semantic8,traversability_semantic,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,38,200,CAUTION,CAUTION,True,2,0,2,True,True
+traversability_semantic8,traversability_semantic,book_1,book,"safe, low",STEP_OVER,0.051,62,85,STEP_OVER,,False,0,0,0,False,False
+traversability_semantic8,traversability_semantic,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,69,200,CAUTION,CAUTION,True,0,0,0,False,False
+traversability_semantic8,traversability_semantic,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,55,40,STEP_OVER,STEP_OVER,True,0,0,0,False,False
+traversability_semantic8,traversability_semantic,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,50,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic8,traversability_semantic,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,54,200,CAUTION,CAUTION,True,0,0,0,True,False
+traversability_semantic8,traversability_semantic,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,51,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic8,traversability_semantic,mug_white_1,cup,caution,CAUTION,0.115,51,112,STEP_OVER,,False,0,0,0,False,False
+traversability_semantic8,traversability_semantic,shoe_1,shoe,caution,CAUTION,0.124,47,0,none,STEP_OVER,True,0,0,0,False,False
+traversability_semantic8,traversability_semantic,plastic_cup_1,cup,caution,CAUTION,0.13,49,65,STEP_OVER,,False,0,0,0,False,False
+traversability_semantic8,traversability_semantic,laptop_1,laptop,"protected, low",CAUTION,0.06,52,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic8,traversability_semantic,bottle_1,bottle,caution,CAUTION,0.208,62,254,AVOID,UNKNOWN,True,0,0,0,False,False
+traversability_semantic8,traversability_semantic,shelf_1,bookshelf,tall,AVOID,1.84,33,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic8,traversability_semantic,chair_1,chair,tall,AVOID,0.87,0,,none,AVOID,True,0,0,0,False,False
+traversability_semantic8,traversability_semantic,cabinet_1,file_cabinet,tall,AVOID,0.65,0,,none,AVOID,True,0,0,0,False,False
+traversability_semantic8,traversability_semantic,trash_bin_1,trash_bin,tall,AVOID,0.3,0,,none,AVOID,True,0,0,0,False,False
+traversability_semantic8,traversability_semantic,backpack_1,backpack,tall,AVOID,0.44,51,254,AVOID,,False,0,0,0,False,False
+traversability_semantic8,traversability_semantic,toolbox_1,toolbox,tall,AVOID,0.299,53,254,AVOID,CAUTION,True,0,0,0,False,False
+traversability_semantic8,traversability_semantic,side_table_1,side_table,tall,AVOID,0.64,0,,none,AVOID,True,0,0,0,False,False
+traversability_semantic9,traversability_semantic,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,26,200,CAUTION,CAUTION,True,0,0,0,False,False
+traversability_semantic9,traversability_semantic,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,36,75,STEP_OVER,,False,0,0,0,False,False
+traversability_semantic9,traversability_semantic,book_1,book,"safe, low",STEP_OVER,0.051,21,106,STEP_OVER,,False,2,0,2,True,True
+traversability_semantic9,traversability_semantic,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,31,55,STEP_OVER,STEP_OVER,True,0,0,0,False,False
+traversability_semantic9,traversability_semantic,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,84,40,STEP_OVER,STEP_OVER,True,0,0,0,False,False
+traversability_semantic9,traversability_semantic,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,96,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic9,traversability_semantic,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,85,40,STEP_OVER,,False,3,0,4,True,True
+traversability_semantic9,traversability_semantic,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,90,207,CAUTION,STEP_OVER,True,0,0,0,False,False
+traversability_semantic9,traversability_semantic,mug_white_1,cup,caution,CAUTION,0.115,89,254,AVOID,UNKNOWN,True,0,0,1,False,True
+traversability_semantic9,traversability_semantic,shoe_1,shoe,caution,CAUTION,0.124,93,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic9,traversability_semantic,plastic_cup_1,cup,caution,CAUTION,0.13,94,254,AVOID,STEP_OVER,True,0,0,0,False,False
+traversability_semantic9,traversability_semantic,laptop_1,laptop,"protected, low",CAUTION,0.06,90,254,AVOID,STEP_OVER,True,0,0,0,False,False
+traversability_semantic9,traversability_semantic,bottle_1,bottle,caution,CAUTION,0.208,26,254,AVOID,CAUTION,True,0,0,0,False,False
+traversability_semantic9,traversability_semantic,shelf_1,bookshelf,tall,AVOID,1.84,16,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic9,traversability_semantic,chair_1,chair,tall,AVOID,0.87,13,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic9,traversability_semantic,cabinet_1,file_cabinet,tall,AVOID,0.65,54,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic9,traversability_semantic,trash_bin_1,trash_bin,tall,AVOID,0.3,76,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic9,traversability_semantic,backpack_1,backpack,tall,AVOID,0.44,84,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic9,traversability_semantic,toolbox_1,toolbox,tall,AVOID,0.299,24,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic9,traversability_semantic,side_table_1,side_table,tall,AVOID,0.64,7,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic10,traversability_semantic,power_strip_1,power_strip,"safe, low",STEP_OVER,0.04,0,,none,,False,0,0,0,False,False
+traversability_semantic10,traversability_semantic,keyboard_1,keyboard,"safe, low",STEP_OVER,0.024,7,0,none,,False,0,0,0,False,False
+traversability_semantic10,traversability_semantic,book_1,book,"safe, low",STEP_OVER,0.051,0,,none,,False,0,0,0,False,False
+traversability_semantic10,traversability_semantic,saucer_1,plant_saucer,"safe, low",STEP_OVER,0.046,5,253,AVOID,STEP_OVER,True,0,0,0,False,False
+traversability_semantic10,traversability_semantic,cable_coil_1,cable,"safe, low",STEP_OVER,0.061,0,,none,STEP_OVER,True,0,0,0,False,False
+traversability_semantic10,traversability_semantic,pot_1,plant_pot,"safe, low",STEP_OVER,0.072,16,112,STEP_OVER,UNKNOWN,True,0,0,0,False,False
+traversability_semantic10,traversability_semantic,mug_blue_1,cup,"safe, low",STEP_OVER,0.095,8,0,none,,False,0,0,0,False,False
+traversability_semantic10,traversability_semantic,power_strip_2,power_strip,"safe, low",STEP_OVER,0.04,0,,none,AVOID,True,0,0,0,False,False
+traversability_semantic10,traversability_semantic,mug_white_1,cup,caution,CAUTION,0.115,0,,none,,False,0,0,0,False,False
+traversability_semantic10,traversability_semantic,shoe_1,shoe,caution,CAUTION,0.124,12,40,STEP_OVER,STEP_OVER,True,0,0,0,False,False
+traversability_semantic10,traversability_semantic,plastic_cup_1,cup,caution,CAUTION,0.13,24,200,CAUTION,CAUTION,True,0,0,0,False,False
+traversability_semantic10,traversability_semantic,laptop_1,laptop,"protected, low",CAUTION,0.06,9,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic10,traversability_semantic,bottle_1,bottle,caution,CAUTION,0.208,17,254,AVOID,CAUTION,True,0,0,0,False,False
+traversability_semantic10,traversability_semantic,shelf_1,bookshelf,tall,AVOID,1.84,0,,none,AVOID,True,0,0,0,False,False
+traversability_semantic10,traversability_semantic,chair_1,chair,tall,AVOID,0.87,0,,none,AVOID,True,0,0,0,False,False
+traversability_semantic10,traversability_semantic,cabinet_1,file_cabinet,tall,AVOID,0.65,0,,none,,False,0,0,0,False,False
+traversability_semantic10,traversability_semantic,trash_bin_1,trash_bin,tall,AVOID,0.3,0,,none,,False,0,0,0,False,False
+traversability_semantic10,traversability_semantic,backpack_1,backpack,tall,AVOID,0.44,0,,none,,False,0,0,0,False,False
+traversability_semantic10,traversability_semantic,toolbox_1,toolbox,tall,AVOID,0.299,33,254,AVOID,AVOID,True,0,0,0,False,False
+traversability_semantic10,traversability_semantic,side_table_1,side_table,tall,AVOID,0.64,102,200,CAUTION,,False,0,0,0,False,False

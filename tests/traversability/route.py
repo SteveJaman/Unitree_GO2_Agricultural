@@ -15,6 +15,8 @@ import sys
 CLEAR_M = 0.9
 MIN_LEG_M = 3.0
 N_GOALS = 3
+SPAWN_JITTER = 0.15   # m, fixed-route worlds only
+SPAWN_YAW = 0.17      # rad (about 10 degrees)
 FIXED = {"spawn": [0.0, 0.0, 0.0],
          "goals": [{"name": "goal_1_mid", "x": 5.0, "y": 0.0, "yaw": 0.0},
                    {"name": "goal_2_end", "x": 10.0, "y": 0.0, "yaw": 0.0},
@@ -38,7 +40,21 @@ def bounds(world):
     return min(xs), max(xs), min(ys), max(ys)
 
 
+def fixed(world, seed):
+    """A world with "fixed_route" (greenhouse_aisle): its own goals, and a seeded spawn
+    jitter (±SPAWN_JITTER m in x, half that in y, ±SPAWN_YAW rad) so trials differ."""
+    rng = random.Random(seed)
+    sx, sy, syaw = world["spawn"]
+    spawn = [round(sx + rng.uniform(-SPAWN_JITTER, SPAWN_JITTER), 3),
+             round(sy + rng.uniform(-SPAWN_JITTER / 2, SPAWN_JITTER / 2), 3),
+             round(syaw + rng.uniform(-SPAWN_YAW, SPAWN_YAW), 3)]
+    goals = [{"name": n, "x": x, "y": y, "yaw": 0.0} for n, x, y in world["goals"]]
+    return {"seed": seed, "spawn": spawn, "goals": goals}
+
+
 def sample(world, seed):
+    if world.get("fixed_route"):
+        return fixed(world, seed)
     rng = random.Random(seed)
     x0, x1, y0, y1 = bounds(world)
     objects = world["objects"]

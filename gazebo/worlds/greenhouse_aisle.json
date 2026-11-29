@@ -1,0 +1,250 @@
+{
+ "world": "greenhouse_aisle",
+ "spawn": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "goals": [
+  [
+   "goal_1_mid",
+   6.2,
+   0.0
+  ],
+  [
+   "goal_2_bay",
+   13.8,
+   0.0
+  ],
+  [
+   "goal_3_return",
+   0.0,
+   0.0
+  ]
+ ],
+ "fixed_route": true,
+ "standin_classes": [
+  "hose",
+  "lettuce",
+  "cable",
+  "seedling_tray",
+  "power_strip",
+  "toolbox",
+  "laptop",
+  "puddle",
+  "plant_saucer",
+  "spinach",
+  "bucket"
+ ],
+ "objects": [
+  {
+   "name": "hose_1",
+   "class": "hose",
+   "x": 1.6,
+   "y": 0.0,
+   "z": 0.0175,
+   "yaw": 0.0,
+   "sx": 0.035,
+   "sy": 1.38,
+   "sz": 0.035,
+   "height": 0.035,
+   "band": "step_over"
+  },
+  {
+   "name": "lettuce_1",
+   "class": "lettuce",
+   "x": 2.8,
+   "y": 0.53,
+   "z": 0.054,
+   "yaw": 0.0,
+   "sx": 0.274,
+   "sy": 0.278,
+   "sz": 0.108,
+   "height": 0.108,
+   "band": "blocked",
+   "protected": true
+  },
+  {
+   "name": "bottle_1",
+   "class": "bottle",
+   "x": 3.35,
+   "y": -0.5,
+   "z": 0.104,
+   "yaw": 0.0,
+   "sx": 0.087,
+   "sy": 0.087,
+   "sz": 0.208,
+   "height": 0.208,
+   "band": "caution"
+  },
+  {
+   "name": "cable_coil_1",
+   "class": "cable",
+   "x": 3.9,
+   "y": -0.15,
+   "z": 0.0305,
+   "yaw": 0.0,
+   "sx": 0.175,
+   "sy": 0.175,
+   "sz": 0.061,
+   "height": 0.061,
+   "band": "step_over"
+  },
+  {
+   "name": "seedling_tray_1",
+   "class": "seedling_tray",
+   "x": 4.9,
+   "y": -0.52,
+   "z": 0.035,
+   "yaw": 0.0,
+   "sx": 0.5,
+   "sy": 0.28,
+   "sz": 0.07,
+   "height": 0.07,
+   "band": "blocked",
+   "protected": true
+  },
+  {
+   "name": "power_strip_1",
+   "class": "power_strip",
+   "x": 7.4,
+   "y": 0.1,
+   "z": 0.02,
+   "yaw": 0.0,
+   "sx": 0.3,
+   "sy": 0.055,
+   "sz": 0.04,
+   "height": 0.04,
+   "band": "step_over"
+  },
+  {
+   "name": "toolbox_1",
+   "class": "toolbox",
+   "x": 8.3,
+   "y": 0.55,
+   "z": 0.1495,
+   "yaw": 0.0,
+   "sx": 0.51,
+   "sy": 0.218,
+   "sz": 0.299,
+   "height": 0.299,
+   "band": "blocked"
+  },
+  {
+   "name": "laptop_1",
+   "class": "laptop",
+   "x": 9.3,
+   "y": -0.5,
+   "z": 0.03,
+   "yaw": 1.5708,
+   "sx": 0.33,
+   "sy": 0.446,
+   "sz": 0.06,
+   "height": 0.06,
+   "band": "blocked",
+   "fragile": true,
+   "protected": true
+  },
+  {
+   "name": "puddle_1",
+   "class": "puddle",
+   "x": 10.2,
+   "y": 0.15,
+   "z": 0.0015,
+   "yaw": 0.0,
+   "sx": 0.6,
+   "sy": 0.45,
+   "sz": 0.003,
+   "height": 0.003,
+   "band": "caution"
+  },
+  {
+   "name": "saucer_1",
+   "class": "plant_saucer",
+   "x": 10.9,
+   "y": -0.3,
+   "z": 0.023,
+   "yaw": 0.0,
+   "sx": 0.311,
+   "sy": 0.31,
+   "sz": 0.046,
+   "height": 0.046,
+   "band": "step_over"
+  },
+  {
+   "name": "spinach_1",
+   "class": "spinach",
+   "x": 11.4,
+   "y": 0.52,
+   "z": 0.06,
+   "yaw": 0.0,
+   "sx": 0.277,
+   "sy": 0.258,
+   "sz": 0.12,
+   "height": 0.12,
+   "band": "blocked",
+   "protected": true
+  },
+  {
+   "name": "bucket_1",
+   "class": "bucket",
+   "x": 12.2,
+   "y": -0.54,
+   "z": 0.15,
+   "yaw": 0.0,
+   "sx": 0.24,
+   "sy": 0.24,
+   "sz": 0.3,
+   "height": 0.3,
+   "band": "blocked"
+  }
+ ],
+ "benches": [
+  {
+   "name": "bench_north",
+   "x": 6.25,
+   "y": 1.15,
+   "sx": 12.5,
+   "sy": 0.9,
+   "height": 0.8
+  },
+  {
+   "name": "bench_south",
+   "x": 6.25,
+   "y": -1.15,
+   "sx": 12.5,
+   "sy": 0.9,
+   "height": 0.8
+  }
+ ],
+ "walls": [
+  {
+   "name": "wall_north",
+   "x": 7.0,
+   "y": 1.6,
+   "sx": 17.0,
+   "sy": 0.1
+  },
+  {
+   "name": "wall_south",
+   "x": 7.0,
+   "y": -1.6,
+   "sx": 17.0,
+   "sy": 0.1
+  },
+  {
+   "name": "wall_west",
+   "x": -1.5,
+   "y": 0.0,
+   "sx": 0.1,
+   "sy": 3.2
+  },
+  {
+   "name": "wall_east",
+   "x": 15.5,
+   "y": 0.0,
+   "sx": 0.1,
+   "sy": 3.2
+  }
+ ]
+}

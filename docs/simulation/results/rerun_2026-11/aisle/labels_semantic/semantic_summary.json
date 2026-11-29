@@ -1,0 +1,105 @@
+{
+ "objects_labelled": 130,
+ "accuracy": 0.515,
+ "per_class": {
+  "STEP_OVER": {
+   "precision": 0.871,
+   "recall": 0.692,
+   "n_true": 39
+  },
+  "CAUTION": {
+   "precision": 0.268,
+   "recall": 0.55,
+   "n_true": 20
+  },
+  "AVOID": {
+   "precision": 0.659,
+   "recall": 0.558,
+   "n_true": 52
+  }
+ },
+ "unsafe_tall_labelled_low": 1,
+ "step_over_when_true_blocked": 4,
+ "unsafe_examples": [
+  {
+   "trial": "traversability_semantic7",
+   "object": "toolbox_1",
+   "true": "AVOID",
+   "true_h": 0.299,
+   "vlm": "CAUTION",
+   "messages": 400,
+   "measured": true
+  }
+ ],
+ "unmeasured_objects": 23,
+ "unmeasured_tall_held_at_caution": 0,
+ "unmeasured_note": "no LiDAR height: published CAUTION by the two-signal rule; not counted as unsafe",
+ "trials_with_semantic_log": 10,
+ "raw_vlm": {
+  "objects_labelled": 129,
+  "accuracy": 0.38,
+  "per_class": {
+   "STEP_OVER": {
+    "precision": 0.667,
+    "recall": 0.718,
+    "n_true": 39
+   },
+   "CAUTION": {
+    "precision": null,
+    "recall": 0.0,
+    "n_true": 20
+   },
+   "AVOID": {
+    "precision": 0.618,
+    "recall": 0.404,
+    "n_true": 52
+   }
+  },
+  "unsafe_tall_labelled_low": 4,
+  "step_over_when_true_blocked": 7,
+  "unsafe_examples": [
+   {
+    "trial": "traversability_semantic10",
+    "object": "toolbox_1",
+    "true": "AVOID",
+    "true_h": 0.299,
+    "vlm": "STEP_OVER",
+    "messages": 225,
+    "measured": true
+   },
+   {
+    "trial": "traversability_semantic6",
+    "object": "toolbox_1",
+    "true": "AVOID",
+    "true_h": 0.299,
+    "vlm": "STEP_OVER",
+    "messages": 343,
+    "measured": true
+   },
+   {
+    "trial": "traversability_semantic7",
+    "object": "toolbox_1",
+    "true": "AVOID",
+    "true_h": 0.299,
+    "vlm": "STEP_OVER",
+    "messages": 396,
+    "measured": true
+   },
+   {
+    "trial": "traversability_semantic9",
+    "object": "toolbox_1",
+    "true": "AVOID",
+    "true_h": 0.299,
+    "vlm": "STEP_OVER",
+    "messages": 393,
+    "measured": true
+   }
+  ],
+  "unmeasured_objects": 22,
+  "unmeasured_tall_held_at_caution": 0,
+  "unmeasured_note": "no LiDAR height: published CAUTION by the two-signal rule; not counted as unsafe"
+ },
+ "vlm_requests": 713,
+ "vlm_failed": 0,
+ "vlm_latency_s_median": 0.97
+}

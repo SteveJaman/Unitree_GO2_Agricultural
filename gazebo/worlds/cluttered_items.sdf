@@ -38,7 +38,7 @@
     <include><uri>model://file_cabinet_small</uri><name>cabinet_1</name><static>true</static><pose>5.955 2.585 0 0 0 0.0000</pose></include>
     <include><uri>model://trash_bin</uri><name>trash_bin_1</name><static>true</static><pose>8.200 1.800 0 0 0 0.0000</pose></include>
     <model name="backpack_1"><static>true</static><pose>5.6 1.5 0 0 0 2.0944</pose><link name="link"><collision name="c"><pose>0 0 0.2200 0 0 0</pose><geometry><box><size>0.358 0.369 0.44</size></box></geometry></collision><visual name="v"><pose>0 0 0.0 0.0000 0 0</pose><geometry><mesh><uri>model://Jansport_School_Backpack_Blue_Streak/meshes/model.obj</uri><scale>1.0 1.0 1.0</scale></mesh></geometry></visual></link></model>
-    <model name="toolbox_1"><static>true</static><pose>6.8 -1.7 0 0 0 0.3491</pose><link name="link"><collision name="c"><pose>0 0 0.1495 0 0 0</pose><geometry><box><size>0.51 0.218 0.299</size></box></geometry></collision><visual name="v"><pose>0 0 0.0 0.0000 0 0</pose><geometry><mesh><uri>model://Toolbox/meshes/Toolbox.dae</uri><scale>0.01 0.01 0.01</scale></mesh></geometry></visual></link></model>
+    <model name="toolbox_1"><static>true</static><pose>6.8 -1.7 0 0 0 0.3491</pose><link name="link"><collision name="c"><pose>0 0 0.1495 0 0 0</pose><geometry><box><size>0.51 0.218 0.299</size></box></geometry></collision><visual name="v"><pose>0 0 0.0 0.0000 0 0</pose><geometry><mesh><uri>model://Toolbox/meshes/Toolbox.dae</uri><scale>1.0 1.0 1.0</scale></mesh></geometry></visual></link></model>
     <include><uri>model://side_table_1</uri><name>side_table_1</name><static>true</static><pose>9.005 -2.645 0 0 0 0.0000</pose></include>
   </world>
 </sdf>

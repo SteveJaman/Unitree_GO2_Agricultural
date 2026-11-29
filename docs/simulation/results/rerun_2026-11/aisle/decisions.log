@@ -1,0 +1,13 @@
+# Decisions report: greenhouse_aisle
+30 trials from `/home/rlwagun/trav_results/aisle`; modes: traversability, traversability_semantic, traversability_oracle.
+
+## Trial outcomes
+
+Unit: the trial. p: Fisher exact against `traversability`; h: Cohen's h (small > 0.2, medium > 0.5, large > 0.8).
+
+| mode | trials | P1 protected contact | P3 false block | P2 legs reached | foot clearance, safe items | foot strikes (median per trial) |
+|---|---|---|---|---|---|---|
+| traversability | 10 | 0/10 (0 %, CI 0–28) | 0/10 (0 %, CI 0–28) | 30/30 (100 %) | 113/136 (83 %) | 3.0 |
+| traversability_semantic | 10 | 0/10 (0 %, CI 0–28); p = 1.000, h = +0.00 | 7/10 (70 %, CI 40–89); p = 0.003, h = +1.98 | 19/30 (63 %); per-trial MWU p = 0.002 | 67/77 (87 %) | 1.0 |
+| traversability_oracle | 10 | 0/10 (0 %, CI 0–28); p = 1.000, h = +0.00 | 0/10 (0 %, CI 0–28); p = 1.000, h = +0.00 | 17/30 (57 %); per-trial MWU p = 0.006 | 85/109 (78 %) | 2.5 |
+
