@@ -10,6 +10,9 @@
 #      go2-3d image and the RealSense on the Jetson, so the host rarely needs them)
 #   5. Ollama and the llava:7b model (~4.7 GB)
 #   6. The Docker images go2-lidar3d:local and go2-3d:local (first build: long)
+#   7. This repo's ROS packages (explore panel, traversability plugins, messages),
+#      built in the go2-lidar3d container when it exists (sync_ws_packages.sh;
+#      otherwise the first wifi_nav.sh session builds them)
 #
 # Not covered (see docs/setup/setup.md): passwordless SSH to the robot, the arm
 # calibration, the UDP buffer sysctl, the NVIDIA driver.
@@ -133,8 +136,6 @@ if [ "${WITH_TRAV}" = 1 ]; then
         else
             problem "add-traversability-layers.sh did not apply (see the message above)"
         fi
-        [ -d "${NAV2_WIFI_DIR}/ws/install/semantic_traversability_layer" ] || \
-            problem "semantic_traversability_layer is not built in ${NAV2_WIFI_DIR}/ws: wifi_3d_nav.sh --semantic needs it"
     else
         problem "traversability layout skipped: no upstream repo"
     fi
@@ -216,6 +217,23 @@ if [ "${DOCKER_OK}" = 1 ]; then
     fi
 else
     problem "Docker images skipped: Docker is not usable yet"
+fi
+
+# 7. This repo's ROS packages in the go2-lidar3d workspace ----------------------
+# The explore panel, the traversability costmap plugins and their messages are
+# copied into the container's /ws/src and built there (sync_ws_packages.sh).
+# wifi_nav.sh does the same at every session start, so edits are picked up.
+SYNC="${REPO_DIR}/scripts/tools/sync_ws_packages.sh"
+if [ "${DOCKER_OK}" = 1 ] && docker ps -a --format '{{.Names}}' | grep -qx go2-lidar3d; then
+    docker start go2-lidar3d >/dev/null 2>&1 && sleep 2
+    if "${SYNC}"; then
+        echo "[✓] Repo ROS packages built in go2-lidar3d (explore panel, traversability layer, messages)"
+    else
+        problem "could not build the repo's ROS packages in go2-lidar3d (see above; rerun ${SYNC})"
+    fi
+elif [ "${DOCKER_OK}" = 1 ]; then
+    echo "[-] Repo ROS packages (explore panel, traversability layer): built by the first"
+    echo "    wifi_nav.sh session, which creates the go2-lidar3d container"
 fi
 
 # Summary ---------------------------------------------------------------------

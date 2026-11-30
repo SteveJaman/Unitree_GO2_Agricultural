@@ -858,7 +858,7 @@ if [ "${EXPLORE}" = "true" ]; then
        2>/dev/null; then
         echo "[checks] go2_explore_panel built .................. OK"
     else
-        echo "[checks] go2_explore_panel built .................. MISSING"
+        echo "[checks] go2_explore_panel built .................. MISSING (built at session start: tools/sync_ws_packages.sh)"
     fi
 fi
 
@@ -961,6 +961,10 @@ if ! ensure_container; then
     exit 1
 fi
 pin_container_numpy
+# This repo's ROS packages (explore panel, traversability plugins, messages):
+# copied into /ws/src and built when their source changed since the last session.
+CONTAINER_NAME="${CONTAINER_NAME}" "${SCRIPT_DIR}/../tools/sync_ws_packages.sh" ||
+    echo "[ws-sync] WARN: continuing without them: no Auto Explore panel in RViz, and --semantic will not load."
 [ "${CAMERA}" = "true" ] && ensure_container_opencv
 check_dds_bind || exit 1
 [ "${SIM}" != "true" ] && realsense_session_hook

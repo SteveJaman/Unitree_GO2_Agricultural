@@ -167,7 +167,8 @@ class VlmReasoning(Node):
                 f"({self.dock[0]:.2f}, {self.dock[1]:.2f}) in {self.map_frame}"
             )
 
-    def on_image(self, msg):
+    # check_rl: doesn't look good with the following implementation as the image swap looks wrong
+    def on_image(self, msg): 
         self.image = msg
         self.last_image = msg
 
@@ -275,16 +276,16 @@ class VlmReasoning(Node):
             return
         if now - self.last_action < self.cooldown:
             return
-        self.last_action = now
-        self.blocked_count = 0
+        self.last_action = now 
+        self.blocked_count = 0 
         self.get_logger().warn(
             "path BLOCKED (confirmed): pausing the explorer, returning to the dock"
         )
         self.resume_pub.publish(Bool(data=False))
         time.sleep(1.0)  # worker thread: let the explorer finish its stop first
-        goal = PoseStamped()
-        goal.header.frame_id = self.map_frame
-        goal.header.stamp = self.get_clock().now().to_msg()
+        goal = PoseStamped() 
+        goal.header.frame_id = self.map_frame 
+        goal.header.stamp = self.get_clock().now().to_msg() 
         goal.pose.position.x, goal.pose.position.y = self.dock[0], self.dock[1]
         goal.pose.orientation.z = math.sin(self.dock[2] / 2.0)
         goal.pose.orientation.w = math.cos(self.dock[2] / 2.0)

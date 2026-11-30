@@ -147,6 +147,47 @@ Folders: [`config/`](../../config/) · [`docs/`](../) · [`scripts/`](../../scri
 
 ---
 
+## ROS packages in the nav container
+
+Nav2 and RViz run in the `go2-lidar3d` container, whose workspace `/ws` is
+`~/files/go2-nav2-wifi/ws` on the host. It only mounts go2-nav2-wifi's own
+`go2_nav2` and `go2_description`, so three packages from this repo's
+[`src/`](../../src/) are **copied** into `/ws/src` and built there:
+
+| Package | Used by |
+|---|---|
+| `go2_explore_panel` | RViz "Auto Explore" START / STOP panel |
+| `go2_semantic_msgs` | Messages for the semantic layer |
+| `semantic_traversability_layer` | `HeightBandLayer`, `SemanticCostmapLayer` (`--semantic`) |
+
+[`sync_ws_packages.sh`](../../scripts/tools/sync_ws_packages.sh) does the copy
+and the `colcon build`. It keeps a hash of each package's files and redoes only
+the packages that changed (a message change also rebuilds the layer).
+
+**When an edit takes effect:** `wifi_nav.sh` (and so `wifi_3d_nav.sh`) runs the
+sync at the start of every session, so an edit to these packages is built by
+the next session. Save, stop the session (Ctrl+C), start it again. A running
+Nav2 or RViz never picks up a rebuilt plugin; it must restart. To build without
+a session, with the container running:
+
+```bash
+./scripts/tools/sync_ws_packages.sh           # build what changed
+./scripts/tools/sync_ws_packages.sh --check   # only report
+./scripts/tools/sync_ws_packages.sh --force   # rebuild all three
+```
+
+Edit these packages in this repo, never in `~/files/go2-nav2-wifi/ws/src/`:
+the copies there are replaced by the next sync. Python nodes under
+[`scripts/nodes/`](../../scripts/nodes/) need none of this; the sessions run
+them from this repo or copy them in at start.
+
+Not synced: `legged_mppi_critic` (the MPPI step-over critic). It is only used by
+the Gazebo trials, which run it from a separate colcon workspace built with the
+`go2-3d:local` image (`MPPI_WS`, default `~/files/ws_mppi`; see
+[`tests/traversability/run_all.sh`](../../tests/traversability/run_all.sh)).
+
+---
+
 ## Lint and format
 
 Lint and format checks run automatically on `git commit` once pre-commit is

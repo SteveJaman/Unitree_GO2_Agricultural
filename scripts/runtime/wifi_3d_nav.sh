@@ -1141,8 +1141,13 @@ else
 fi
 export TRAV_STEP_OVER
 if [ "${TRAV_SEMANTIC}" = "true" ]; then
-    [ -d "${NAV2_WIFI_DIR}/ws/install/semantic_traversability_layer" ] || \
-        die "--semantic: the semantic_traversability_layer plugin is not built in ${NAV2_WIFI_DIR}/ws (colcon build src/semantic_traversability_layer first)."
+    # wifi_nav.sh rebuilds it when its source changed (tools/sync_ws_packages.sh);
+    # the first build needs the go2-lidar3d container, which wifi_nav.sh creates.
+    if [ ! -d "${NAV2_WIFI_DIR}/ws/install/semantic_traversability_layer" ]; then
+        docker start "${CONTAINER_NAME}" >/dev/null 2>&1 && sleep 2 &&
+            CONTAINER_NAME="${CONTAINER_NAME}" "${REPO_DIR}/scripts/tools/sync_ws_packages.sh" ||
+            die "--semantic: the semantic_traversability_layer plugin is not built, and ${CONTAINER_NAME} is not there to build it in. Run one session without --semantic first (it creates the container and builds the plugin), or ./scripts/tools/sync_ws_packages.sh with the container running."
+    fi
     echo "[3d] Traversability costmap layout (add-traversability-layers.sh, edits ${NAV2_WIFI_DIR})..."
     TARGET_REPO="${NAV2_WIFI_DIR}" GO2_CONTAINER="${CONTAINER_NAME}" bash "${TRAV_ADD}" 2>&1 | sed 's/^/    /' ||
         die "--semantic: add-traversability-layers.sh failed (see above); the costmap was not changed as asked."

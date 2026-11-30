@@ -120,6 +120,9 @@ Optional costmap features, per session (each is undone by a session without it):
   camera + LiDAR fusion ([voxel_costmap.md](../navigation/voxel_costmap.md)).
 - `--semantic` (`--hardware`, `--send-gait`): traversability layout for the
   real dog; `./scripts/setup.sh --with-traversability` applies it once at setup.
+  Its costmap plugins are built in the `go2-lidar3d` container by the first
+  `wifi_nav.sh` session, so on a new workstation run one session without
+  `--semantic` first (or `--sim`).
   Read [traversability_handoff.md](../hardware/traversability_handoff.md) first.
 
 Every session: dog standing at the dock, then
@@ -155,17 +158,22 @@ terminal to end. The physical remote is the emergency stop.
 4. Recreates the container if it was created for an old host or robot IP.
    Pins `numpy<1.25` inside it (prevents `ValueError: numpy.dtype size changed`).
    With no internet it warns and carries on.
-5. Checks that the container's DDS config never references the arm interface
+5. Builds this repo's ROS packages in the container when their source changed
+   since the last session: the Auto Explore RViz panel, the traversability
+   costmap plugins and their messages
+   ([`sync_ws_packages.sh`](../../scripts/tools/sync_ws_packages.sh)). The first
+   session builds them all (~20 s).
+6. Checks that the container's DDS config never references the arm interface
    (a config left over from an older session is just noted; the new session rewrites it)
-6. Relay: with Jetson compute (the default, `GO2_LIDAR3D_COMPUTE=jetson`),
+7. Relay: with Jetson compute (the default, `GO2_LIDAR3D_COMPUTE=jetson`),
    `mapping.sh` starts the robot relay and motion bridge itself, so
    `wifi_nav.sh` doesn't start one. Otherwise it SSHes into the Jetson, kills
    any relay holding port 17999, starts `robot-relay-wifi.sh` in FULL mode
    with the current `GO2_HOST_IP`, and waits for "FULL mode confirmed on
    port 17999"
-7. Launches Nav2 + RViz via `mapping.sh --3d --nav`
-8. After 20 s: starts the frontier explorer and camera relay
-9. On Ctrl+C: stops exploration, kills helpers, stops the Jetson relay, brings down Docker
+8. Launches Nav2 + RViz via `mapping.sh --3d --nav`
+9. After 20 s: starts the frontier explorer and camera relay
+10. On Ctrl+C: stops exploration, kills helpers, stops the Jetson relay, brings down Docker
 
 ## Arm — one-time setup
 

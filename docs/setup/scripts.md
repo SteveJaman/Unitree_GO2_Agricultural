@@ -20,6 +20,9 @@ Prints `[✓]` for what is there, `[...] Installing` for what it adds, and a lis
 of anything left to fix (exit 1). `--with-traversability` also applies the
 traversability costmap layout
 ([`add-traversability-layers.sh`](../../scripts/tools/add-traversability-layers.sh)).
+When the `go2-lidar3d` container exists, it also builds this repo's ROS packages
+in it ([`sync_ws_packages.sh`](../../scripts/tools/sync_ws_packages.sh)); on a new
+workstation the first `wifi_nav.sh` session does that instead.
 
 ## Runtime ([`scripts/runtime/`](../../scripts/runtime/))
 
@@ -100,6 +103,7 @@ logs `go2-nav2-wifi/ws/log/3d/traversability/`), and by the sim trials
 | [`rviz_add_camera.py`](../../scripts/tools/rviz_add_camera.py) | Adds Front camera / LiDAR on camera / 3D map displays to the session RViz layouts (run by `wifi_nav.sh`) |
 | [`nav2_camera_source.py`](../../scripts/tools/nav2_camera_source.py) | Adds/removes the `camera` obstacle source in go2-nav2-wifi's `lidar3d_planner.yaml` (run by `wifi_nav.sh`); works alongside other sources such as YOLO's |
 | [`nav2_voxel_layer.py`](../../scripts/tools/nav2_voxel_layer.py) | `--voxel`: switches the 3D stack's obstacle layer to a Nav2 `VoxelLayer` on the self-filtered LiDAR, and back (run by `wifi_nav.sh`; byte-exact undo). See [voxel_costmap.md](../navigation/voxel_costmap.md) |
+| [`sync_ws_packages.sh`](../../scripts/tools/sync_ws_packages.sh) | Copies `go2_semantic_msgs`, `semantic_traversability_layer` and `go2_explore_panel` into `go2-lidar3d:/ws/src` and builds them, only those whose source changed (hash in `/ws/build/.go2-sync/`). Run by `wifi_nav.sh` at every session start; `--check` reports, `--force` rebuilds all. See [development.md](development.md#ros-packages-in-the-nav-container) |
 | [`add-traversability-layers.sh`](../../scripts/tools/add-traversability-layers.sh) | `--semantic`: height band in the local costmap, semantic layer in both, old global height band removed; edits go2-nav2-wifi's planner YAML, controller launch file and `setup.py` (`--undo`, `--check`; `TARGET_REPO` for a mock) |
 | [`world_objects.py`](../../scripts/tools/world_objects.py) | A Gazebo world's object list (`cluttered_items`, `lab_office`) for the sim's ground-truth detector (`--sim --semantic`) |
 | [`check_self_points.py`](../../scripts/tools/check_self_points.py) | Pre-session check: counts the robot's own body points in `/lidar3d/registered` and `/lidar3d/obstacle_points` |
