@@ -1291,7 +1291,6 @@ class FrontierExplorer(Node):
         # which creates phantom frontiers at the map boundaries.
         padded = np.pad(grid == -1, 1, mode='constant', constant_values=False)
         unknown_d = (
-            
             padded[:-2, 1:-1] | padded[2:, 1:-1] |
             padded[1:-1, :-2] | padded[1:-1, 2:])
         return free & unknown_d

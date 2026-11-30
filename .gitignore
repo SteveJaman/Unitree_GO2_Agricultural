@@ -51,3 +51,7 @@ cal.json
 unitree_sdk2_python/
 results/*_frames.csv
 results/species/*_frames.csv
+
+# Model weights ultralytics downloads into the folder it is run from (e.g. yolo11s.pt);
+# the stack uses ~/.cache/go2-yolo, /ws/.torch/hub or the image copy, never the repo root
+/*.pt

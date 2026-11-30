@@ -68,6 +68,7 @@ then [architecture](architecture.md), then [status](status.md).
 | [GPU rendering](simulation/gpu_rendering.md) | `SIM_GL`: Gazebo on the Intel or NVIDIA graphics instead of the CPU |
 | [Indoor lab world](simulation/lab_office.md) | The furnished 7-room lab world and the drive-mode trials |
 | [Traversability in simulation](simulation/traversability_sim.md) | Height bands, gait, backstop and semantic layer: the full sim record |
+| [Greenhouse aisle](simulation/greenhouse_aisle.md) | Semantic decisions in a narrow aisle: pre-registered plan, VLM vs true-label oracle, Nov 2026 re-run results ([`results/rerun_2026-11/`](simulation/results/rerun_2026-11/)) |
 | [Hydroponic station trial](simulation/hydroponic_trial.md) | End-to-end MoveIt 2 + Nav2 mission at a hydroponic rack |
 | [Plant inspection: arm orbit study](plant_inspection/README.md) | The D1 + claw D435i orbiting NFT 4-6 plants from the parked Go2 in Gazebo: reach frontier, 5 species, early stop, figures, videos, equations, how to run it |
 | [Unity simulation](simulation/unity.md) | The explorer and Nav2 in the CMU Unity sim |
