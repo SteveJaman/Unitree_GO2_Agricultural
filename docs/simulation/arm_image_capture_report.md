@@ -307,6 +307,71 @@ C C C C C   C C C C C   . C C C .   . . . . .      columns: y = -0.20 ... +0.20 
 
 ![Centre, far-left and highest-reachable views with depth](../plant_inspection/figures/grid_capture_samples.jpg)
 
+**All views.** Figure 5.5 shows every image of the grid, laid out like the map above: one block per
+height (highest first), one row per x and one column per y. Grey tiles have no image, and each
+shows why. Under each image are the camera's measured orientation and its distance to the plant
+centroid.
+
+![Every grid point: the 32 captured RGB images with their camera orientation; grey tiles are unreachable or failed points](../plant_inspection/figures/grid_capture_all_views.jpg)
+
+*Figure 5.5. The dense grid, all 60 points (source:
+[`grid_contact_sheet.py`](../../scripts/tools/plant_study/grid_contact_sheet.py)).*
+
+The orientations come from the camera's measured pose (`cam_world_q*` in `metadata.csv`), turned
+into the arm-base frame (x towards the plant, y to the left, z up):
+
+- **yaw**: the heading of the optical axis about z. 0° looks straight along x; positive turns left.
+- **tilt**: the optical axis's elevation. Positive looks up.
+- **roll**: the rotation about the optical axis. It is 0° unless roll 0 had no IK solution; then
+  ±30° was used (two views at z = 0.65).
+- **aim error**: the angle between the optical axis and the line from the camera to the plant
+  centroid (Gazebo ground truth).
+
+The camera points at the plant within **1.4° on average (2.9° at worst)**. Yaw follows y: about
+±15° at y = ±0.10 m and ±25–32° at ±0.20 m. Tilt follows z: about +26–29° at z = 0.65 m, +10–15°
+at 0.75 m and level (−2° to 0°) at 0.85 m. No reachable view tilts down onto the plant, the gap
+already noted above.
+
+Table 5.5. Every captured view, sorted by z, then x, then y. The quaternion is camera_link in the
+Gazebo world frame (x out of the lens).
+
+<!-- grid-views-table -->
+| # | Image | x | y | z (m) | yaw (°) | tilt (°) | roll (°) | aim error (°) | distance (m) | quaternion world (qx, qy, qz, qw) |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | `img_x0.40_y-0.10_z0.65` | 0.40 | -0.10 | 0.65 | +15.1 | +25.2 | -30.0 | 0.7 | 0.449 | -0.223, -0.242, 0.066, 0.942 |
+| 2 | `img_x0.40_y0.10_z0.65` | 0.40 | +0.10 | 0.65 | -14.5 | +25.7 | +29.6 | 0.9 | 0.446 | 0.220, -0.245, -0.063, 0.942 |
+| 3 | `img_x0.45_y-0.20_z0.65` | 0.45 | -0.20 | 0.65 | +30.6 | +25.3 | +0.7 | 1.6 | 0.443 | 0.064, -0.210, 0.259, 0.941 |
+| 4 | `img_x0.45_y-0.10_z0.65` | 0.45 | -0.10 | 0.65 | +16.8 | +28.6 | +0.0 | 0.4 | 0.405 | 0.036, -0.244, 0.142, 0.959 |
+| 5 | `img_x0.45_y0.00_z0.65` | 0.45 | +0.00 | 0.65 | -0.3 | +29.1 | +0.5 | 1.6 | 0.392 | 0.004, -0.252, -0.001, 0.968 |
+| 6 | `img_x0.45_y0.10_z0.65` | 0.45 | +0.10 | 0.65 | -16.1 | +28.6 | +0.9 | 0.5 | 0.403 | -0.027, -0.246, -0.134, 0.960 |
+| 7 | `img_x0.45_y0.20_z0.65` | 0.45 | +0.20 | 0.65 | -30.7 | +26.4 | +1.6 | 1.0 | 0.439 | -0.048, -0.224, -0.255, 0.940 |
+| 8 | `img_x0.35_y-0.20_z0.75` | 0.35 | -0.20 | 0.75 | +25.6 | +9.9 | +0.4 | 2.2 | 0.491 | 0.022, -0.083, 0.220, 0.972 |
+| 9 | `img_x0.35_y-0.10_z0.75` | 0.35 | -0.10 | 0.75 | +14.3 | +11.9 | -0.5 | 1.6 | 0.463 | 0.009, -0.103, 0.122, 0.987 |
+| 10 | `img_x0.35_y0.00_z0.75` | 0.35 | +0.00 | 0.75 | +1.6 | +12.3 | -0.8 | 1.8 | 0.452 | -0.006, -0.107, 0.012, 0.994 |
+| 11 | `img_x0.35_y0.10_z0.75` | 0.35 | +0.10 | 0.75 | -11.0 | +11.8 | -0.3 | 2.0 | 0.461 | -0.012, -0.102, -0.097, 0.990 |
+| 12 | `img_x0.35_y0.20_z0.75` | 0.35 | +0.20 | 0.75 | -24.4 | +10.8 | +0.7 | 0.9 | 0.488 | -0.014, -0.093, -0.211, 0.973 |
+| 13 | `img_x0.40_y-0.20_z0.75` | 0.40 | -0.20 | 0.75 | +26.9 | +12.2 | -0.2 | 0.9 | 0.454 | 0.023, -0.104, 0.231, 0.967 |
+| 14 | `img_x0.40_y-0.10_z0.75` | 0.40 | -0.10 | 0.75 | +14.1 | +12.2 | +0.3 | 2.0 | 0.415 | 0.016, -0.105, 0.123, 0.987 |
+| 15 | `img_x0.40_y0.00_z0.75` | 0.40 | +0.00 | 0.75 | +0.4 | +13.8 | +0.6 | 0.3 | 0.402 | 0.005, -0.120, 0.004, 0.993 |
+| 16 | `img_x0.40_y0.10_z0.75` | 0.40 | +0.10 | 0.75 | -15.5 | +13.1 | +1.4 | 2.9 | 0.413 | -0.004, -0.114, -0.133, 0.985 |
+| 17 | `img_x0.40_y0.20_z0.75` | 0.40 | +0.20 | 0.75 | -27.6 | +12.3 | +1.2 | 1.6 | 0.444 | -0.015, -0.107, -0.236, 0.966 |
+| 18 | `img_x0.45_y-0.20_z0.75` | 0.45 | -0.20 | 0.75 | +31.6 | +12.2 | +0.6 | 2.5 | 0.407 | 0.034, -0.101, 0.268, 0.958 |
+| 19 | `img_x0.45_y-0.10_z0.75` | 0.45 | -0.10 | 0.75 | +18.5 | +15.2 | -1.2 | 2.9 | 0.370 | 0.010, -0.132, 0.154, 0.979 |
+| 20 | `img_x0.45_y0.00_z0.75` | 0.45 | +0.00 | 0.75 | +1.5 | +15.4 | -1.1 | 1.7 | 0.352 | -0.008, -0.134, 0.008, 0.991 |
+| 21 | `img_x0.45_y0.10_z0.75` | 0.45 | +0.10 | 0.75 | -15.4 | +14.3 | +0.1 | 0.7 | 0.365 | -0.016, -0.124, -0.136, 0.983 |
+| 22 | `img_x0.45_y0.20_z0.75` | 0.45 | +0.20 | 0.75 | -30.8 | +13.2 | +0.2 | 1.7 | 0.403 | -0.029, -0.111, -0.267, 0.957 |
+| 23 | `img_x0.35_y-0.20_z0.85` | 0.35 | -0.20 | 0.85 | +26.2 | -1.7 | +0.2 | 2.3 | 0.483 | -0.002, 0.015, 0.224, 0.975 |
+| 24 | `img_x0.35_y-0.10_z0.85` | 0.35 | -0.10 | 0.85 | +12.9 | -0.2 | -0.2 | 0.8 | 0.455 | -0.002, 0.002, 0.113, 0.994 |
+| 25 | `img_x0.35_y0.00_z0.85` | 0.35 | +0.00 | 0.85 | -0.2 | -0.7 | -0.2 | 1.0 | 0.441 | -0.002, 0.006, 0.000, 1.000 |
+| 26 | `img_x0.35_y0.10_z0.85` | 0.35 | +0.10 | 0.85 | -11.5 | -0.8 | +0.9 | 0.9 | 0.453 | 0.008, 0.006, -0.099, 0.995 |
+| 27 | `img_x0.40_y-0.10_z0.85` | 0.40 | -0.10 | 0.85 | +14.7 | -0.8 | -0.8 | 0.3 | 0.410 | -0.008, 0.006, 0.123, 0.992 |
+| 28 | `img_x0.40_y0.00_z0.85` | 0.40 | +0.00 | 0.85 | +0.0 | -0.6 | -0.9 | 0.9 | 0.394 | -0.008, 0.005, -0.005, 1.000 |
+| 29 | `img_x0.40_y0.10_z0.85` | 0.40 | +0.10 | 0.85 | -13.0 | -1.8 | +0.9 | 2.0 | 0.401 | 0.010, 0.014, -0.128, 0.992 |
+| 30 | `img_x0.45_y-0.10_z0.85` | 0.45 | -0.10 | 0.85 | +17.0 | -1.7 | -0.5 | 1.5 | 0.354 | -0.007, 0.014, 0.154, 0.988 |
+| 31 | `img_x0.45_y0.00_z0.85` | 0.45 | +0.00 | 0.85 | +1.1 | -1.2 | +0.5 | 1.0 | 0.344 | 0.004, 0.010, 0.016, 1.000 |
+| 32 | `img_x0.45_y0.10_z0.85` | 0.45 | +0.10 | 0.85 | -15.1 | -1.3 | +0.3 | 1.4 | 0.351 | 0.005, 0.011, -0.143, 0.990 |
+<!-- /grid-views-table -->
+
 ### 5.6 Data-bridge validation
 
 The exported dataset contains all 60 views with **no format deviations** from the SSL-Semantic-NBV
@@ -435,6 +500,7 @@ the synthetic disease baseline provide the inputs for the next stage, laid out i
 | Station reach | `python3 scripts/tools/plant_study/station_reach_check.py --urdf <d1 urdf> --out results/station_reach` | `results/station_reach/` |
 | Grid capture | `./scripts/runtime/run_grid_capture.sh` (then `--resume`) | `data/grid_capture_baseline/` |
 | SSL export | `python3 scripts/tools/plant_study/ssl_nbv_export.py` | `data/grid_capture_baseline/ssl_nbv/` |
+| All-views figure and Table 5.5 | `python3 scripts/tools/plant_study/grid_contact_sheet.py` | `docs/plant_inspection/figures/grid_capture_all_views.jpg`, the report |
 | Lesions and detector | `build_lesion_lettuce.py`, `build_cropking_nft46_world.py --lesion`, `lettuce_dataset.py --classes …` | see [`disease_baseline.md`](../plant_inspection/disease_baseline.md) |
 
 Raw images, the exported point clouds, model weights and videos are kept out of git (sizes); every
