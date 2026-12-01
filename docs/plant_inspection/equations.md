@@ -35,7 +35,7 @@ collisions) are 55° to more than 138° tighter in every cell
 sideways onto a plant 0.36 m above the shoulder while keeping it level (wrist dexterity), not
 radial reach. The wrist-centre variant W = C − a x_c − b z_c, |W − S| ≤ L (a = 0.163 m,
 b = 0.054 m, S the shoulder at 0.4796 m, L = 0.479 m) is computed by
-`scripts/tools/orbit_reach_check.py` alongside.
+`scripts/tools/plant_study/orbit_reach_check.py` alongside.
 
 ## E2: shells and the observable semi-sphere
 

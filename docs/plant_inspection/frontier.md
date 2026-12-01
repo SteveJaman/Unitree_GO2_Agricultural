@@ -92,7 +92,7 @@ camera up as near vertical as the look-at allows (roll 0, ±30° tried).
    with MoveIt's planning scene for the dog parked at d (Go2 body and legs, rack, the plants), the
    azimuth limit per shell: damped-least-squares IK continued in azimuth (5° steps, then 1°), every
    solution checked with `/check_state_validity`; KDL (`/compute_ik`) as a last resort.
-3. **Reach-only frontier** (`scripts/tools/orbit_reach_check.py`, host): the same IK with joint
+3. **Reach-only frontier** (`scripts/tools/plant_study/orbit_reach_check.py`, host): the same IK with joint
    limits only (no collisions), roll 0, and the reachable elevations at az 0.
 4. **Dog vs rack**: the parked dog's rear legs (0.37 m behind its centre) against the reservoir
    under the channels.

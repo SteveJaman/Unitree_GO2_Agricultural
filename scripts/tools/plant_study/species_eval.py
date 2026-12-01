@@ -2,7 +2,7 @@
 """
 species_eval.py: the species ladder's detector table (mAP50 / mAP50-95 per species).
 
-  python3 scripts/tools/species_eval.py --out results/species_map.csv
+  python3 scripts/tools/plant_study/species_eval.py --out results/species_map.csv
 
 For each species: ~/.cache/go2-yolo/<species>_yolo11s.pt evaluated with ultralytics' val on
 the held-out split of ~/.cache/go2-yolo/<species>_dataset (every 8th generated frame,

@@ -2,7 +2,7 @@
 """
 wrist_video.py: V2, the wrist camera of one orbit per species and shell, with the YOLO box.
 
-  python3 scripts/tools/wrist_video.py --runs SWEEP/runs --species basil --out-dir VIDEO_DIR
+  python3 scripts/tools/plant_study/wrist_video.py --runs SWEEP/runs --species basil --out-dir VIDEO_DIR
 
 For each shell, the representative run is the one with the most executed waypoints of that
 shell (ties: the first plant). Its logged wrist frames (5 per waypoint, captured after the arm

@@ -3,7 +3,7 @@
 station_reach_check.py: how much of the view sphere around a plant the D1 + claw camera can reach
 when the dog may park at several stations along the rack, against a single park.
 
-  python3 scripts/tools/station_reach_check.py --urdf D1_URDF --out results/station_reach
+  python3 scripts/tools/plant_study/station_reach_check.py --urdf D1_URDF --out results/station_reach
 
 The orbit study parks the dog once (stand-off d, tail-first) and the arm reaches only a narrow
 slice of the view sphere (az about +-40 deg level, 0 deg from above). A mobile base can add

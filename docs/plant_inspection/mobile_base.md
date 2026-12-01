@@ -13,8 +13,8 @@ rack. Does that widen what the arm can reach?
 
 ## Method
 
-`scripts/tools/station_reach_check.py`, the same damped-least-squares IK and joint limits as
-[`orbit_reach_check.py`](../../scripts/tools/orbit_reach_check.py).
+`scripts/tools/plant_study/station_reach_check.py`, the same damped-least-squares IK and joint limits as
+[`orbit_reach_check.py`](../../scripts/tools/plant_study/orbit_reach_check.py).
 
 - **Views:** the camera on a sphere of radius r around the plant centre, in the *world* frame
   (azimuth −90…90° in 10° steps, elevation −20, −10, 0, +10, +15°): 95 views per plant. The same

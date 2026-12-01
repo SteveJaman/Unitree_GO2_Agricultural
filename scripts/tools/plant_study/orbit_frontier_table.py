@@ -2,9 +2,9 @@
 """
 orbit_frontier_table.py: the frontier table of a run_orbit_sweep.sh output folder.
 
-  python3 scripts/tools/orbit_frontier_table.py SWEEP_DIR                 # markdown table
-  python3 scripts/tools/orbit_frontier_table.py SWEEP_DIR --list runnable # "d r" of cells to orbit
-  python3 scripts/tools/orbit_frontier_table.py SWEEP_DIR --list full     # cells reaching every waypoint
+  python3 scripts/tools/plant_study/orbit_frontier_table.py SWEEP_DIR                 # markdown table
+  python3 scripts/tools/plant_study/orbit_frontier_table.py SWEEP_DIR --list runnable # "d r" of cells to orbit
+  python3 scripts/tools/plant_study/orbit_frontier_table.py SWEEP_DIR --list full     # cells reaching every waypoint
 
 Per cell (SWEEP_DIR/cells.tsv: analytic class; SWEEP_DIR/frontier/d*_r*.json: IK limits):
   feasible  every orbit waypoint reachable: eq to +-90, top and under to +-60 deg

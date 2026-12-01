@@ -168,14 +168,14 @@ for c in "${CELLS_FRONTIER[@]}"; do
     mkdir -p "$OUT/frontier"
     docker cp "$SIM:/tmp/orbit_out/frontier_d$1_r$2/frontier.json" "$OUT/frontier/d$1_r$2.json" >/dev/null 2>&1
 done
-python3 "$REPO/scripts/tools/orbit_frontier_table.py" "$OUT" | tee "$OUT/frontier.md"
+python3 "$REPO/scripts/tools/plant_study/orbit_frontier_table.py" "$OUT" | tee "$OUT/frontier.md"
 [ "$FRONTIER_ONLY" = 1 ] && exit 0
 
 # ---------------------------------------------------------------- 3. orbits
-mapfile -t RUN_CELLS < <(python3 "$REPO/scripts/tools/orbit_frontier_table.py" "$OUT" --list runnable)
+mapfile -t RUN_CELLS < <(python3 "$REPO/scripts/tools/plant_study/orbit_frontier_table.py" "$OUT" --list runnable)
 # repeats: on the 5 runnable cells with the widest total azimuth reach (no cell reaches every
 # waypoint since the first frontier, so "the feasible cells" of the plan are these)
-mapfile -t FULL_CELLS < <(python3 "$REPO/scripts/tools/orbit_frontier_table.py" "$OUT" --list best)
+mapfile -t FULL_CELLS < <(python3 "$REPO/scripts/tools/plant_study/orbit_frontier_table.py" "$OUT" --list best)
 run_cell() {  # run_cell d r rep
     local rid="d$1_r$2_t$3"
     if ! tracker_ok; then

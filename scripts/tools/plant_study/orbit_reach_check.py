@@ -3,7 +3,7 @@
 orbit_reach_check.py: reach-only azimuth limits of the orbit (no collisions), observed by IK
 and predicted analytically, for the R(theta) comparison of the orbit frontier.
 
-  python3 scripts/tools/orbit_reach_check.py --urdf D1_URDF --h-p 0.844 --out SWEEP/reach.json
+  python3 scripts/tools/plant_study/orbit_reach_check.py --urdf D1_URDF --h-p 0.844 --out SWEEP/reach.json
 
 Per cell (d, r) and shell (eq 0, top +30, under -20 deg elevation):
   observed   damped least-squares IK of the camera pose (orbit_waypoints.camera_pose's
@@ -27,7 +27,7 @@ from multiprocessing import Pool
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-REPO = os.path.dirname(os.path.dirname(HERE))
+REPO = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
 SHELLS = {"eq": 0.0, "top": 15.0, "under": -20.0}   # top: +15 since 2026-11-19 (was +30)
 S_Z, L_ARM, CAM_A, CAM_B, REACH = 0.4796, 0.479, 0.163, 0.054, 0.605
 _K = {}

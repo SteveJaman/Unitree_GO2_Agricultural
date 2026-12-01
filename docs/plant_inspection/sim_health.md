@@ -7,7 +7,7 @@
 ## Health check
 
 ```bash
-./run_sim_demo.sh --health --gui --rviz --out DIR
+./scripts/runtime/run_sim_demo.sh --health --gui --rviz --out DIR
 ```
 
 Brings up the whole demo stack (Gazebo, Nav2, MoveIt with the D435i on the claw, the YOLO

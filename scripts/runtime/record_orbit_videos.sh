@@ -13,7 +13,7 @@
 # V3c  v3_lettuce_early_stop/: the orbit restricted to the early-stop policy's waypoints
 #      (--early-k: autonomy_policy.py's stops for the same plant; orbit_waypoints.py --only-k).
 # V3b  v3_strawberry_under/: the under shell of a strawberry plant (world cropking_nft46_strawberry).
-# V2 (wrist_<species>_<shell>.mp4) is made from the logged frames by scripts/tools/wrist_video.py.
+# V2 (wrist_<species>_<shell>.mp4) is made from the logged frames by scripts/tools/plant_study/wrist_video.py.
 #
 # Needs a desktop session on $DISPLAY (Gazebo GUI, RViz), python-xlib (PYTHONPATH), ffmpeg
 # ($FFMPEG, PATH or imageio-ffmpeg). No `set -u`: the ROS setup scripts it sources trip on it.

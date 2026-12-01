@@ -2,7 +2,7 @@
 """
 make_paper_figures.py: every orbit-study figure (F1-F5, F7) from the result CSVs, one command.
 
-  python3 scripts/tools/make_paper_figures.py            # -> docs/plant_inspection/figures/F*.png
+  python3 scripts/tools/plant_study/make_paper_figures.py            # -> docs/plant_inspection/figures/F*.png
 
 Inputs (repo paths unless noted):
   F1  results/orbit_frontier/frontier/*.json (collision-free limits), results/orbit_frontier/reach.json
@@ -33,8 +33,9 @@ from matplotlib.colors import LinearSegmentedColormap  # noqa: E402
 from matplotlib.patches import Rectangle  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-REPO = os.path.dirname(os.path.dirname(HERE))
+REPO = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
 sys.path.insert(0, HERE)
+sys.path.insert(0, os.path.join(HERE, ".."))  # servo_trials_report.py lives in scripts/tools/
 from servo_trials_report import ci95  # noqa: E402
 
 SPECIES = ["lettuce", "basil", "spinach", "tomato", "strawberry"]
@@ -294,7 +295,7 @@ def f5_frames(out, frames_root):
 def f7_stations(out):
     """F7: how many of the 9 parking stations reach each view, per plant config (reach only, and
     with the camera clear of neighbouring plants). From results/station_reach/reach.csv
-    (scripts/tools/station_reach_check.py)."""
+    (scripts/tools/plant_study/station_reach_check.py)."""
     rows_ = rows(res("station_reach", "reach.csv"))
     if not rows_:
         return None

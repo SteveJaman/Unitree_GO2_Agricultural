@@ -2,7 +2,7 @@
 """
 unique_detections.py: does each elevation shell see parts of the plant no other shell detects?
 
-  python3 scripts/tools/unique_detections.py RUN_DIR/orbit_trials_frames.csv [more ...] --out results/unique.csv
+  python3 scripts/tools/plant_study/unique_detections.py RUN_DIR/orbit_trials_frames.csv [more ...] --out results/unique.csv
 
 Input: the per-frame table of coverage_eval.py (<csv>_frames.csv): for every wrist frame, the
 plant surface samples (indices of the visible-half samples, 3000 per plant, fixed seed) that are

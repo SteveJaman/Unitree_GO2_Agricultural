@@ -10,7 +10,7 @@ The videos are not in git (too large). They are on the lab workstation under
 - `scripts/runtime/record_orbit_videos.sh`: V1 and V3, screen captures of the simulation desktop
   (`scripts/tools/desktop_capture.py`: the four windows tiled 2x2, then ffmpeg's X11 grab, H.264).
   Run it with `--early-k "2 9 14"` for V3c and `--only "v1 v3a v3b v3c"` to pick clips.
-- `scripts/tools/wrist_video.py`: V2, from the wrist frames logged by the Phase 3 orbits, with each
+- `scripts/tools/plant_study/wrist_video.py`: V2, from the wrist frames logged by the Phase 3 orbits, with each
   species' own detector. These are the 5 frames per waypoint that the coverage numbers use, held
   0.8 s each, not a continuous stream.
 

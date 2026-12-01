@@ -13,7 +13,7 @@ the arm cannot reach any tomato waypoint (see below).
 300+ wrist-view frames per species from `scripts/tools/lettuce_dataset.py --from-weights
 lettuce_yolo11s.pt --prefix <species>_` in the species world (`cropking_nft46_<species>`),
 fine-tuned for 30 epochs, evaluated on the held-out split (every 8th frame, never trained on) by
-`scripts/tools/species_eval.py`. The lettuce control was not retrained.
+`scripts/tools/plant_study/species_eval.py`. The lettuce control was not retrained.
 
 | Species | Train frames | Held-out frames | mAP50 | mAP50-95 | Floor (mAP50-95) | Result |
 |---|---|---|---|---|---|---|
@@ -33,7 +33,7 @@ field accuracy.
 The 3-shell orbit (17 fixed waypoints, top shell at +15°) at **(d, r) = (0.40, 0.25)**: the best
 cell in execution in Phase 2 (all three shells executed in every run). It was run around the
 five front plants (sites 1-5 of channel 0) of each species world, scored with each species' own
-detector (`coverage_eval.py --per-shell`) and `scripts/tools/unique_detections.py`.
+detector (`coverage_eval.py --per-shell`) and `scripts/tools/plant_study/unique_detections.py`.
 
 **Unique detection (the region match).** For a frame f of shell s in run k, the detection region
 R_f is the set of the plant's visible-half surface samples (3000 per plant, fixed seed) that are
