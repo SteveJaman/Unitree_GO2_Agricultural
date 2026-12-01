@@ -30,7 +30,35 @@
   (❌ disease), ④ baseline vs optimized 🟡: energy is measured, but accuracy (Acc_B vs Acc_opt)
   is not.
 
-## Next week: lettuce disease + growth stages (plan only, nothing built yet)
+## This week (from 2026-12-01)
+PI Xu Tao's goal: Anthony and David update on the robot-arm image capture. Branch `arm-capture`
+(from `main`, with David's `test` branch merged in); not pushed yet.
+
+1. **Sim image capture, dense** (whiteboard ②): about 60 reachable arm poses around one plant at
+   d = 0.40 m, saving RGB, depth, camera pose, joints and torque per view. Today: 7-9 distinct
+   angles per plant, about 1,300 frames.
+2. **One capture node for sim and real**, same file format both ways. The real arm only has a
+   placeholder where the capture goes (`orbit_scanner.py`); the D435i is not on the arm's end yet
+   (waiting on a USB-C extension cable). Fallback for the demo: real arm moves with the sim
+   camera, stated plainly.
+3. **David's plant_inspection world:** it needs `plant_1..3` meshes from the Gazebo Fuel library
+   (`gazebo/worlds/build_plant_inspection_world.py --download`, not in git, not downloaded yet).
+   Decide with David whether the arm capture uses it or the NFT 4-6 world.
+4. **Disease and growth-stage study, scaled down** (plan below), scored with the paper's view-count
+   curves plus energy and reachability.
+5. **Robot test, needs the real Go2 (about 30 min):** the Point-LIO accelerometer A/B walk in
+   `docs/hardware/pointlio_accel_test.md`. Run A normal, run B with `use_acceleration`,
+   `gravity_align` and `gravity` on, then restore `pointlio_go2.yaml`. The report goes back to the
+   author. Not run yet.
+6. **Close-out:** a demo runbook with a recorded fallback video, the final report or paper
+   sections, slides.
+
+Open branches (2026-12-01): `semantic-trav-results` and `wifi-nav-dhcp-arm` are merged into `main`.
+`wifi-3d-nav` (1 commit: a one-SSH-session robot clock-offset measurement) and Yassine's
+`protected/ysalimi-VLM-traversability` (10 commits, a separate traversability line) are not, and
+both conflict with `main`.
+
+## Plan: lettuce disease + growth stages (plan only, nothing built yet)
 Goal (whiteboard ④): diagnose lettuce disease from the wrist camera with Acc_opt ≈ Acc_B, using
 fewer views and less arm energy than a dense baseline. One checkpoint commit and one gate per step.
 

@@ -57,6 +57,7 @@ then [architecture](architecture.md), then [status](status.md).
 | [Step over by crawling](hardware/step_over_crawl.md) | `step_over_crawl.py`: low-level per-leg step-over on the real Go2 (`--plan`, `--stand`; not yet run on the dog) |
 | [Arm distance servo test](hardware/arm_servo_test.md) | `arm_servo_test.sh`: RealSense YOLO depth holds the D1 tool 0.5 m from an object |
 | [Height drift](hardware/z_drift.md) | Why Point-LIO sinks, the levelling fix, the walk test and `z_drift_monitor.py` |
+| [Point-LIO accelerometer test](hardware/pointlio_accel_test.md) | A/B walk on the dog with the accelerometer and gravity on, to see whether the height drift stops; report template (not run yet) |
 | [Workstation freezes](hardware/workstation_freeze.md) | The VLM's RAM growth, RViz and Gazebo on the CPU: causes and guards |
 | [Real-dog decision test](hardware/real_decision_test.md) | Plan: measure detection, height, label and gait decisions on the real Go2 against ruler-measured objects |
 
