@@ -17,7 +17,7 @@
 - Do not modify real-hardware scripts (like `arm_moveit.sh --real`) unless explicitly asked.
 - Save all new Gazebo assets in `gazebo/worlds/`.
 
-## Status (2026-11-21)
+## Status (2026-12-04)
 - Pipeline goal above: done (`scripts/runtime/run_sim_demo.sh`). In the sim, MoveIt runs on domain 66.
 - Arm orbit study: done, 8 phases. Write-up: `docs/plant_inspection/README.md`; data: `results/`;
   videos: `~/files/go2-nav2-wifi/ws/log/orbit_video/` (not in git).
@@ -30,40 +30,59 @@
   (❌ disease), ④ baseline vs optimized 🟡: energy is measured, but accuracy (Acc_B vs Acc_opt)
   is not.
 
-## This week (from 2026-12-01)
-PI Xu Tao's goal: Anthony and David update on the robot-arm image capture. Branch `arm-capture`
-(from `main`, with David's `test` branch merged in); not pushed yet.
+## This week (2026-11-30 to 2026-12-04): what was done
+All work is on `main` (pushed; `arm-capture` was merged into `main` and kept only as history).
+Thursday's update for PI Xu Tao: the arm image capture in sim, and SSL-Semantic-NBV's data layout.
 
-1. **Sim image capture, dense** (whiteboard ②): about 60 reachable arm poses around one plant at
-   d = 0.40 m, saving RGB, depth, camera pose, joints and torque per view. Today: 7-9 distinct
-   angles per plant, about 1,300 frames.
-2. **One capture node for sim and real**, same file format both ways. The real arm only has a
-   placeholder where the capture goes (`orbit_scanner.py`); the D435i is not on the arm's end yet
-   (waiting on a USB-C extension cable). Fallback for the demo: real arm moves with the sim
-   camera, stated plainly.
-3. **David's plant_inspection world: verified 2026-12-01.** The three foliage meshes
-   (`plant_1..3`, from leonhartyao/gazebo_models_worlds_collection, GPL-3.0, pinned commit) are
-   downloaded into `gazebo/models/plants` (not in git; `./gazebo/setup_gazebo.sh --plants`).
-   Boot: `SIM_WORLD=plant_inspection SIM_MOVEIT=1 SIM_ARM=0 SIM_WRIST_CAMERA=d435i ./gazebo/run_sim.sh up`
-   with the **default spawn** (do not set `SIM_SPAWN`; the NFT world's `0 0 0` puts the camera
-   in front of a blank wall). Result: real time, no missing models, the wrist camera sees the
-   plants, YOLO11s (COCO) gives `potted plant` 0.87-0.95 and `vase` for the pots. Decide with
-   David whether the arm capture uses this world or the NFT 4-6 world.
-4. **Disease and growth-stage study, scaled down** (plan below), scored with the paper's view-count
-   curves plus energy and reachability.
-5. **Robot test, needs the real Go2 (about 30 min):** the Point-LIO accelerometer A/B walk in
-   `docs/hardware/pointlio_accel_test.md`. Run A normal, run B with `use_acceleration`,
-   `gravity_align` and `gravity` on, then restore `pointlio_go2.yaml`. The report goes back to the
-   author. Not run yet.
-6. **Close-out:** a demo runbook with a recorded fallback video, the final report or paper
-   sections, slides.
+1. **Repo cleanup (step 1).** The plant-study tools are in `scripts/tools/plant_study/`; the
+   duplicate root `run_sim_demo.sh` is removed; `weights/` and `yolo11s.pt` are git-ignored.
+   Still to do: the rest of `scripts/tools/` and `docs/simulation/` (the traversability and
+   paper folders belong to their authors; confirm before moving them).
+2. **Dense grid capture (whiteboard step 2).** `scripts/nodes/grid_capture.py` +
+   `scripts/runtime/run_grid_capture.sh`: 60 points, x 0.35/0.40/0.45, y -0.20..0.20, z 0.65..0.95,
+   the camera on the plant centroid, the plant 0.80 m from the arm base. Last run: **32 captured,
+   26 unreachable, 2 execution failures**. Nothing at z = 0.95 is reachable. Metadata includes the
+   camera's world pose and the parked dog. Images are git-ignored (`data/grid_capture_baseline/`).
+3. **SSL-Semantic-NBV data bridge (Phase 2 of the plan).** `scripts/tools/plant_study/ssl_nbv_export.py`
+   writes the grid in their layout (`ssl_nbv/`): per-view world-frame point clouds (3 mm voxels,
+   depth < 1.5 m), camera poses, the 200,000-point ground truth. 0 format problems; points on the
+   plant a median 6.0 mm from the ground truth.
+4. **MIT `LICENSE` and the reimplementation decision.** `LICENSE` was empty; it now holds the MIT
+   text. Their code is GPL-3.0: we reimplement the network from the paper, copy none of it, and
+   replace pytorch3d's k-NN with plain PyTorch. Plan: `docs/plant_inspection/PLAN.md`.
+5. **Synthetic lesions (whiteboard step 3 prep).** `gazebo/worlds/build_lesion_lettuce.py`: three
+   variants (mild 1.5 %, severe 6.6 %, severe_b 4.3 % of leaf area) with brown-centre, yellow-halo
+   spots on a random subset of the outer leaves, plus a ground-truth mask. `build_cropking_nft46_world.py
+   --lesion` makes `cropking_nft46_lesion` (3 diseased, label 6; 5 healthy, label 1). The control
+   world is unchanged (checked byte for byte).
+6. **Healthy vs diseased detector.** `scripts/tools/lettuce_dataset.py --classes 1:lettuce_healthy,
+   6:lettuce_diseased`: 400 frames (2,046 healthy and 326 diseased boxes). YOLO11s, 30 epochs:
+   **mAP50 0.91** on 50 held-out frames (healthy 0.89, diseased 0.93). Caveat: the held-out frames
+   show the same 8 plants, so this proves the pipeline, not new-plant generalisation.
+   Write-up: `docs/plant_inspection/disease_baseline.md`.
+7. **Station reach test (mobile-base direction).** `scripts/tools/plant_study/station_reach_check.py`:
+   3-5 parking stations add +59 % to +104 % reachable views for lettuce (neighbours clear); the
+   tomato is not rescued. Upper bound only. Write-up: `docs/plant_inspection/mobile_base.md`.
+8. **David's plant_inspection world (verified 2026-12-01).** Meshes `plant_1..3` downloaded to
+   `gazebo/models/plants` (not in git; `./gazebo/setup_gazebo.sh --plants`). Boot with the
+   **default spawn** (do not set `SIM_SPAWN`; the NFT `0 0 0` looks at a blank wall):
+   `SIM_WORLD=plant_inspection SIM_MOVEIT=1 SIM_ARM=0 SIM_WRIST_CAMERA=d435i ./gazebo/run_sim.sh up`.
+   YOLO11s gives `potted plant` 0.87-0.95 on the pots. Still to decide with David: this world or the NFT rack.
 
-Open branches (2026-12-01): `semantic-trav-results` and `wifi-nav-dhcp-arm` are merged into `main`.
-`wifi-3d-nav` (1 commit: a one-SSH-session robot clock-offset measurement) and Yassine's
-`protected/ysalimi-VLM-traversability` (10 commits, a separate traversability line) are not, and
-both conflict with `main`.
+**Open, not done:**
+- **Real arm capture:** the D435i is not on the arm's end (USB-C cable). `orbit_scanner.py` still
+  has a placeholder. Fallback for the demo: real arm moves with the sim camera, stated plainly.
+- **Point-LIO accelerometer A/B test (real Go2, about 30 min, not run):** `docs/hardware/pointlio_accel_test.md`.
+  Scripted: `scripts/tools/pointlio_accel_ab.sh on|restore|check`. Start with `--no-explore --no-ai`.
+- **SSL-Semantic-NBV training and the dynamic NBV planner:** waiting for the Thursday decision.
+- **Close-out:** demo runbook with a fallback video, report or paper sections, slides.
+- **Other branches:** `wifi-3d-nav` (one robot clock-offset commit) and Yassine's
+  `protected/ysalimi-VLM-traversability` (10 commits) are not in `main` and conflict with it.
+- **Uncommitted edits by another session** in the working tree (not ours): `docs/hardware/z_drift.md`,
+  `scripts/runtime/wifi_3d_nav.sh`, `scripts/tools/mapping_stop_timeouts.py`,
+  `scripts/tools/sport_bridge_features.py`. Check with their author before committing.
 
-## Plan: lettuce disease + growth stages (plan only, nothing built yet)
+## Plan: lettuce disease + growth stages (disease step started 2026-12-01; growth stages not built)
 Goal (whiteboard ④): diagnose lettuce disease from the wrist camera with Acc_opt ≈ Acc_B, using
 fewer views and less arm energy than a dense baseline. One checkpoint commit and one gate per step.
 
@@ -96,7 +115,7 @@ fewer views and less arm energy than a dense baseline. One checkpoint commit and
    Report R(n), lesion recall(n), accuracy(n) and energy(n) curves, plus AUC@VR (view budget 15).
    Statistics: Wilson, Mann-Whitney U, Fisher, and non-inferiority. Gate: Acc_opt ≥ Acc_B − 2 pts,
    ≤ 5 % lesion-recall loss, ≥ 30 % energy saving, and the target-aware method has the highest
-   lesion AUC@VR. Docs go in `docs/plant_inspection/disease/`.
+   lesion AUC@VR. Docs go in `docs/plant_inspection/` (the disease baseline is `disease_baseline.md`).
 
 Estimate: about 4-5 days, mostly unattended sim time.
 
@@ -160,7 +179,7 @@ reachability, a legged base):
 
 ## Direction: mobile-base next-best view (adopted 2026-12-01)
 The Ci et al. paper uses a fixed arm; our Go2 can reposition. First test done
-(`docs/plant_inspection/mobile_base.md`, `scripts/tools/station_reach_check.py`, reach only):
+(`docs/plant_inspection/mobile_base.md`, `scripts/tools/plant_study/station_reach_check.py`, reach only):
 parking at 3-5 stations along the rack gives +59 % to +104 % reachable views for lettuce
 (neighbours clear, d = 0.40 m); turning in place adds nothing over parking parallel; tomato is
 not rescued (no level or top views: a vertical limit). Upper bound only: no collisions, no line of
