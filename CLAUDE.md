@@ -41,9 +41,14 @@ PI Xu Tao's goal: Anthony and David update on the robot-arm image capture. Branc
    placeholder where the capture goes (`orbit_scanner.py`); the D435i is not on the arm's end yet
    (waiting on a USB-C extension cable). Fallback for the demo: real arm moves with the sim
    camera, stated plainly.
-3. **David's plant_inspection world:** it needs `plant_1..3` meshes from the Gazebo Fuel library
-   (`gazebo/worlds/build_plant_inspection_world.py --download`, not in git, not downloaded yet).
-   Decide with David whether the arm capture uses it or the NFT 4-6 world.
+3. **David's plant_inspection world: verified 2026-12-01.** The three foliage meshes
+   (`plant_1..3`, from leonhartyao/gazebo_models_worlds_collection, GPL-3.0, pinned commit) are
+   downloaded into `gazebo/models/plants` (not in git; `./gazebo/setup_gazebo.sh --plants`).
+   Boot: `SIM_WORLD=plant_inspection SIM_MOVEIT=1 SIM_ARM=0 SIM_WRIST_CAMERA=d435i ./gazebo/run_sim.sh up`
+   with the **default spawn** (do not set `SIM_SPAWN`; the NFT world's `0 0 0` puts the camera
+   in front of a blank wall). Result: real time, no missing models, the wrist camera sees the
+   plants, YOLO11s (COCO) gives `potted plant` 0.87-0.95 and `vase` for the pots. Decide with
+   David whether the arm capture uses this world or the NFT 4-6 world.
 4. **Disease and growth-stage study, scaled down** (plan below), scored with the paper's view-count
    curves plus energy and reachability.
 5. **Robot test, needs the real Go2 (about 30 min):** the Point-LIO accelerometer A/B walk in
