@@ -21,6 +21,7 @@ coverage cost.
 | [frontier.md](frontier.md) | Where the arm can put the camera: the d × r reach frontier, 24 executed lettuce orbits |
 | [species.md](species.md) | Detectors for 5 species and 25 orbits: coverage and unique detections per shell |
 | [early_stop.md](early_stop.md) | The entropy early-stopping policy against the full sweep (fails on coverage) |
+| [Research report](../simulation/arm_image_capture_report.md) | Everything below as one report, in paper form |
 | [PLAN.md](PLAN.md) | SSL-Semantic-NBV on our arm: the 8 phases, the decision to reimplement (MIT), the data layout |
 | [../../data/grid_capture_baseline/](../../data/grid_capture_baseline/README.md) | The dense 60-point grid: 32 views with RGB, depth, pose and the plant's ground-truth cloud, exported in the SSL-Semantic-NBV layout |
 | [disease_baseline.md](disease_baseline.md) | Synthetic lettuce lesions, a healthy/diseased dataset and a fine-tuned YOLO (mAP50 0.91) |
@@ -90,7 +91,7 @@ frames per executed waypoint. Coverage (E4) is the fraction of 3000 visible-half
 | 0.50 | 0.35 | all shells | ±35 / ±4 / ±17 | 88.9° |
 | 0.50 | 0.40 | skipped (R(90°) = 0.640 m > 0.625 m) | | 83.7° |
 
-- 10 of 16 cells reach all three shells with the top shell at +15°; **none** did at +30°
+- 9 of 16 cells reach all three shells with the top shell at +15° (two more at d = 0.35 m reach them kinematically, but the parked dog's legs hit the rack there); **none** did at +30°
   (`results/orbit_frontier_top30/`).
 - **The planar reach model fails as a predictor:** R(θ) ≤ 0.605 m over-predicts the observed limit
   by 55-138° in every cell. It is a necessary condition only.
@@ -199,7 +200,7 @@ Plus 12 V2 clips: the wrist camera per species and shell, with the YOLO box (4-2
 - [x] `species_config.yaml` covers 5 species.
 - [ ] Frontier table complete for all 16 cells, **R(θ) matches within 5°: fails.** The table is
   complete (§1), but R(θ) over-predicts the observed limit by 55-138° in every cell.
-- [x] At least one cell reaches all 3 shells on lettuce: 10 cells, with the top shell at +15°
+- [x] At least one cell reaches all 3 shells on lettuce: 9 cells, with the top shell at +15°
   (none at +30°).
 - [x] Species mAP floors met: all five.
 - [x] Unique-detection table populated per species per shell (tomato: no frames, out of reach).

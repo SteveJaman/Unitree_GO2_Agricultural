@@ -7,7 +7,7 @@
 **Status (2026-11-19): Phase 2 passes with the top shell at +15°.** The first pass (top shell at
 +30°) stopped at the gate: no cell reached the top shell (kept below as the record). On the
 decision to lower the top shell (option "reduce the shells' elevations"), the frontier was rerun:
-10 of 16 cells reach all three shells, and 24 orbits (9 cells × 1, the best 5 cells × 3 more)
+9 of 16 cells reach all three shells (2 more at d = 0.35 m only kinematically: the dog blocks them), and 24 orbits (9 cells × 1, the best 5 cells × 3 more)
 were executed and scored. The gate's second clause, R(θ) matching the observed limit within 5°,
 still fails in every cell (finding 4).
 

@@ -71,6 +71,7 @@ then [architecture](architecture.md), then [status](status.md).
 | [Traversability in simulation](simulation/traversability_sim.md) | Height bands, gait, backstop and semantic layer: the full sim record |
 | [Greenhouse aisle](simulation/greenhouse_aisle.md) | Semantic decisions in a narrow aisle: pre-registered plan, VLM vs true-label oracle, Nov 2026 re-run results ([`results/rerun_2026-11/`](simulation/results/rerun_2026-11/)) |
 | [Hydroponic station trial](simulation/hydroponic_trial.md) | End-to-end MoveIt 2 + Nav2 mission at a hydroponic rack |
+| **[Research report: arm-mounted RGB-D plant imaging](simulation/arm_image_capture_report.md)** | The arm camera study as one report: reach, coverage over 5 species, stopping policies, the dense grid baseline in the SSL-Semantic-NBV layout, synthetic disease, mobile-base stations |
 | [Plant inspection: arm orbit study](plant_inspection/README.md) | The D1 + claw D435i orbiting NFT 4-6 plants from the parked Go2 in Gazebo: reach frontier, 5 species, early stop, figures, videos, equations, how to run it |
 | [Unity simulation](simulation/unity.md) | The explorer and Nav2 in the CMU Unity sim |
 
