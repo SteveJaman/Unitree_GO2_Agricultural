@@ -223,6 +223,9 @@ def rack():
 
 SPECIES_PLANTS = {(0, k): (1.0, 1.0) for k in range(1, 6)}   # five front-channel plants per species
 SPECIES_PLANTS.update({(2, 2): (0.9, 0.9), (3, 4): (0.95, 0.95), (4, 1): (0.85, 0.85)})
+LESION_LABEL = 6                                   # gz Label of a diseased lettuce (lettuce_dataset.py --classes)
+# --lesion: the species layout, lettuce, with build_lesion_lettuce.py variants on these sites
+LESION_PLANTS = {(0, 2): "mild", (0, 4): "severe", (3, 4): "severe_b"}
 
 
 def species_info(species):
@@ -233,24 +236,28 @@ def species_info(species):
     return uri, cfg["label"], cfg["plant_height_m"], cfg["canopy_radius_m"]
 
 
-def plants(rng, species=None):
+def plants(rng, species=None, lesions=None):
     """One plant mesh per planted site; returns (sdf, {site: (x, y, base_z, sxy, sz, yaw)}).
     species None: the lettuce control world (PLANTS); else five front-channel plants of the
-    species and three more behind (SPECIES_PLANTS)."""
+    species and three more behind (SPECIES_PLANTS). lesions {(channel, site): variant}: lettuce
+    in the species layout, the listed sites diseased (model://lettuce_lesion_<variant>, label 6)."""
     out, sites = [], {}
     uri, label, height, radius = ("model://lettuce/meshes/lettuce.obj", LETTUCE_LABEL, 0.11, 0.125) if species is None \
         else species_info(species)    # lettuce control: collision cylinder r 0.10 (0.8 x 0.125), as before
     prefix = "lettuce" if species is None else species
-    for (i, k), (sxy, sz) in (PLANTS if species is None else SPECIES_PLANTS).items():
+    layout = PLANTS if species is None and not lesions else SPECIES_PLANTS
+    for (i, k), (sxy, sz) in layout.items():
         x, y = channel_x(i), site_y(k)
+        p_uri, p_label = (f"model://lettuce_lesion_{lesions[(i, k)]}/meshes/lettuce.obj", LESION_LABEL) \
+            if lesions and (i, k) in lesions else (uri, label)
         base = TOP_H + 0.002
         yaw = rng.uniform(-math.pi, math.pi)
         sites[(i, k)] = (x, y, base, sxy, sz, yaw)
         out.append(f'    <model name="{prefix}_{i}_{k}"><static>true</static><pose>{x:.4f} {y:.4f} {base:.4f} 0 0 {yaw:.3f}</pose>'
-                   f'<link name="head"><visual name="v"><geometry><mesh><uri>{uri}</uri>'
+                   f'<link name="head"><visual name="v"><geometry><mesh><uri>{p_uri}</uri>'
                    f'<scale>{sxy:.3f} {sxy:.3f} {sz:.3f}</scale></mesh></geometry></visual>'
                    f'<collision name="c"><pose>0 0 {height / 2 * sz:.3f} 0 0 0</pose><geometry>{cyl(radius * 0.8 * sxy, height * sz)}</geometry></collision>'
-                   f'</link><plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>{label}</label></plugin>'
+                   f'</link><plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>{p_label}</label></plugin>'
                    f'</model>\n')
     return "".join(out), sites
 
@@ -286,11 +293,14 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--species", default=None, help="write cropking_nft46_<species>.sdf/.json with that species "
                     "(five front-channel plants); default: the lettuce control world cropking_nft46")
-    species = ap.parse_args().species
+    ap.add_argument("--lesion", action="store_true", help="write cropking_nft46_lesion.sdf/.json: lettuce in the "
+                    "species layout, LESION_PLANTS diseased (run build_lesion_lettuce.py first)")
+    args = ap.parse_args()
+    species, lesions = args.species, (LESION_PLANTS if args.lesion else None)
     assets.build()
     rng = random.Random(46)
-    plant_sdf, sites = plants(rng, species)
-    name = "cropking_nft46" if species is None else f"cropking_nft46_{species}"
+    plant_sdf, sites = plants(rng, species, lesions)
+    name = "cropking_nft46_lesion" if lesions else "cropking_nft46" if species is None else f"cropking_nft46_{species}"
     uri, _, height, radius = ("model://lettuce/meshes/lettuce.obj", 1, 0.11, 0.125) if species is None else species_info(species)
     tx, ty, base = sites[(TARGET_CHANNEL, TARGET_SITE)][:3]
     tz = base + height / 2                              # the plant's centroid height (lettuce: 0.055, its head's middle)
@@ -358,8 +368,13 @@ def main():
                       "size": [(0.10 if species is None else max(radius, height / 2) * 0.8) * sxy]})
     mesh_file = (os.path.join(HERE, "models", "lettuce", "meshes", "lettuce.obj") if species in (None, "lettuce")
                  else os.path.join(os.path.dirname(HERE), "models", f"{species}_plant", "meshes", f"{species}.obj"))
+    def plant_mesh(i, k):
+        if lesions and (i, k) in lesions:
+            return os.path.join(HERE, "models", f"lettuce_lesion_{lesions[(i, k)]}", "meshes", "lettuce.obj")
+        return mesh_file
     front = [{"name": f"{prefix}_0_{k}", "site": k, "center": [x, y, bz + height / 2 * sz],
-              "sample_spec": {"mesh": os.path.relpath(mesh_file, os.path.dirname(os.path.dirname(HERE))),
+              "diseased": (lesions or {}).get((i, k)),
+              "sample_spec": {"mesh": os.path.relpath(plant_mesh(i, k), os.path.dirname(os.path.dirname(HERE))),
                               "pose": [x, y, bz, yaw], "scale": [sxy, sxy, sz]}}
              for (i, k), (x, y, bz, sxy, sz, yaw) in sorted(sites.items()) if i == 0]
     meta = {
@@ -371,7 +386,8 @@ def main():
         "bounds": [X0, X1, Y0, Y1], "dock": [DOCK[0], DOCK[1], 0.0],
         "rack": {"center": [RACK_X, RACK_Y], "front_edge_x": front_edge, "channel_top_z": TOP_H,
                  "channel_x": [channel_x(i) for i in range(CH_N)], "site_y": [site_y(k) for k in range(SITES)],
-                 "planted": [list(s) for s in (PLANTS if species is None else SPECIES_PLANTS)]},
+                 "planted": [list(s) for s in (PLANTS if species is None and not lesions else SPECIES_PLANTS)]},
+        "lesion_plants": {f"{i}_{k}": v for (i, k), v in (lesions or {}).items()},
         "target_plant": {"channel": TARGET_CHANNEL, "site": TARGET_SITE, "center": [tx, ty, tz], "radius": 0.12},
         "waypoint": list(waypoint), "standoff_m": standoff,
         "arm_start": {"joints": [0.0, 0.25, 0.30, 0.0, -0.55, 0.0], "camera_behind_dog_m": CAM_BEHIND,

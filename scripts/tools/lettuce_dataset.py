@@ -69,6 +69,43 @@ def quat(roll, pitch, yaw):
     return (cr * cp * cy + sr * sp * sy, sr * cp * cy - cr * sp * sy, cr * sp * cy + sr * cp * sy, cr * cp * sy - sr * sp * cy)
 
 
+def lesion_pixels(patch):
+    """How many pixels of the patch have a lesion's colour (build_lesion_lettuce.py: brown necrotic
+    centre, yellow chlorotic halo). Lettuce and the rack are never redder than green (g >= r);
+    both lesion colours are clearly redder than green and far above blue."""
+    import numpy as np
+
+    p = patch[..., :3].astype(np.int32)
+    r, g, b = p[..., 0], p[..., 1], p[..., 2]
+    return int(((r > g * 1.05 + 4) & (r > b + 40)).sum())
+
+
+def plant_share(patch):
+    """Share of the patch's pixels that are leaf (green) or lesion coloured."""
+    import numpy as np
+
+    p = patch[..., :3].astype(np.int32)
+    r, g, b = p[..., 0], p[..., 1], p[..., 2]
+    leaf = (g > r + 6) & (g > b + 25)
+    lesion = (r > g * 1.05 + 4) & (r > b + 40)
+    return float((leaf | lesion).mean()) if p.size else 0.0
+
+
+def class_map(a):
+    """{gz label: (class id, name)}: --classes "1:lettuce_healthy,6:lettuce_diseased", else one class."""
+    if not a.classes:
+        return {a.label: (0, a.class_name)}
+    out = {}
+    for i, item in enumerate(a.classes.split(",")):
+        lab, name = item.split(":")
+        out[int(lab)] = (i, name.strip())
+    return out
+
+
+def yaml_names(a):
+    return "".join(f"  {i}: {n}\n" for i, n in sorted(class_map(a).values()))
+
+
 def sample_pose(meta, rng, wrist_frac=0.35):
     """Camera (x, y, z, roll, pitch, yaw) looking at a lettuce, mostly from the front of the rack.
 
@@ -155,7 +192,7 @@ def inside(a):
         os.makedirs(f"{out}/labels/{split}", exist_ok=True)
     rng = random.Random(a.seed)
     stamp = lambda m: m.header.stamp.sec + m.header.stamp.nsec * 1e-9  # noqa: E731
-    saved = boxes_total = 0
+    saved = boxes_total = relabelled = dropped = 0
     fails, restarts, n = 0, 0, -1
 
     def restart_gz(why):
@@ -213,8 +250,9 @@ def inside(a):
         im, bx = pair
         arr = np.frombuffer(im.data, np.uint8).reshape(im.height, im.width, -1)[:, :, :3]
         rows = []
+        cmap = class_map(a)
         for b in bx.annotated_box:
-            if b.label != a.label:
+            if b.label not in cmap:
                 continue
             x0, y0 = b.box.min_corner.x, b.box.min_corner.y
             x1, y1 = b.box.max_corner.x, b.box.max_corner.y
@@ -224,7 +262,18 @@ def inside(a):
             patch = arr[int(y0):int(y1) + 1, int(x0):int(x1) + 1]
             if patch.size and float(patch.std()) < 4.0:
                 continue                      # a blank patch: the camera is inside or behind an occluder
-            rows.append(f"0 {(x0 + x1) / 2 / W:.5f} {(y0 + y1) / 2 / H:.5f} {(x1 - x0) / W:.5f} {(y1 - y0) / H:.5f}")
+            edges = (x0 <= 1) + (y0 <= 1) + (x1 >= W - 2) + (y1 >= H - 2)
+            if a.classes and (edges >= 3 or plant_share(patch) < a.min_plant_share):
+                dropped += 1
+                continue                      # the gz box camera's box of a plant mostly out of the frame
+                #                               (on 3+ image edges) or holding almost no plant
+            cls = cmap[b.label][0]
+            if a.classes and b.label == a.lesion_label and a.healthy_label in cmap:
+                # a diseased plant counts as diseased only where its lesions are in view
+                if lesion_pixels(patch) < a.lesion_min_px:
+                    cls = cmap[a.healthy_label][0]
+                    relabelled += 1
+            rows.append(f"{cls} {(x0 + x1) / 2 / W:.5f} {(y0 + y1) / 2 / H:.5f} {(x1 - x0) / W:.5f} {(y1 - y0) / H:.5f}")
         split = "val" if n % 8 == 0 else "train"
         PILImage.fromarray(arr).save(f"{out}/images/{split}/{a.prefix}{n:05d}.jpg", quality=92)
         open(f"{out}/labels/{split}/{a.prefix}{n:05d}.txt", "w").write("\n".join(rows) + ("\n" if rows else ""))
@@ -237,8 +286,9 @@ def inside(a):
         gz.wait(timeout=20)
     except subprocess.TimeoutExpired:
         gz.kill()
-    open(f"{out}/data.yaml", "w").write(f"path: {out}\ntrain: images/train\nval: images/val\nnames:\n  0: {a.class_name}\n")
-    print(f"[dataset] done: {saved} frames, {boxes_total} {a.class_name} boxes", flush=True)
+    open(f"{out}/data.yaml", "w").write(f"path: {out}\ntrain: images/train\nval: images/val\nnames:\n{yaml_names(a)}")
+    print(f"[dataset] done: {saved} frames, {boxes_total} boxes ({relabelled} diseased plants with no lesion in view "
+          f"labelled healthy, {dropped} boxes with almost no plant in them dropped)", flush=True)
     os._exit(0)
 
 
@@ -257,7 +307,9 @@ def host(a):
            "--user", f"{os.getuid()}:{os.getgid()}", "--group-add", "video", IMAGE,
            "bash", "-c", f"source /opt/ros/humble/setup.bash 2>/dev/null; python3 -u /tools/lettuce_dataset.py --inside "
                          f"--frames {a.frames} --seed {a.seed} --wrist-frac {a.wrist_frac} --prefix {a.prefix} "
-                         f"--world {a.world} --label {a.label} --class-name {a.class_name}"]
+                         f"--world {a.world} --label {a.label} --class-name {a.class_name}"
+                         + (f" --classes {a.classes} --lesion-label {a.lesion_label} --healthy-label {a.healthy_label}"
+                            f" --lesion-min-px {a.lesion_min_px} --min-plant-share {a.min_plant_share}" if a.classes else "")]
     if subprocess.call(cmd) != 0:
         sys.exit("dataset generation failed")
     if a.train:
@@ -268,7 +320,7 @@ def train(out, a):
     from ultralytics import YOLO
     # data.yaml is written inside the container (path /out): point it at the host folder
     open(os.path.join(out, "data.yaml"), "w").write(
-        f"path: {out}\ntrain: images/train\nval: images/val\nnames:\n  0: {a.class_name}\n")
+        f"path: {out}\ntrain: images/train\nval: images/val\nnames:\n{yaml_names(a)}")
     os.makedirs(CACHE, exist_ok=True)
     base = os.path.join(CACHE, "yolo11s.pt") if os.path.exists(os.path.join(CACHE, "yolo11s.pt")) else "yolo11s.pt"
     if a.from_weights:
@@ -299,6 +351,12 @@ def main():
     ap.add_argument("--world", default="cropking_nft46", help="gazebo/worlds/<world>.sdf/.json (species: cropking_nft46_<species>)")
     ap.add_argument("--label", type=int, default=1, help="gz Label of the class (config/species_config.yaml)")
     ap.add_argument("--class-name", default="lettuce", help="class name; the weights go to ~/.cache/go2-yolo/<class>_yolo11s.pt")
+    ap.add_argument("--classes", default="", help='several classes: "gzlabel:name,...", e.g. "1:lettuce_healthy,6:lettuce_diseased" '
+                    "(class ids in that order); --class-name then only names the weights")
+    ap.add_argument("--lesion-label", type=int, default=6, help="gz label of a diseased plant (with --classes)")
+    ap.add_argument("--healthy-label", type=int, default=1, help="gz label a diseased plant falls back to when no lesion is in view")
+    ap.add_argument("--lesion-min-px", type=int, default=30, help="lesion-coloured pixels in the box to count as diseased")
+    ap.add_argument("--min-plant-share", type=float, default=0.15, help="with --classes: drop boxes with less leaf/lesion area")
     ap.add_argument("--inside", action="store_true", help=argparse.SUPPRESS)
     a = ap.parse_args()
     if a.inside:

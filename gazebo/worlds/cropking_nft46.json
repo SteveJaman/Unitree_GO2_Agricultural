@@ -13,6 +13,7 @@
     -0.618,
     0.81415
    ],
+   "diseased": null,
    "sample_spec": {
     "mesh": "gazebo/worlds/models/lettuce/meshes/lettuce.obj",
     "pose": [
@@ -36,6 +37,7 @@
     -0.008400000000000074,
     0.8444
    ],
+   "diseased": null,
    "sample_spec": {
     "mesh": "gazebo/worlds/models/lettuce/meshes/lettuce.obj",
     "pose": [
@@ -122,6 +124,7 @@
    ]
   ]
  },
+ "lesion_plants": {},
  "target_plant": {
   "channel": 0,
   "site": 3,

@@ -1,0 +1,32 @@
+{
+ "variant": "severe_b",
+ "seed": 37,
+ "diseased_leaves": [
+  1,
+  3,
+  7,
+  8,
+  11,
+  14,
+  15
+ ],
+ "leaves": 22,
+ "candidate_leaves": 16,
+ "spots": 140,
+ "lesion_share_of_texture": 0.1187,
+ "diseased_leaf_area_share": 0.3659,
+ "lesion_share_of_plant_leaf_area": 0.0434,
+ "colours_rgb": {
+  "necrotic": [
+   101,
+   62,
+   28
+  ],
+  "halo": [
+   214,
+   190,
+   66
+  ]
+ },
+ "label": 6
+}

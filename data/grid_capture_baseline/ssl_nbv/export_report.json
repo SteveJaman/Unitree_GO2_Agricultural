@@ -1,0 +1,237 @@
+{
+ "root": "/home/ycsli/files/Unitree_GO2_Agricultural/data/grid_capture_baseline/ssl_nbv",
+ "plant": "plant1",
+ "views": 60,
+ "reachable": 32,
+ "gt_points": 200000,
+ "voxel_m": 0.003,
+ "max_depth_m": 1.5,
+ "format_problems": [],
+ "alignment_median_mm_to_gt": 5.99,
+ "alignment_per_view": [
+  {
+   "view": "img_x0.40_y0.10_z0.65",
+   "points": 47498,
+   "points_near_plant": 6466,
+   "median_mm_to_gt": 5.68,
+   "share_within_1cm": 0.796
+  },
+  {
+   "view": "img_x0.40_y-0.10_z0.65",
+   "points": 45875,
+   "points_near_plant": 6015,
+   "median_mm_to_gt": 4.86,
+   "share_within_1cm": 0.762
+  },
+  {
+   "view": "img_x0.45_y-0.20_z0.65",
+   "points": 47772,
+   "points_near_plant": 5262,
+   "median_mm_to_gt": 5.98,
+   "share_within_1cm": 0.768
+  },
+  {
+   "view": "img_x0.45_y-0.10_z0.65",
+   "points": 44009,
+   "points_near_plant": 5559,
+   "median_mm_to_gt": 5.02,
+   "share_within_1cm": 0.774
+  },
+  {
+   "view": "img_x0.45_y0.00_z0.65",
+   "points": 40451,
+   "points_near_plant": 5833,
+   "median_mm_to_gt": 4.67,
+   "share_within_1cm": 0.786
+  },
+  {
+   "view": "img_x0.45_y0.10_z0.65",
+   "points": 45551,
+   "points_near_plant": 6405,
+   "median_mm_to_gt": 6.65,
+   "share_within_1cm": 0.789
+  },
+  {
+   "view": "img_x0.45_y0.20_z0.65",
+   "points": 47938,
+   "points_near_plant": 6095,
+   "median_mm_to_gt": 7.13,
+   "share_within_1cm": 0.796
+  },
+  {
+   "view": "img_x0.35_y0.20_z0.75",
+   "points": 36560,
+   "points_near_plant": 7059,
+   "median_mm_to_gt": 7.15,
+   "share_within_1cm": 0.718
+  },
+  {
+   "view": "img_x0.35_y0.10_z0.75",
+   "points": 32393,
+   "points_near_plant": 7429,
+   "median_mm_to_gt": 6.37,
+   "share_within_1cm": 0.729
+  },
+  {
+   "view": "img_x0.35_y0.00_z0.75",
+   "points": 28681,
+   "points_near_plant": 7161,
+   "median_mm_to_gt": 5.99,
+   "share_within_1cm": 0.743
+  },
+  {
+   "view": "img_x0.35_y-0.10_z0.75",
+   "points": 28495,
+   "points_near_plant": 7033,
+   "median_mm_to_gt": 5.23,
+   "share_within_1cm": 0.732
+  },
+  {
+   "view": "img_x0.35_y-0.20_z0.75",
+   "points": 33239,
+   "points_near_plant": 6402,
+   "median_mm_to_gt": 4.62,
+   "share_within_1cm": 0.722
+  },
+  {
+   "view": "img_x0.40_y-0.20_z0.75",
+   "points": 27759,
+   "points_near_plant": 6428,
+   "median_mm_to_gt": 6.88,
+   "share_within_1cm": 0.714
+  },
+  {
+   "view": "img_x0.40_y-0.10_z0.75",
+   "points": 26558,
+   "points_near_plant": 6994,
+   "median_mm_to_gt": 7.2,
+   "share_within_1cm": 0.732
+  },
+  {
+   "view": "img_x0.40_y0.00_z0.75",
+   "points": 28970,
+   "points_near_plant": 7183,
+   "median_mm_to_gt": 7.36,
+   "share_within_1cm": 0.765
+  },
+  {
+   "view": "img_x0.40_y0.10_z0.75",
+   "points": 29586,
+   "points_near_plant": 7649,
+   "median_mm_to_gt": 6.8,
+   "share_within_1cm": 0.729
+  },
+  {
+   "view": "img_x0.40_y0.20_z0.75",
+   "points": 31155,
+   "points_near_plant": 7209,
+   "median_mm_to_gt": 6.23,
+   "share_within_1cm": 0.71
+  },
+  {
+   "view": "img_x0.45_y0.20_z0.75",
+   "points": 26716,
+   "points_near_plant": 7138,
+   "median_mm_to_gt": 4.06,
+   "share_within_1cm": 0.719
+  },
+  {
+   "view": "img_x0.45_y0.10_z0.75",
+   "points": 27413,
+   "points_near_plant": 7646,
+   "median_mm_to_gt": 4.73,
+   "share_within_1cm": 0.731
+  },
+  {
+   "view": "img_x0.45_y0.00_z0.75",
+   "points": 27168,
+   "points_near_plant": 7497,
+   "median_mm_to_gt": 5.19,
+   "share_within_1cm": 0.754
+  },
+  {
+   "view": "img_x0.45_y-0.10_z0.75",
+   "points": 26344,
+   "points_near_plant": 7154,
+   "median_mm_to_gt": 6.37,
+   "share_within_1cm": 0.707
+  },
+  {
+   "view": "img_x0.45_y-0.20_z0.75",
+   "points": 22255,
+   "points_near_plant": 6483,
+   "median_mm_to_gt": 5.54,
+   "share_within_1cm": 0.71
+  },
+  {
+   "view": "img_x0.35_y-0.20_z0.85",
+   "points": 48660,
+   "points_near_plant": 8596,
+   "median_mm_to_gt": 4.73,
+   "share_within_1cm": 0.607
+  },
+  {
+   "view": "img_x0.35_y-0.10_z0.85",
+   "points": 45263,
+   "points_near_plant": 8921,
+   "median_mm_to_gt": 7.25,
+   "share_within_1cm": 0.618
+  },
+  {
+   "view": "img_x0.35_y0.00_z0.85",
+   "points": 45603,
+   "points_near_plant": 8786,
+   "median_mm_to_gt": 6.75,
+   "share_within_1cm": 0.679
+  },
+  {
+   "view": "img_x0.35_y0.10_z0.85",
+   "points": 50255,
+   "points_near_plant": 9097,
+   "median_mm_to_gt": 4.6,
+   "share_within_1cm": 0.673
+  },
+  {
+   "view": "img_x0.40_y0.10_z0.85",
+   "points": 42359,
+   "points_near_plant": 9345,
+   "median_mm_to_gt": 4.93,
+   "share_within_1cm": 0.68
+  },
+  {
+   "view": "img_x0.40_y0.00_z0.85",
+   "points": 37135,
+   "points_near_plant": 9370,
+   "median_mm_to_gt": 5.05,
+   "share_within_1cm": 0.66
+  },
+  {
+   "view": "img_x0.40_y-0.10_z0.85",
+   "points": 38267,
+   "points_near_plant": 9634,
+   "median_mm_to_gt": 6.63,
+   "share_within_1cm": 0.592
+  },
+  {
+   "view": "img_x0.45_y-0.10_z0.85",
+   "points": 31380,
+   "points_near_plant": 10059,
+   "median_mm_to_gt": 6.49,
+   "share_within_1cm": 0.57
+  },
+  {
+   "view": "img_x0.45_y0.00_z0.85",
+   "points": 31289,
+   "points_near_plant": 9855,
+   "median_mm_to_gt": 6.22,
+   "share_within_1cm": 0.658
+  },
+  {
+   "view": "img_x0.45_y0.10_z0.85",
+   "points": 33516,
+   "points_near_plant": 9840,
+   "median_mm_to_gt": 4.6,
+   "share_within_1cm": 0.675
+  }
+ ]
+}

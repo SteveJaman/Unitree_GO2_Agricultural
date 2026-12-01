@@ -82,6 +82,18 @@ COLUMNS = (
         "exec_s",
         "settle_s",
         "attempt",
+        # camera_link in the Gazebo world frame (x out of the lens), and the parked dog: what the
+        # SSL-Semantic-NBV export needs to put each view's point cloud in the world frame
+        "cam_world_x",
+        "cam_world_y",
+        "cam_world_z",
+        "cam_world_qx",
+        "cam_world_qy",
+        "cam_world_qz",
+        "cam_world_qw",
+        "dog_x",
+        "dog_y",
+        "dog_yaw",
     ]
 )
 STABLE = ("CAPTURED", "UNREACHABLE", "COLLISION")  # results a retry cannot change
@@ -246,7 +258,32 @@ class Grid(ow.Orbit):
                     if self.save_frame(out, name, t_after):
                         gt = self.ground_truth()
                         qn = m.current_q()
-                        p_cam, _ = m.kin.pose(qn)
+                        p_cam, R_cam = m.kin.pose(qn)
+                        dog = m.gz.dog
+                        yaw = (
+                            dog[3] + math.pi
+                        )  # arm frame -> world (the arm faces the tail)
+                        Rz = np.array(
+                            [
+                                [math.cos(yaw), -math.sin(yaw), 0.0],
+                                [math.sin(yaw), math.cos(yaw), 0.0],
+                                [0.0, 0.0, 1.0],
+                            ]
+                        )
+                        cw = np.array([dog[0], dog[1], 0.0]) + Rz @ np.asarray(p_cam)
+                        qw = fm.quat_from_matrix(Rz @ np.asarray(R_cam))
+                        row.update(
+                            cam_world_x=f"{cw[0]:.5f}",
+                            cam_world_y=f"{cw[1]:.5f}",
+                            cam_world_z=f"{cw[2]:.5f}",
+                            cam_world_qx=f"{qw[0]:.6f}",
+                            cam_world_qy=f"{qw[1]:.6f}",
+                            cam_world_qz=f"{qw[2]:.6f}",
+                            cam_world_qw=f"{qw[3]:.6f}",
+                            dog_x=f"{dog[0]:.5f}",
+                            dog_y=f"{dog[1]:.5f}",
+                            dog_yaw=f"{dog[3]:.6f}",
+                        )
                         row["status"] = "CAPTURED"
                         row["settle_s"] = f"{ts:.2f}"
                         for k, j in enumerate(fm.ARM_JOINTS, 1):

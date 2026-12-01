@@ -1,0 +1,29 @@
+{
+ "variant": "mild",
+ "seed": 11,
+ "diseased_leaves": [
+  1,
+  7,
+  11,
+  13
+ ],
+ "leaves": 22,
+ "candidate_leaves": 16,
+ "spots": 70,
+ "lesion_share_of_texture": 0.0657,
+ "diseased_leaf_area_share": 0.2214,
+ "lesion_share_of_plant_leaf_area": 0.0145,
+ "colours_rgb": {
+  "necrotic": [
+   101,
+   62,
+   28
+  ],
+  "halo": [
+   214,
+   190,
+   66
+  ]
+ },
+ "label": 6
+}
