@@ -21,6 +21,7 @@ coverage cost.
 | [frontier.md](frontier.md) | Where the arm can put the camera: the d × r reach frontier, 24 executed lettuce orbits |
 | [species.md](species.md) | Detectors for 5 species and 25 orbits: coverage and unique detections per shell |
 | [early_stop.md](early_stop.md) | The entropy early-stopping policy against the full sweep (fails on coverage) |
+| [../../data/grid_capture_baseline/](../../data/grid_capture_baseline/README.md) | The dense 60-point grid capture baseline: 33 images with depth and pose, 24 unreachable, 3 execution failures |
 | [mobile_base.md](mobile_base.md) | Do several parking stations widen the arm's view? First reach-only test (F7) |
 | [videos.md](videos.md) | Paths and durations of the screen captures and wrist-camera clips |
 | [equations.md](equations.md), [optimization.md](optimization.md) | E1-E8 and the optimization framing |
