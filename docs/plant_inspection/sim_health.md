@@ -1,7 +1,7 @@
 # Simulation health check and the species ladder's plants
 
 [Overview](README.md) · [Frontier](frontier.md) · [Species](species.md) · [Early stop](early_stop.md) ·
-[Videos](videos.md) · [Equations](equations.md) · [Optimization](optimization.md) ·
+[Mobile base](mobile_base.md) · [Videos](videos.md) · [Equations](equations.md) · [Optimization](optimization.md) ·
 [Sim health](sim_health.md) · [Docs index](../README.md)
 
 ## Health check

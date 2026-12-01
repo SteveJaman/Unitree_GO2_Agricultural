@@ -1,7 +1,7 @@
 # Three-shell orbit frontier (Phase 2)
 
 [Overview](README.md) · [Frontier](frontier.md) · [Species](species.md) · [Early stop](early_stop.md) ·
-[Videos](videos.md) · [Equations](equations.md) · [Optimization](optimization.md) ·
+[Mobile base](mobile_base.md) · [Videos](videos.md) · [Equations](equations.md) · [Optimization](optimization.md) ·
 [Sim health](sim_health.md) · [Docs index](../README.md)
 
 **Status (2026-11-19): Phase 2 passes with the top shell at +15°.** The first pass (top shell at

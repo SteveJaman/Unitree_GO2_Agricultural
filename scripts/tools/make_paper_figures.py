@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-make_paper_figures.py: every orbit-study figure (F1-F5) from the result CSVs, one command.
+make_paper_figures.py: every orbit-study figure (F1-F5, F7) from the result CSVs, one command.
 
   python3 scripts/tools/make_paper_figures.py            # -> docs/plant_inspection/figures/F*.png
 
@@ -291,15 +291,60 @@ def f5_frames(out, frames_root):
     return p
 
 
+def f7_stations(out):
+    """F7: how many of the 9 parking stations reach each view, per plant config (reach only, and
+    with the camera clear of neighbouring plants). From results/station_reach/reach.csv
+    (scripts/tools/station_reach_check.py)."""
+    rows_ = rows(res("station_reach", "reach.csv"))
+    if not rows_:
+        return None
+    cfgs = sorted({(r["config"], r["d"], r["r"]) for r in rows_})
+    azs = sorted({int(r["az_deg"]) for r in rows_})
+    els = sorted({int(r["el_deg"]) for r in rows_})
+    fig, axes = plt.subplots(2, len(cfgs), figsize=(3.2 * len(cfgs), 5.6), sharex=True, sharey=True,
+                             constrained_layout=True)
+    for j, (name, d, r) in enumerate(cfgs):
+        for i, (title, need_clear) in enumerate((("reach only", False), ("reach + clear of neighbours", True))):
+            ax = axes[i, j]
+            Z = np.zeros((len(els), len(azs)))
+            for q in rows_:
+                if (q["config"], q["d"], q["r"]) == (name, d, r) and q["reachable"] == "1" and \
+                        (q["clear_of_neighbours"] == "1" or not need_clear):
+                    Z[els.index(int(q["el_deg"])), azs.index(int(q["az_deg"]))] += 1
+            ax.imshow(np.ma.masked_equal(Z, 0), origin="lower", cmap=BLUES, vmin=1, vmax=9, aspect="auto",
+                      extent=[azs[0] - 5, azs[-1] + 5, -0.5, len(els) - 0.5], zorder=2)
+            ax.add_patch(Rectangle((azs[0] - 5, -0.5), azs[-1] - azs[0] + 10, len(els),
+                                   fill=False, hatch="///", edgecolor=GRID, lw=0, zorder=1))
+            for ei, e in enumerate(els):
+                for ai, a_ in enumerate(azs):
+                    if Z[ei, ai]:
+                        ax.text(a_, ei, f"{int(Z[ei, ai])}", ha="center", va="center", fontsize=6,
+                                color="white" if Z[ei, ai] > 4 else INK, zorder=3)
+            ax.set_title(f"{name}, d {d} r {r}\n{title}", fontsize=8, loc="left", color=INK)
+            ax.set_yticks(range(len(els)))
+            ax.set_yticklabels([f"{e:+d}" for e in els])
+            ax.grid(False)
+            if i == 1:
+                ax.set_xlabel("azimuth (deg)")
+            if j == 0:
+                ax.set_ylabel("elevation (deg)")
+    fig.suptitle("F7  Views reachable from the parking stations (number of the 9 stations that reach each view; "
+                 "hatched = none). Upper bound: no collisions, no line of sight", x=0.0, ha="left", fontsize=10, color=INK)
+    p = os.path.join(out, "F7_station_reach.png")
+    fig.savefig(p)
+    plt.close(fig)
+    return p
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--out", default=os.path.join(REPO, "docs", "plant_inspection", "figures"))
     ap.add_argument("--frames-root", default=os.path.expanduser("~/files/go2-nav2-wifi/ws/log/orbit/species/{species}/runs"))
-    ap.add_argument("--only", nargs="*", default=None, help="F1 ... F5")
+    ap.add_argument("--only", nargs="*", default=None, help="F1 ... F5, F7")
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
     jobs = {"F1": lambda: f1_frontier(a.out), "F2": lambda: f2_semisphere(a.out), "F3": lambda: f3_coverage(a.out),
-            "F4": lambda: f4_pareto(a.out), "F5": lambda: f5_frames(a.out, a.frames_root)}
+            "F4": lambda: f4_pareto(a.out), "F5": lambda: f5_frames(a.out, a.frames_root), "F7": lambda: f7_stations(a.out)}
     made = defaultdict(str)
     for k, fn in jobs.items():
         if a.only and k not in a.only:

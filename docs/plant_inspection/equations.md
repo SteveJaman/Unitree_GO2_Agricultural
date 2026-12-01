@@ -1,7 +1,7 @@
 # Orbit inspection: equations (E1–E8)
 
 [Overview](README.md) · [Frontier](frontier.md) · [Species](species.md) · [Early stop](early_stop.md) ·
-[Videos](videos.md) · [Equations](equations.md) · [Optimization](optimization.md) ·
+[Mobile base](mobile_base.md) · [Videos](videos.md) · [Equations](equations.md) · [Optimization](optimization.md) ·
 [Sim health](sim_health.md) · [Docs index](../README.md)
 
 Notation: the arm frame has its origin at the D1's base on the dog's back, x pointing at the plant

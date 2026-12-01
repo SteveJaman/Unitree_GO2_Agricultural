@@ -1,0 +1,418 @@
+{
+ "lettuce_d0.40_r0.25|reach": {
+  "views_total": 95,
+  "per_station": {
+   "s-0.4_parallel": 36,
+   "s-0.4_toward": 34,
+   "s-0.2_parallel": 20,
+   "s-0.2_toward": 23,
+   "s+0.0_parallel": 27,
+   "s+0.2_parallel": 22,
+   "s+0.2_toward": 25,
+   "s+0.4_parallel": 35,
+   "s+0.4_toward": 34
+  },
+  "union": {
+   "static (s=0)": 27,
+   "3 stations parallel (0, +-0.2)": 43,
+   "3 stations turning (0, +-0.2)": 48,
+   "5 stations parallel (0, +-0.2, +-0.4)": 77,
+   "5 stations turning (0, +-0.2, +-0.4)": 77,
+   "all 9 stations": 77
+  },
+  "greedy_order": [
+   "s-0.4_parallel",
+   "s+0.4_parallel",
+   "s+0.0_parallel",
+   "s+0.2_parallel",
+   "s-0.2_parallel"
+  ],
+  "greedy_cumulative_views": [
+   36,
+   70,
+   75,
+   76,
+   77
+  ],
+  "az_span_all_stations": {
+   "-20": [
+    -80,
+    80
+   ],
+   "-10": [
+    -80,
+    80
+   ],
+   "0": [
+    -80,
+    80
+   ],
+   "10": [
+    -70,
+    70
+   ],
+   "15": [
+    -60,
+    60
+   ]
+  }
+ },
+ "lettuce_d0.40_r0.25|reach+clear": {
+  "views_total": 95,
+  "per_station": {
+   "s-0.4_parallel": 25,
+   "s-0.4_toward": 23,
+   "s-0.2_parallel": 20,
+   "s-0.2_toward": 21,
+   "s+0.0_parallel": 27,
+   "s+0.2_parallel": 22,
+   "s+0.2_toward": 22,
+   "s+0.4_parallel": 24,
+   "s+0.4_toward": 23
+  },
+  "union": {
+   "static (s=0)": 27,
+   "3 stations parallel (0, +-0.2)": 43,
+   "3 stations turning (0, +-0.2)": 43,
+   "5 stations parallel (0, +-0.2, +-0.4)": 55,
+   "5 stations turning (0, +-0.2, +-0.4)": 55,
+   "all 9 stations": 55
+  },
+  "greedy_order": [
+   "s+0.0_parallel",
+   "s-0.4_toward",
+   "s+0.4_parallel",
+   "s+0.2_parallel",
+   "s-0.2_parallel"
+  ],
+  "greedy_cumulative_views": [
+   27,
+   40,
+   53,
+   54,
+   55
+  ],
+  "az_span_all_stations": {
+   "-20": [
+    -60,
+    60
+   ],
+   "-10": [
+    -50,
+    50
+   ],
+   "0": [
+    -50,
+    50
+   ],
+   "10": [
+    -50,
+    50
+   ],
+   "15": [
+    -50,
+    50
+   ]
+  }
+ },
+ "lettuce_d0.50_r0.25|reach": {
+  "views_total": 95,
+  "per_station": {
+   "s-0.4_parallel": 29,
+   "s-0.4_toward": 29,
+   "s-0.2_parallel": 35,
+   "s-0.2_toward": 35,
+   "s+0.0_parallel": 33,
+   "s+0.2_parallel": 35,
+   "s+0.2_toward": 34,
+   "s+0.4_parallel": 29,
+   "s+0.4_toward": 29
+  },
+  "union": {
+   "static (s=0)": 33,
+   "3 stations parallel (0, +-0.2)": 57,
+   "3 stations turning (0, +-0.2)": 57,
+   "5 stations parallel (0, +-0.2, +-0.4)": 67,
+   "5 stations turning (0, +-0.2, +-0.4)": 67,
+   "all 9 stations": 67
+  },
+  "greedy_order": [
+   "s+0.2_parallel",
+   "s-0.4_toward",
+   "s+0.4_parallel",
+   "s-0.2_parallel"
+  ],
+  "greedy_cumulative_views": [
+   35,
+   58,
+   63,
+   67
+  ],
+  "az_span_all_stations": {
+   "-20": [
+    -80,
+    80
+   ],
+   "-10": [
+    -70,
+    70
+   ],
+   "0": [
+    -70,
+    70
+   ],
+   "10": [
+    -50,
+    50
+   ],
+   "15": [
+    -40,
+    40
+   ]
+  }
+ },
+ "lettuce_d0.50_r0.25|reach+clear": {
+  "views_total": 95,
+  "per_station": {
+   "s-0.4_parallel": 23,
+   "s-0.4_toward": 23,
+   "s-0.2_parallel": 33,
+   "s-0.2_toward": 33,
+   "s+0.0_parallel": 33,
+   "s+0.2_parallel": 33,
+   "s+0.2_toward": 32,
+   "s+0.4_parallel": 23,
+   "s+0.4_toward": 23
+  },
+  "union": {
+   "static (s=0)": 33,
+   "3 stations parallel (0, +-0.2)": 53,
+   "3 stations turning (0, +-0.2)": 53,
+   "5 stations parallel (0, +-0.2, +-0.4)": 55,
+   "5 stations turning (0, +-0.2, +-0.4)": 55,
+   "all 9 stations": 55
+  },
+  "greedy_order": [
+   "s+0.0_parallel",
+   "s-0.2_parallel",
+   "s+0.4_parallel",
+   "s-0.4_toward",
+   "s+0.2_parallel"
+  ],
+  "greedy_cumulative_views": [
+   33,
+   44,
+   53,
+   54,
+   55
+  ],
+  "az_span_all_stations": {
+   "-20": [
+    -60,
+    60
+   ],
+   "-10": [
+    -50,
+    50
+   ],
+   "0": [
+    -50,
+    50
+   ],
+   "10": [
+    -50,
+    50
+   ],
+   "15": [
+    -40,
+    40
+   ]
+  }
+ },
+ "tomato_d0.40_r0.35|reach": {
+  "views_total": 95,
+  "per_station": {
+   "s-0.4_parallel": 8,
+   "s-0.4_toward": 8,
+   "s-0.2_parallel": 9,
+   "s-0.2_toward": 9,
+   "s+0.0_parallel": 7,
+   "s+0.2_parallel": 9,
+   "s+0.2_toward": 9,
+   "s+0.4_parallel": 8,
+   "s+0.4_toward": 8
+  },
+  "union": {
+   "static (s=0)": 7,
+   "3 stations parallel (0, +-0.2)": 17,
+   "3 stations turning (0, +-0.2)": 17,
+   "5 stations parallel (0, +-0.2, +-0.4)": 23,
+   "5 stations turning (0, +-0.2, +-0.4)": 23,
+   "all 9 stations": 23
+  },
+  "greedy_order": [
+   "s+0.2_parallel",
+   "s-0.4_toward",
+   "s+0.4_parallel",
+   "s-0.2_parallel"
+  ],
+  "greedy_cumulative_views": [
+   9,
+   17,
+   20,
+   23
+  ],
+  "az_span_all_stations": {
+   "-20": [
+    -70,
+    70
+   ],
+   "-10": [
+    -50,
+    50
+   ],
+   "0": null,
+   "10": null,
+   "15": null
+  }
+ },
+ "tomato_d0.40_r0.35|reach+clear": {
+  "views_total": 95,
+  "per_station": {
+   "s-0.4_parallel": 2,
+   "s-0.4_toward": 2,
+   "s-0.2_parallel": 6,
+   "s-0.2_toward": 6,
+   "s+0.0_parallel": 7,
+   "s+0.2_parallel": 6,
+   "s+0.2_toward": 6,
+   "s+0.4_parallel": 2,
+   "s+0.4_toward": 2
+  },
+  "union": {
+   "static (s=0)": 7,
+   "3 stations parallel (0, +-0.2)": 11,
+   "3 stations turning (0, +-0.2)": 11,
+   "5 stations parallel (0, +-0.2, +-0.4)": 11,
+   "5 stations turning (0, +-0.2, +-0.4)": 11,
+   "all 9 stations": 11
+  },
+  "greedy_order": [
+   "s+0.0_parallel",
+   "s+0.2_parallel",
+   "s-0.2_parallel"
+  ],
+  "greedy_cumulative_views": [
+   7,
+   9,
+   11
+  ],
+  "az_span_all_stations": {
+   "-20": [
+    -30,
+    30
+   ],
+   "-10": [
+    -30,
+    30
+   ],
+   "0": null,
+   "10": null,
+   "15": null
+  }
+ },
+ "tomato_d0.50_r0.35|reach": {
+  "views_total": 95,
+  "per_station": {
+   "s-0.4_parallel": 5,
+   "s-0.4_toward": 5,
+   "s-0.2_parallel": 9,
+   "s-0.2_toward": 9,
+   "s+0.0_parallel": 10,
+   "s+0.2_parallel": 9,
+   "s+0.2_toward": 9,
+   "s+0.4_parallel": 5,
+   "s+0.4_toward": 5
+  },
+  "union": {
+   "static (s=0)": 10,
+   "3 stations parallel (0, +-0.2)": 18,
+   "3 stations turning (0, +-0.2)": 18,
+   "5 stations parallel (0, +-0.2, +-0.4)": 20,
+   "5 stations turning (0, +-0.2, +-0.4)": 20,
+   "all 9 stations": 20
+  },
+  "greedy_order": [
+   "s+0.0_parallel",
+   "s+0.2_parallel",
+   "s-0.2_parallel",
+   "s-0.4_toward",
+   "s+0.4_parallel"
+  ],
+  "greedy_cumulative_views": [
+   10,
+   14,
+   18,
+   19,
+   20
+  ],
+  "az_span_all_stations": {
+   "-20": [
+    -60,
+    60
+   ],
+   "-10": [
+    -30,
+    30
+   ],
+   "0": null,
+   "10": null,
+   "15": null
+  }
+ },
+ "tomato_d0.50_r0.35|reach+clear": {
+  "views_total": 95,
+  "per_station": {
+   "s-0.4_parallel": 2,
+   "s-0.4_toward": 2,
+   "s-0.2_parallel": 7,
+   "s-0.2_toward": 7,
+   "s+0.0_parallel": 10,
+   "s+0.2_parallel": 7,
+   "s+0.2_toward": 7,
+   "s+0.4_parallel": 2,
+   "s+0.4_toward": 2
+  },
+  "union": {
+   "static (s=0)": 10,
+   "3 stations parallel (0, +-0.2)": 14,
+   "3 stations turning (0, +-0.2)": 14,
+   "5 stations parallel (0, +-0.2, +-0.4)": 14,
+   "5 stations turning (0, +-0.2, +-0.4)": 14,
+   "all 9 stations": 14
+  },
+  "greedy_order": [
+   "s+0.0_parallel",
+   "s+0.2_parallel",
+   "s-0.2_parallel"
+  ],
+  "greedy_cumulative_views": [
+   10,
+   12,
+   14
+  ],
+  "az_span_all_stations": {
+   "-20": [
+    -30,
+    30
+   ],
+   "-10": [
+    -30,
+    30
+   ],
+   "0": null,
+   "10": null,
+   "15": null
+  }
+ }
+}

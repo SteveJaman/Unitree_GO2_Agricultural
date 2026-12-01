@@ -158,6 +158,17 @@ reachability, a legged base):
   prior, one at a time.
 - **Optional:** run their released SSL-Semantic-NBV as a learned baseline on our lettuce.
 
+## Direction: mobile-base next-best view (adopted 2026-12-01)
+The Ci et al. paper uses a fixed arm; our Go2 can reposition. First test done
+(`docs/plant_inspection/mobile_base.md`, `scripts/tools/station_reach_check.py`, reach only):
+parking at 3-5 stations along the rack gives +59 % to +104 % reachable views for lettuce
+(neighbours clear, d = 0.40 m); turning in place adds nothing over parking parallel; tomato is
+not rescued (no level or top views: a vertical limit). Upper bound only: no collisions, no line of
+sight, views are not information. Next: (1) collision-checked version in the sim (dog set-pose per
+station, `check_state_validity`); (2) mesh coverage from stations vs static; (3) greedy NBV over
+(station, arm pose) candidates, gain/cost, against random, pre-defined and static-base baselines.
+Localization drift across base moves (Point-LIO test) is the main risk.
+
 ## Lessons from the orbit study
 - Never edit a bash script while it is running: bash reads it by byte offset, and an edit broke a
   sweep. Copy the script first, or wait until it finishes.
