@@ -369,7 +369,9 @@ class Traversability(Node):
         cu, cv = float(u.mean()), float(v.mean())
         if not (0 <= cu < msg.width and 0 <= cv < msg.height):
             return None
-        half = max(48.0, 1.5 * max(u.max() - u.min(), v.max() - v.min()))
+        if cam[:, 2].mean() > 1.3:
+            return None  # too far for the camera to show the object
+        half = max(24.0, 0.8 * max(u.max() - u.min(), v.max() - v.min()))
         xa, xb = int(max(0, cu - half)), int(min(msg.width, cu + half))
         ya, yb = int(max(0, cv - half)), int(min(msg.height, cv + half))
         img = image_bgr(msg)

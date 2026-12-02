@@ -209,13 +209,15 @@ def decide(height, verdict, step_limit, use_vlm=True, rules=None):
 def build_prompt(height_m):
     return (
         'This is a close-up camera crop of one object lying on the floor in front of a small '
-        f'quadruped robot (Unitree Go2, about 30 cm tall). Measured height: {height_m * 100:.0f} cm. '
-        'Decide whether the robot may step over it. '
+        f'quadruped robot (Unitree Go2). Measured height: {height_m * 100:.0f} cm. '
+        'First say what the object is, in one or two words, using only what you can see. '
+        'Then decide whether the robot may step over it. '
         'Answer with JSON only: {"name": "<one or two words>", "fragile": true or false, '
         '"label": "step_over" or "avoid" or "caution"}. '
-        'step_over = harmless low flat item (cable, cord, mat, rug, paper, tape). '
-        'avoid = fragile, valuable, breakable, liquid-filled, or alive (phone, glass, cup, plant, pet). '
-        'caution = you cannot tell.')
+        'step_over = cheap, robust, flat items that cannot be damaged by a footstep (cables, mats, paper, tape). '
+        'avoid = anything fragile, valuable or breakable, including electronic devices, glass, ceramics, '
+        'liquid-filled items, plants and animals. '
+        'caution = you cannot tell what it is.')
 
 
 def parse_verdict(text):
