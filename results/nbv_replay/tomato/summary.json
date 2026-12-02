@@ -1,0 +1,60 @@
+{
+ "species": "tomato",
+ "views": 31,
+ "views_with_detection": 31,
+ "trials": 25,
+ "budget": 15,
+ "lambda": 0.06,
+ "upper_bound_R": 0.921,
+ "policies": {
+  "semantic": {
+   "auc15_mean": 0.7928,
+   "auc15_ci95": 0.0085,
+   "R@5": 0.7828,
+   "cost@5": 6.686,
+   "R@10": 0.8813,
+   "cost@10": 20.056,
+   "R@15": 0.9012,
+   "cost@15": 34.968
+  },
+  "nbv_nocost": {
+   "auc15_mean": 0.8256,
+   "auc15_ci95": 0.0047,
+   "R@5": 0.8457,
+   "cost@5": 17.751,
+   "R@10": 0.8821,
+   "cost@10": 37.567,
+   "R@15": 0.904,
+   "cost@15": 55.785,
+   "auc_vs_semantic_mannwhitney_p": 3.02e-07
+  },
+  "predefined": {
+   "auc15_mean": 0.7437,
+   "auc15_ci95": 0.024,
+   "R@5": 0.718,
+   "cost@5": 8.842,
+   "R@10": 0.815,
+   "cost@10": 19.137,
+   "R@15": 0.8664,
+   "cost@15": 29.567,
+   "auc_vs_semantic_mannwhitney_p": 0.00551
+  },
+  "random": {
+   "auc15_mean": 0.781,
+   "auc15_ci95": 0.0115,
+   "R@5": 0.7652,
+   "cost@5": 12.652,
+   "R@10": 0.8494,
+   "cost@10": 29.06,
+   "R@15": 0.8796,
+   "cost@15": 46.289,
+   "auc_vs_semantic_mannwhitney_p": 0.151
+  }
+ },
+ "semantic_stop": {
+  "trials_stopped_before_budget": 25,
+  "views_mean": 8.4,
+  "R_at_stop_mean": 0.8689,
+  "cost_at_stop_mean": 15.894
+ }
+}

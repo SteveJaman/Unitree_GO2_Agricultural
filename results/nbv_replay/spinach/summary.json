@@ -1,0 +1,60 @@
+{
+ "species": "spinach",
+ "views": 28,
+ "views_with_detection": 28,
+ "trials": 25,
+ "budget": 15,
+ "lambda": 0.06,
+ "upper_bound_R": 0.782,
+ "policies": {
+  "semantic": {
+   "auc15_mean": 0.6092,
+   "auc15_ci95": 0.0068,
+   "R@5": 0.5866,
+   "cost@5": 6.75,
+   "R@10": 0.7058,
+   "cost@10": 19.582,
+   "R@15": 0.759,
+   "cost@15": 36.16
+  },
+  "nbv_nocost": {
+   "auc15_mean": 0.6379,
+   "auc15_ci95": 0.005,
+   "R@5": 0.6176,
+   "cost@5": 18.469,
+   "R@10": 0.7187,
+   "cost@10": 43.718,
+   "R@15": 0.7632,
+   "cost@15": 65.174,
+   "auc_vs_semantic_mannwhitney_p": 8.29e-07
+  },
+  "predefined": {
+   "auc15_mean": 0.5582,
+   "auc15_ci95": 0.0128,
+   "R@5": 0.4992,
+   "cost@5": 10.629,
+   "R@10": 0.6462,
+   "cost@10": 23.775,
+   "R@15": 0.7076,
+   "cost@15": 36.458,
+   "auc_vs_semantic_mannwhitney_p": 1.98e-06
+  },
+  "random": {
+   "auc15_mean": 0.594,
+   "auc15_ci95": 0.0121,
+   "R@5": 0.5663,
+   "cost@5": 14.649,
+   "R@10": 0.6746,
+   "cost@10": 33.626,
+   "R@15": 0.7289,
+   "cost@15": 53.342,
+   "auc_vs_semantic_mannwhitney_p": 0.0742
+  }
+ },
+ "semantic_stop": {
+  "trials_stopped_before_budget": 25,
+  "views_mean": 9.44,
+  "R_at_stop_mean": 0.6993,
+  "cost_at_stop_mean": 18.392
+ }
+}

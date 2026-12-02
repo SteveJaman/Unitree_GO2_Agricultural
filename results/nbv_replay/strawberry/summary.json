@@ -1,0 +1,60 @@
+{
+ "species": "strawberry",
+ "views": 29,
+ "views_with_detection": 29,
+ "trials": 25,
+ "budget": 15,
+ "lambda": 0.06,
+ "upper_bound_R": 0.824,
+ "policies": {
+  "semantic": {
+   "auc15_mean": 0.6564,
+   "auc15_ci95": 0.0164,
+   "R@5": 0.628,
+   "cost@5": 6.864,
+   "R@10": 0.7696,
+   "cost@10": 20.533,
+   "R@15": 0.796,
+   "cost@15": 33.873
+  },
+  "nbv_nocost": {
+   "auc15_mean": 0.6918,
+   "auc15_ci95": 0.0055,
+   "R@5": 0.6778,
+   "cost@5": 17.887,
+   "R@10": 0.7775,
+   "cost@10": 40.8,
+   "R@15": 0.7974,
+   "cost@15": 63.543,
+   "auc_vs_semantic_mannwhitney_p": 0.000194
+  },
+  "predefined": {
+   "auc15_mean": 0.6053,
+   "auc15_ci95": 0.0213,
+   "R@5": 0.547,
+   "cost@5": 8.656,
+   "R@10": 0.7027,
+   "cost@10": 18.805,
+   "R@15": 0.7662,
+   "cost@15": 29.413,
+   "auc_vs_semantic_mannwhitney_p": 0.000476
+  },
+  "random": {
+   "auc15_mean": 0.635,
+   "auc15_ci95": 0.0239,
+   "R@5": 0.6123,
+   "cost@5": 14.841,
+   "R@10": 0.7213,
+   "cost@10": 32.262,
+   "R@15": 0.7746,
+   "cost@15": 51.048,
+   "auc_vs_semantic_mannwhitney_p": 0.26
+  }
+ },
+ "semantic_stop": {
+  "trials_stopped_before_budget": 25,
+  "views_mean": 9.12,
+  "R_at_stop_mean": 0.7597,
+  "cost_at_stop_mean": 18.637
+ }
+}

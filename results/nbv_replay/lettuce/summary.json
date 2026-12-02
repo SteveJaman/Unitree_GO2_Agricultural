@@ -1,0 +1,60 @@
+{
+ "species": "lettuce",
+ "views": 32,
+ "views_with_detection": 32,
+ "trials": 25,
+ "budget": 15,
+ "lambda": 0.06,
+ "upper_bound_R": 0.401,
+ "policies": {
+  "semantic": {
+   "auc15_mean": 0.3019,
+   "auc15_ci95": 0.0033,
+   "R@5": 0.2806,
+   "cost@5": 7.819,
+   "R@10": 0.3501,
+   "cost@10": 20.426,
+   "R@15": 0.3837,
+   "cost@15": 35.161
+  },
+  "nbv_nocost": {
+   "auc15_mean": 0.3126,
+   "auc15_ci95": 0.0027,
+   "R@5": 0.2992,
+   "cost@5": 17.595,
+   "R@10": 0.3608,
+   "cost@10": 41.936,
+   "R@15": 0.3848,
+   "cost@15": 63.563,
+   "auc_vs_semantic_mannwhitney_p": 7.25e-05
+  },
+  "predefined": {
+   "auc15_mean": 0.2643,
+   "auc15_ci95": 0.0067,
+   "R@5": 0.2307,
+   "cost@5": 11.111,
+   "R@10": 0.307,
+   "cost@10": 24.796,
+   "R@15": 0.3436,
+   "cost@15": 37.365,
+   "auc_vs_semantic_mannwhitney_p": 2.87e-09
+  },
+  "random": {
+   "auc15_mean": 0.2885,
+   "auc15_ci95": 0.0063,
+   "R@5": 0.2672,
+   "cost@5": 13.874,
+   "R@10": 0.3337,
+   "cost@10": 32.538,
+   "R@15": 0.3611,
+   "cost@15": 50.878,
+   "auc_vs_semantic_mannwhitney_p": 0.000735
+  }
+ },
+ "semantic_stop": {
+  "trials_stopped_before_budget": 25,
+  "views_mean": 8.84,
+  "R_at_stop_mean": 0.3398,
+  "cost_at_stop_mean": 18.158
+ }
+}

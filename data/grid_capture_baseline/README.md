@@ -33,6 +33,15 @@ previous point's joints, so a borderline point can solve in one run and not the 
 Sample views (centre, far left, highest reachable):
 [`grid_capture_samples.jpg`](../../docs/plant_inspection/figures/grid_capture_samples.jpg).
 
+## Other species (`species/<species>/`)
+
+The same grid on the basil, spinach, strawberry and tomato racks
+(`run_grid_capture.sh --world cropking_nft46_<species>`, 2026-12-01). The layout is the same; only
+`metadata.csv` is committed. Basil: 28 captured; spinach: 28; strawberry: 29; tomato: 31 (its
+centroid is 0.25 m higher, so the cameras look up and five z = 0.95 m points become reachable).
+All views, with their orientation:
+[report §5.5.1](../../docs/simulation/arm_image_capture_report.md).
+
 ## Files
 
 - `img_x{x}_y{y}_z{z}_rgb.png`: 640 × 480, 8-bit RGB (git-ignored).

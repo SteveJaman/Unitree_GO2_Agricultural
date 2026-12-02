@@ -4,6 +4,9 @@ grid_contact_sheet.py: every image of the dense grid capture on one labelled she
 each view's camera position and orientation.
 
   python3 scripts/tools/plant_study/grid_contact_sheet.py
+  python3 scripts/tools/plant_study/grid_contact_sheet.py --species basil    # the basil rack's grid
+      -> docs/plant_inspection/figures/grid_capture_all_views_basil.jpg, table marker
+         <!-- grid-views-table:basil -->
       -> docs/plant_inspection/figures/grid_capture_all_views.jpg
          the per-view table, written into docs/simulation/arm_image_capture_report.md between the
          markers <!-- grid-views-table --> and <!-- /grid-views-table --> (or to --table FILE)
@@ -75,14 +78,19 @@ def orientation(r):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--data", default=os.path.join(REPO, "data", "grid_capture_baseline"))
-    ap.add_argument("--out", default=os.path.join(REPO, "docs", "plant_inspection", "figures",
-                                                  "grid_capture_all_views.jpg"))
+    ap.add_argument("--species", help="a species grid: data/grid_capture_baseline/species/<species>/")
+    ap.add_argument("--data")
+    ap.add_argument("--out")
     ap.add_argument("--report", default=os.path.join(REPO, "docs", "simulation", "arm_image_capture_report.md"))
     ap.add_argument("--table", help="write the table to this file instead of into the report")
     ap.add_argument("--tile", type=int, default=224, help="tile width in px (4:3)")
     ap.add_argument("--quality", type=int, default=80)
     a = ap.parse_args()
+    base = os.path.join(REPO, "data", "grid_capture_baseline")
+    fig_dir = os.path.join(REPO, "docs", "plant_inspection", "figures")
+    a.data = a.data or (os.path.join(base, "species", a.species) if a.species else base)
+    a.out = a.out or os.path.join(fig_dir, f"grid_capture_all_views{'_' + a.species if a.species else ''}.jpg")
+    marker = "grid-views-table" + (f":{a.species}" if a.species else "")
 
     rows = {(r["x"], r["y"], r["z"]): r for r in csv.DictReader(open(os.path.join(a.data, "metadata.csv")))}
     tw, th = a.tile, a.tile * 3 // 4
@@ -94,6 +102,8 @@ def main():
     d = ImageDraw.Draw(sheet)
     f_lab, f_cap, f_big, f_hd = font(FONT, 12), font(FONT, 11), font(FONT_B, 15), font(FONT_B, 13)
 
+    if a.species:
+        d.text((pad, 10), a.species, fill="black", font=f_big)
     for j, y in enumerate(YS):
         d.text((left_w + j * cell_w + tw // 2, 10), f"y = {float(y):+.2f} m", fill="black", font=f_hd, anchor="mt")
 
@@ -138,7 +148,7 @@ def main():
         with open(a.table, "w", newline="\n") as f:
             f.write("\n".join(lines) + "\n")
     else:
-        start, end = "<!-- grid-views-table -->", "<!-- /grid-views-table -->"
+        start, end = f"<!-- {marker} -->", f"<!-- /{marker} -->"
         text = open(a.report).read()
         if start not in text or end not in text:
             raise SystemExit(f"{a.report}: markers {start} ... {end} not found")

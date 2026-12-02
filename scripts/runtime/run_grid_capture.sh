@@ -5,7 +5,10 @@
 #   ./scripts/runtime/run_grid_capture.sh                  # all 60 points
 #   ./scripts/runtime/run_grid_capture.sh --limit 3        # a dry run: the first 3 points
 #   ./scripts/runtime/run_grid_capture.sh --resume         # retry the failed points (EXEC_FAIL etc.) and any a hang (exit 42) left out
+#   ./scripts/runtime/run_grid_capture.sh --world cropking_nft46_basil   # another species' rack
+#       (default out: data/grid_capture_baseline/species/basil/)
 #   Options: --d M (plant distance from the arm base, 0.80) --out DIR --keep-sim
+#            --world W (gazebo/worlds/W; default cropking_nft46, the lettuce baseline)
 #
 # 1. Brings up the simulation as the demo does (run_sim_demo.sh --health --keep: Gazebo server,
 #    Nav2, MoveIt on domain 66, the D435i on the claw) unless go2-sim is already running.
@@ -19,12 +22,14 @@
 set -eo pipefail
 REPO="$(cd "$(dirname "$0")/../.." && pwd)"
 cd "$REPO"
-OUT="$REPO/data/grid_capture_baseline"
+OUT=""
+WORLD=cropking_nft46
 D=0.80 LIMIT=0 RESUME=0 KEEP_SIM=0
 while [ $# -gt 0 ]; do
     case "$1" in
         --d) D="$2"; shift ;;
         --out) OUT="$2"; shift ;;
+        --world) WORLD="$2"; shift ;;
         --limit) LIMIT="$2"; shift ;;
         --resume) RESUME=1 ;;
         --keep-sim) KEEP_SIM=1 ;;
@@ -33,6 +38,10 @@ while [ $# -gt 0 ]; do
     esac
     shift
 done
+if [ -z "$OUT" ]; then
+    if [ "$WORLD" = cropking_nft46 ]; then OUT="$REPO/data/grid_capture_baseline"
+    else OUT="$REPO/data/grid_capture_baseline/species/${WORLD#cropking_nft46_}"; fi
+fi
 SIM=go2-sim
 mkdir -p "$OUT"
 log() { echo "[grid $(date +%H:%M:%S)] $*"; }
@@ -54,7 +63,7 @@ if docker ps -q --filter "name=^${SIM}$" | grep -q .; then
 else
     log "starting the simulation (run_sim_demo.sh --health --keep)"
     HEALTH_DIR="$(mktemp -d)"
-    ./scripts/runtime/run_sim_demo.sh --health --keep --out "$HEALTH_DIR" > "$HEALTH_DIR/stack.log" 2>&1 \
+    DEMO_WORLD="$WORLD" ./scripts/runtime/run_sim_demo.sh --health --keep --out "$HEALTH_DIR" > "$HEALTH_DIR/stack.log" 2>&1 \
         || { log "the health check failed: $HEALTH_DIR/stack.log"; down; exit 4; }
     grep "HEALTH" "$HEALTH_DIR/stack.log" | tail -1
 fi
@@ -64,7 +73,7 @@ docker cp "$REPO/scripts/nodes/grid_capture.py" "$SIM:/tmp/grid_src/" >/dev/null
 docker cp "$REPO/scripts/nodes/orbit_waypoints.py" "$SIM:/tmp/grid_src/" >/dev/null
 docker cp "$REPO/src/d1_moveit_config/scripts/servo_demo_trials.py" "$SIM:/tmp/grid_src/" >/dev/null
 docker cp "$REPO/src/d1_moveit_config/scripts/full_mission_test.py" "$SIM:/tmp/grid_src/" >/dev/null
-ARGS="--d $D --out /tmp/grid_out"
+ARGS="--d $D --out /tmp/grid_out --world-json /sim/worlds/$WORLD.json"
 [ "$LIMIT" != 0 ] && ARGS="$ARGS --limit $LIMIT"
 if [ "$RESUME" = 1 ]; then
     ARGS="$ARGS --resume"
