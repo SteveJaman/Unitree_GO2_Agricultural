@@ -13,6 +13,11 @@ path, label = sys.argv[1], sys.argv[2]
 if len(sys.argv) > 3 and sys.argv[3] == "lab2":     # traversability_lab2 has four more objects
     OBJ += [("laptop", 0.8, -0.5, 0.33, 0.23, "avoid"), ("glasses_case", 0.6, 0.4, 0.16, 0.06, "avoid"),
             ("power_strip", 1.6, -1.1, 0.30, 0.06, "traversable"), ("book", -0.2, -1.3, 0.22, 0.15, "traversable")]
+if len(sys.argv) > 3 and sys.argv[3] == "lab3":     # traversability_lab3: real meshes, footprints axis-aligned
+    OBJ = [("cable", -2.0, 0.0, 0.175, 0.175, "traversable"), ("mat", -1.0, 0.0, 0.8, 1.0, "traversable"),
+           ("book", -0.2, -1.3, 0.231, 0.175, "traversable"), ("power_strip", 1.6, -1.1, 0.055, 0.30, "traversable"),
+           ("laptop", 0.8, -0.5, 0.33, 0.446, "avoid"), ("keyboard", 0.6, 0.4, 0.124, 0.442, "avoid"),
+           ("toolbox", 0.2, 0.9, 0.222, 0.152, "avoid")]
 recs = [json.loads(l) for l in open(path) if l.strip()]
 t0 = recs[0]["t"]
 
