@@ -325,3 +325,44 @@ What the results show:
   with `ros2 topic echo --once <topic> --field header.stamp` instead.
 - If Nav2 closes a goal at once ("Navigation finished OK (0.1s)") the dog does not move; the
   updated `run_goals.sh` sends the goal again after 30 s without progress.
+
+## Real-object runs in lab3 (runs F to F4, 2026-12-01)
+
+Simulation only, on the slow Ubuntu VM. World `traversability_lab3`
+(`gazebo/worlds/build_lab3_world.py`) uses real textured meshes for the cable coil, book, keyboard
+and toolbox; the laptop and power strip are built from parts and the mat is a plain box. Height from
+the depth camera, VLM `qwen2.5vl` through Ollama on a Mac, node output not connected to Nav2.
+Meshes come from Gazebo Fuel (`python3 gazebo/worlds/build_items_world.py --download`, git-ignored).
+Logs, crops and per-run tables: `results/lab3_vlm_runs/` (see `NOTES.md` there).
+
+| Run | What changed | Result |
+|---|---|---|
+| F | First lab3 run, Ollama address wrong | No VLM answers, not valid for the VLM |
+| F2 | Original prompt, wide crops | 1 of 13 names right (the mat); laptop and keyboard crossed |
+| F3 | Revised prompt (name first, generic categories) | 1 of 5 matched names right; every label step over |
+| F4 | Tighter crop (0.8 x object, min 24 px) and 1.3 m distance gate | Cable named right; laptop and keyboard ended traversable. Partial run: the robot got stuck on the laptop |
+| Crop tests | Saved crops asked again offline with neutral prompts | The same crop got different names |
+
+Final decision per object (expected in brackets):
+
+| Object | F3 | F4 |
+|---|---|---|
+| cable (cross) | not seen | traversable |
+| mat (cross) | traversable | caution |
+| book (cross) | traversable | traversable |
+| power strip (cross) | caution | caution |
+| laptop (avoid) | caution | traversable (wrong) |
+| keyboard (avoid) | caution | traversable (wrong) |
+| toolbox (avoid) | avoid | avoid |
+
+Findings:
+- The VLM never returned avoid or fragile in F2 to F4, so the operator-list rule never fired.
+- Its answers depended more on the prompt wording than on the picture: the same laptop crop was
+  called "tape", "floor" and "Laptop"; the keyboard close-up "cable", "floor" and "Shoe".
+- In F4 the VLM made the laptop and keyboard worse than with no VLM (F3 ended at caution).
+- The toolbox is avoided only by the 8 cm height rule (it measures 10 cm), not by the VLM.
+
+Limits: simulation only, one run per setting, one low camera view, F4 incomplete (the robot got
+stuck on the laptop, which the costmap ignores below 0.15 m). F3 and F4 used the changed prompt and
+crop code (commit "EXPERIMENT: generic VLM prompt, tighter crop and 1.3 m gate"); runs up to F2 used
+the earlier code, and reverting that commit reproduces them.
