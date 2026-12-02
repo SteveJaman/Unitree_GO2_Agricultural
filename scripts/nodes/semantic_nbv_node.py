@@ -6,7 +6,8 @@ against the fixed orbit.
 
   python3 semantic_nbv_node.py --policy semantic --d 0.40 --out DIR --run-id R
   policies: semantic (gain x exp(-lambda x joint travel), own stop), nocost (gain only),
-            predefined (the fixed sweep: shells low to high, azimuth left to right), random
+            predefined (the fixed sweep: shells low to high, azimuth left to right), random,
+            ssl_voxel (SSL-Semantic-NBV's voxel planner and arm control on our D1, below)
 
 1. Park as the orbit does (the plant d ahead of the arm base, the dog tail-first), set the scene.
 2. Candidates: camera poses on two spheres around the plant-centre guess, r = 0.25 and 0.32 m,
@@ -24,6 +25,16 @@ against the fixed orbit.
 4. Writes the orbit's layout (waypoints.csv, run.json, frames/), so coverage_eval.py scores it
    unchanged, plus nbv_steps.csv (the planner's predicted gain, cost, utility, centre estimate,
    aim error against Gazebo's centre, diagnosis).
+
+ssl_voxel: the next view is chosen by SSL-Semantic-NBV's own planner (Ci et al., IROS 2026; their
+voxel_global_nbv, run unchanged from their clone by
+scripts/tools/plant_study/ssl_nbv_bridge/ssl_voxel_server.py on the host, over the same file
+exchange as YOLO): after each view the node sends the depth, the target pixel mask (plant, or
+lesion with --ssl-target lesion) and the camera pose; their voxel grid fuses it and their
+volumetric gain ranks the reachable candidates not yet visited. The arm then moves as their
+ArmControl::MoveToGoal moves the ABB: a MoveIt pose goal for the camera (position 5 mm, viewing
+axis 0.03 rad, roll free), MoveIt solving the IK itself; only if that fails, our joint goal from
+the candidate's IK. No re-aim and no stop rule (they have neither): it runs to the budget.
 
 The plant-centre guess is the world file's centre with a random error of up to +-3 cm (--guess-err)
 per axis: the planner has to find the plant with YOLO. Watchdog as the orbit's: exit 42 on a hang.
@@ -49,7 +60,8 @@ sdt, fm = ow.sdt, ow.fm
 RADII = (0.25, 0.32)
 ELS = (-20.0, -10.0, 0.0, 10.0, 15.0)
 AZS = tuple(range(-90, 91, 15))
-IO = "/tmp/nbv_io"  # inside go2-sim; nbv_detector.py --container copies frames out and replies in
+IO = "/tmp/nbv_io"
+SSL = "ssl_voxel"  # inside go2-sim; nbv_detector.py --container copies frames out and replies in
 
 
 def log(msg):
@@ -129,6 +141,76 @@ class NBV(ow.Orbit):
             time.sleep(0.05)
         log(f"{tag}: no detector reply in 60 s (is nbv_detector.py running?)")
         return []
+
+    # ------------------------------------------------------------ SSL-Semantic-NBV (host)
+    def ssl_choose(self, req, left, obs, grid_center):
+        """Their planner's choice among the candidates `left`: (candidate, reply) or (None, {})."""
+        os.makedirs(IO, exist_ok=True)
+        path = os.path.join(IO, f"{req}.npz")
+        z = np.zeros((1, 1))
+        with open(path + ".part", "wb") as f:
+            np.savez(
+                f,
+                has_obs=int(obs is not None),
+                depth=(obs["depth"] if obs else z).astype(np.float32),
+                mask=(obs["mask"] if obs else z).astype(np.uint8),
+                cam_pos=obs["c"] if obs else np.zeros(3),
+                cam_R=obs["R"] if obs else np.eye(3),
+                cand_id=np.array([c_["id"] for c_ in left]),
+                cand_pos=np.array([c_["c_w"] for c_ in left]),
+                cand_R=np.array([c_["R_w"] for c_ in left]),
+                grid_center=np.asarray(grid_center, float),
+            )
+        os.replace(path + ".part", path)
+        reply = os.path.join(IO, f"{req}.json")
+        t0 = time.monotonic()
+        while time.monotonic() - t0 < 120:
+            self.check_clock()
+            if os.path.exists(reply):
+                try:
+                    d = json.load(open(reply))
+                    return next(c_ for c_ in left if c_["id"] == d["id"]), d
+                except (ValueError, KeyError, StopIteration):
+                    pass
+            time.sleep(0.05)
+        log(f"{req}: no reply from ssl_voxel_server.py in 120 s")
+        return None, {}
+
+    def pose_goal(self, q):
+        """Their arm control (ArmControl::MoveToGoal): a MoveIt pose goal for the camera, planned and
+        executed in one call. (ok, plan_s, exec_s, reason)."""
+        p, R = self.m.kin.pose(q)
+        t0 = time.monotonic()
+        ok, why, traj = self.m.move_to(
+            self.m.pose_constraints(p, fm.quat_from_matrix(R))
+        )
+        total = time.monotonic() - t0
+        te = 0.0
+        try:
+            tf = traj.joint_trajectory.points[-1].time_from_start
+            te = tf.sec + tf.nanosec * 1e-9
+        except (AttributeError, IndexError):
+            pass
+        return ok, max(total - te, 0.0), te, ("" if ok else f"POSE_GOAL({why})")
+
+    @staticmethod
+    def target_mask(planner, rgb, depth, R, c, dets, lesion):
+        """Target pixels for their semantics image: inside the target plant's YOLO box, plant
+        colours (or lesion colours inside a diseased box with lesion=True), with a depth return."""
+        mask = np.zeros(depth.shape, np.uint8)
+        box = planner.pick_box(np.asarray(R, float), np.asarray(c, float), dets)
+        if box is None:
+            return mask
+        x0, y0, x1, y1 = (int(round(t)) for t in box[0])
+        x0, y0 = max(x0, 0), max(y0, 0)
+        x1, y1 = min(x1, depth.shape[1] - 1), min(y1, depth.shape[0] - 1)
+        sub = rgb[y0 : y1 + 1, x0 : x1 + 1]
+        if lesion:
+            m_ = sn.lesion_pixels(sub) & (box[1] in planner.diseased)
+        else:
+            m_ = sn.plant_pixels(sub)
+        mask[y0 : y1 + 1, x0 : x1 + 1] = m_ & (depth[y0 : y1 + 1, x0 : x1 + 1] > 0.05)
+        return mask
 
     # ------------------------------------------------------------ the run
     def run(self):
@@ -233,6 +315,7 @@ class NBV(ow.Orbit):
             cands, key=lambda c_: (abs(c_["el"]), abs(c_["az"]), c_["r"])
         )  # facing the plant
         visited, rows, steps = set(), [], []
+        last_obs, n_req = None, 0  # ssl_voxel: the view not yet sent to their planner
         q_now, k, att, stop_reason = None, 0, 0, "budget"
         while k < a.budget:
             self.check_clock()
@@ -241,8 +324,18 @@ class NBV(ow.Orbit):
                 stop_reason = "no candidates"
                 break
             info = {}
-            if k == 0 and a.policy in ("semantic", "nocost"):
+            if k == 0 and a.policy in ("semantic", "nocost", SSL):
                 cand = start
+            elif a.policy == SSL:
+                cand, rep_ = self.ssl_choose(
+                    f"{rid}__v{n_req:02d}", left, last_obs, guess_w
+                )
+                n_req += 1
+                last_obs = None
+                if cand is None:
+                    stop_reason = "no planner reply"
+                    break
+                info = {"gain": rep_.get("gain", 0.0), "plan_ms": rep_.get("ms", 0.0)}
             elif a.policy in ("semantic", "nocost"):
                 cid, info = planner.choose(
                     [(c_["id"], c_["R_w"], c_["c_w"], c_["qv"]) for c_ in left],
@@ -296,7 +389,16 @@ class NBV(ow.Orbit):
                 "park_error_m": f"{park_err:.4f}",
             }
             ts = time.monotonic()
-            ok, tp, te, why = self.plan_exec(q_goal)
+            control = "joint_goal"
+            if a.policy == SSL:
+                ok, tp, te, why = self.pose_goal(q_goal)
+                control = "pose_goal"
+                if not ok:
+                    log(f"{rid} {tag}: {why}, falling back to the joint goal")
+                    ok, tp2, te, why2 = self.plan_exec(q_goal)
+                    tp, why, control = tp + tp2, (why2 or why), "joint_goal_fallback"
+            else:
+                ok, tp, te, why = self.plan_exec(q_goal)
             row["plan_time_s"] = f"{tp:.3f}"
             if not ok:
                 row["fail_reason"] = why
@@ -348,6 +450,16 @@ class NBV(ow.Orbit):
                 dets = self.detect(rgb_path, f"{rid}_{tag}")
                 # every policy feeds the model (the baselines ignore it; it logs their centre and diagnosis)
                 planner.observe(rgb, depth, np.array(mm["R_world"]), cw, dets)
+                if a.policy == SSL:
+                    Rw = np.array(mm["R_world"])
+                    last_obs = {
+                        "depth": depth,
+                        "mask": self.target_mask(
+                            planner, rgb, depth, Rw, cw, dets, a.ssl_target == "lesion"
+                        ),
+                        "R": Rw,
+                        "c": cw,
+                    }
             rows.append(row)
             steps.append(
                 {
@@ -374,12 +486,23 @@ class NBV(ow.Orbit):
                     "exec_energy_j": row["exec_energy_j"],
                     "hold_energy_j": row["hold_energy_j"],
                     "exec_time_s": row["exec_time_s"],
+                    "arm_control": control,
+                    "plan_ms": f"{info.get('plan_ms', 0):.0f}",
                 }
             )
             log(
                 f"{rid} {tag}: ok, E {e_exec:.2f} J, {len(dets)} boxes, centre err "
                 f"{steps[-1]['centre_err_mm']} mm"
-                + (f", gain {info['gain']:.2f} cost {info['cost']:.2f}" if info else "")
+                + (
+                    f", gain {info['gain']:.2f} cost {info['cost']:.2f}"
+                    if "cost" in info
+                    else ""
+                )
+                + (
+                    f", their gain {info['gain']:.3g} ({info['plan_ms']:.0f} ms)"
+                    if "plan_ms" in info
+                    else ""
+                )
             )
             k += 1
         m.move_to(m.joint_goal(fm.STOW))
@@ -394,6 +517,7 @@ class NBV(ow.Orbit):
                 "run_id": rid,
                 "policy": a.policy,
                 "lambda": a.lam,
+                "ssl_target": a.ssl_target if a.policy == SSL else None,
                 "d": a.d,
                 "r": RADII[0],
                 "h_p": float(truth_w[2]),
@@ -427,7 +551,7 @@ def main():
     )
     ap.add_argument(
         "--policy",
-        choices=("semantic", "nocost", "predefined", "random"),
+        choices=("semantic", "nocost", "predefined", "random", SSL),
         default="semantic",
     )
     ap.add_argument("--d", type=float, default=0.40)
@@ -436,6 +560,12 @@ def main():
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--guess-err", type=float, default=0.03)
     ap.add_argument("--diseased", nargs="*", default=["lettuce_diseased"])
+    ap.add_argument(
+        "--ssl-target",
+        choices=("plant", "lesion"),
+        default="plant",
+        help="ssl_voxel: the target pixels sent to their planner",
+    )
     ap.add_argument(
         "--plant",
         default="",

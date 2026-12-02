@@ -711,6 +711,12 @@ are upper bounds (no collisions with the dog or the leaves, no line-of-sight tes
 
 ### 5.9 Semantic next-best-view arm control
 
+SSL-Semantic-NBV's own planner and arm control, run on the D1 against these policies on a healthy
+and a diseased lettuce (10 paired trials per policy and condition, a Mann-Whitney U per
+comparison): [nbv_trials.md](nbv_trials.md). In short, their planner covers the most of the plant
+and its lesions in 15 views, but needs 1.5-2 times our planner's arm energy. At an equal energy
+budget the two are level.
+
 **Offline replay on the five species' grids** (25 trials per policy, budget 15; source:
 [`results/nbv_replay/`](../../results/nbv_replay/)). AUC@15 is the mean coverage over the first
 15 views, the protocol's headline efficiency number. The p values are two-sided Mann–Whitney U

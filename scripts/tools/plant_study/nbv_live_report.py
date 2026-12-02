@@ -33,8 +33,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
 
 BUDGET = 15
-ORDER = ("semantic", "nocost", "predefined", "random")
-COLOURS = {"semantic": "#1b7837", "nocost": "#5aae61", "predefined": "#2166ac", "random": "#b2182b"}
+ORDER = ("semantic", "nocost", "ssl_voxel", "predefined", "random")
+COLOURS = {"semantic": "#1b7837", "nocost": "#5aae61", "predefined": "#2166ac", "random": "#b2182b",
+           "ssl_voxel": "#e08214"}
 
 
 def ci95(x):
