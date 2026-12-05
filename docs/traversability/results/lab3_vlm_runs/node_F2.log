@@ -1,0 +1,245 @@
+[INFO] [1796137254.567311665] [traversability]: traversability: source=depth step_limit=0.08 m vlm=on qwen2.5vl:latest
+[WARN] [1796137254.974432033] [traversability]: no TF lidar3d_map -> base_link: "lidar3d_map" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1796137257.478197857] [traversability]: no depth points: frames/TF missing (depth_msg NONE)
+[INFO] [1796137257.688276224] [traversability]: [none] floor -0.012 m, no objects
+[INFO] [1796137262.993666909] [traversability]: [none] floor -0.012 m, no objects
+[WARN] [1796137267.974147024] [traversability]: no depth points: frames/TF missing (depth_msg NONE)
+[INFO] [1796137267.999745433] [traversability]: [none] floor -0.012 m, no objects
+[INFO] [1796137273.498195551] [traversability]: [none] floor -0.012 m, no objects
+[WARN] [1796137277.975153105] [traversability]: no depth points: frames/TF missing (depth_msg NONE)
+[INFO] [1796137278.980285108] [traversability]: [none] floor -0.012 m, no objects
+[INFO] [1796137283.207137235] [traversability]: track 1 (2 cm at -1.1,0.0): step_over fragile=False name='mat' (1 s)
+[INFO] [1796137283.999980858] [traversability]: [depth] floor +0.003 m, #1 (-1.12,0.00) 2cm n=5200 traversable, #2 (-0.14,-1.29) 5cm n=106 caution, #3 (0.12,0.87) 10cm n=83 avoid, #4 (0.54,0.41) 2cm n=34 caution, #5 (0.76,-0.49) 6cm n=100 caution, #6 (1.57,-1.08) 3cm n=37 caution
+[INFO] [1796137284.614585192] [traversability]: track 2 (5 cm at -0.1,-1.3): step_over fragile=False name='USB drive' (1 s)
+[INFO] [1796137286.093298873] [traversability]: track 4 (2 cm at 0.5,0.4): step_over fragile=False name='cable' (1 s)
+[INFO] [1796137287.643665620] [traversability]: track 5 (6 cm at 0.8,-0.5): step_over fragile=False name='cable' (1 s)
+[INFO] [1796137289.063352902] [traversability]: [depth] floor +0.003 m, #1 (-1.12,0.00) 2cm n=5200 traversable, #2 (-0.14,-1.29) 5cm n=106 traversable, #3 (0.12,0.87) 10cm n=83 avoid, #4 (0.54,0.41) 2cm n=34 traversable, #5 (0.76,-0.49) 6cm n=100 traversable, #6 (1.57,-1.08) 3cm n=37 caution
+[INFO] [1796137289.536976821] [traversability]: track 6 (3 cm at 1.6,-1.1): step_over fragile=False name='cable' (1 s)
+[INFO] [1796137294.543088023] [traversability]: [depth] floor +0.003 m, #1 (-1.12,0.00) 2cm n=5200 traversable, #2 (-0.14,-1.29) 5cm n=106 traversable, #3 (0.12,0.87) 10cm n=83 avoid, #4 (0.54,0.41) 2cm n=34 traversable, #5 (0.76,-0.49) 6cm n=100 traversable, #6 (1.57,-1.08) 3cm n=37 traversable
+[INFO] [1796137300.060656081] [traversability]: [depth] floor +0.003 m, #1 (-1.12,0.00) 2cm n=5200 traversable, #2 (-0.14,-1.29) 5cm n=106 traversable, #3 (0.12,0.87) 10cm n=83 avoid, #4 (0.54,0.41) 2cm n=34 traversable, #5 (0.76,-0.49) 6cm n=100 traversable, #6 (1.57,-1.08) 3cm n=37 traversable
+[INFO] [1796137305.527187054] [traversability]: [depth] floor +0.003 m, #1 (-1.12,0.00) 2cm n=5200 traversable, #2 (-0.14,-1.29) 5cm n=106 traversable, #3 (0.12,0.87) 10cm n=83 avoid, #4 (0.54,0.41) 2cm n=34 traversable, #5 (0.76,-0.49) 6cm n=100 traversable, #6 (1.57,-1.08) 3cm n=37 traversable
+[INFO] [1796137310.535076504] [traversability]: [depth] floor +0.003 m, #1 (-1.12,0.00) 2cm n=5200 traversable, #2 (-0.14,-1.29) 5cm n=106 traversable, #3 (0.12,0.87) 10cm n=83 avoid, #4 (0.54,0.41) 2cm n=34 traversable, #5 (0.76,-0.49) 6cm n=100 traversable, #6 (1.57,-1.08) 3cm n=37 traversable
+[INFO] [1796137316.056173845] [traversability]: [depth] floor +0.003 m, #1 (-1.12,0.00) 2cm n=5200 traversable, #2 (-0.14,-1.29) 5cm n=106 traversable, #3 (0.12,0.87) 10cm n=83 avoid, #4 (0.54,0.41) 2cm n=34 traversable, #5 (0.76,-0.49) 6cm n=100 traversable, #6 (1.57,-1.08) 3cm n=37 traversable
+[INFO] [1796137321.534910467] [traversability]: [depth] floor +0.003 m, #1 (-1.12,0.00) 2cm n=5200 traversable, #2 (-0.14,-1.29) 5cm n=106 traversable, #3 (0.12,0.87) 10cm n=83 avoid, #4 (0.54,0.41) 2cm n=34 traversable, #5 (0.76,-0.49) 6cm n=100 traversable, #6 (1.57,-1.08) 3cm n=37 traversable
+[INFO] [1796137327.100448320] [traversability]: [depth] floor +0.003 m, #1 (-1.12,0.00) 2cm n=5200 traversable, #2 (-0.14,-1.29) 5cm n=106 traversable, #3 (0.12,0.87) 10cm n=83 avoid, #4 (0.54,0.41) 2cm n=34 traversable, #5 (0.76,-0.49) 6cm n=100 traversable, #6 (1.57,-1.08) 3cm n=37 traversable
+[INFO] [1796137332.555299220] [traversability]: [depth] floor +0.003 m, #1 (-1.12,0.00) 2cm n=5200 traversable, #2 (-0.14,-1.29) 5cm n=106 traversable, #3 (0.12,0.87) 10cm n=83 avoid, #4 (0.54,0.41) 2cm n=34 traversable, #5 (0.76,-0.49) 6cm n=100 traversable, #6 (1.57,-1.08) 3cm n=37 traversable
+[INFO] [1796137338.027696819] [traversability]: [depth] floor +0.003 m, #1 (-1.12,0.00) 2cm n=5200 traversable, #2 (-0.14,-1.29) 5cm n=106 traversable, #3 (0.12,0.87) 10cm n=83 avoid, #4 (0.54,0.41) 2cm n=34 traversable, #5 (0.76,-0.49) 6cm n=100 traversable, #6 (1.57,-1.08) 3cm n=37 traversable
+[INFO] [1796137343.059388127] [traversability]: [depth] floor +0.003 m, #1 (-1.12,0.00) 2cm n=5200 traversable, #2 (-0.14,-1.29) 5cm n=106 traversable, #3 (0.12,0.87) 10cm n=83 avoid, #4 (0.54,0.41) 2cm n=34 traversable, #5 (0.76,-0.49) 6cm n=100 traversable, #6 (1.57,-1.08) 3cm n=37 traversable
+[INFO] [1796137348.574933936] [traversability]: [depth] floor +0.003 m, #1 (-1.12,0.00) 2cm n=5200 traversable, #2 (-0.14,-1.29) 5cm n=106 traversable, #3 (0.12,0.87) 10cm n=83 avoid, #4 (0.54,0.41) 2cm n=34 traversable, #5 (0.76,-0.49) 6cm n=100 traversable, #6 (1.57,-1.08) 3cm n=37 traversable
+[INFO] [1796137354.004080870] [traversability]: [depth] floor +0.003 m, #1 (-1.08,-0.13) 2cm n=5199 traversable, #2 (-0.20,-1.49) 5cm n=106 traversable, #3 (0.22,0.64) 10cm n=80 avoid, #4 (0.61,0.15) 2cm n=33 traversable, #5 (0.75,-0.76) 6cm n=101 traversable, #6 (1.53,-1.41) 3cm n=37 traversable, #7 (0.40,0.68) 10cm n=2 avoid
+[INFO] [1796137359.010593519] [traversability]: [depth] floor +0.003 m, #1 (-1.05,-0.26) 2cm n=5200 traversable, #2 (-0.27,-1.68) 5cm n=106 traversable, #3 (0.31,0.42) 10cm n=80 avoid, #4 (0.66,-0.11) 2cm n=34 traversable, #5 (0.74,-1.03) 6cm n=100 traversable, #6 (1.46,-1.73) 3cm n=37 traversable, #7 (0.50,0.43) 10cm n=2 avoid
+[INFO] [1796137364.061515144] [traversability]: [depth] floor +0.003 m, #1 (-1.01,-0.41) 2cm n=5200 traversable, #2 (-0.36,-1.89) 5cm n=106 traversable, #3 (0.39,0.15) 10cm n=80 avoid, #4 (0.70,-0.41) 2cm n=34 traversable, #5 (0.70,-1.32) 6cm n=102 traversable, #6 (1.36,-2.09) 3cm n=37 traversable, #7 (0.58,0.16) 10cm n=2 avoid
+[INFO] [1796137369.565108307] [traversability]: [depth] floor +0.003 m, #1 (-0.99,-0.58) 2cm n=5194 traversable, #2 (-0.47,-2.12) 5cm n=105 traversable, #3 (0.46,-0.16) 10cm n=80 avoid, #4 (0.72,-0.74) 2cm n=34 traversable, #5 (0.63,-1.65) 6cm n=99 traversable, #6 (1.22,-2.48) 3cm n=37 traversable, #7 (0.65,-0.17) 10cm n=2 avoid
+[INFO] [1796137375.065259536] [traversability]: [depth] floor +0.003 m, #1 (-0.97,-0.70) 2cm n=5198 traversable, #2 (-0.56,-2.26) 5cm n=104 traversable, #3 (0.51,-0.36) 10cm n=83 avoid, #4 (0.72,-0.96) 2cm n=32 traversable, #5 (0.58,-1.86) 6cm n=97 traversable, #6 (1.11,-2.73) 3cm n=37 traversable, #7 (0.67,-0.26) 10cm n=2 avoid
+[INFO] [1796137380.616727584] [traversability]: [depth] floor +0.003 m, #1 (-0.96,-0.81) 2cm n=5196 traversable, #2 (-0.64,-2.40) 5cm n=105 traversable, #3 (0.53,-0.57) 10cm n=81 avoid, #4 (0.71,-1.18) 2cm n=32 traversable, #5 (0.52,-2.08) 6cm n=100 traversable, #6 (0.99,-2.97) 3cm n=37 traversable, #7 (0.67,-0.26) 10cm n=2 avoid
+[INFO] [1796137386.096952428] [traversability]: [depth] floor +0.003 m, #1 (-0.95,-0.92) 2cm n=5196 traversable, #2 (-0.72,-2.53) 5cm n=105 traversable, #3 (0.55,-0.77) 10cm n=79 avoid, #4 (0.70,-1.39) 2cm n=32 traversable, #5 (0.45,-2.27) 6cm n=95 traversable, #6 (0.88,-3.18) 3cm n=37 traversable, #7 (0.67,-0.26) 10cm n=2 avoid, #8 (0.74,-0.81) 10cm n=2 avoid
+[INFO] [1796137391.763996316] [traversability]: [depth] floor +0.003 m, #1 (-0.95,-0.95) 2cm n=5199 traversable, #2 (-0.74,-2.56) 5cm n=105 traversable, #3 (0.56,-0.82) 10cm n=80 avoid, #4 (0.69,-1.44) 2cm n=32 traversable, #5 (0.44,-2.32) 6cm n=97 traversable, #6 (0.85,-3.24) 3cm n=37 traversable, #7 (0.76,-0.55) 7cm n=174 caution, #8 (0.81,-0.85) 8cm n=2 caution, #9 (-0.96,-0.40) 2cm n=2824 caution, #10 (-0.14,-1.36) 5cm n=107 caution, #11 (1.59,-1.73) 1cm n=3 caution, #12 (1.58,-1.21) 5cm n=50 caution
+[INFO] [1796137397.028422815] [traversability]: [depth] floor +0.003 m, #1 (-0.95,-0.95) 2cm n=5199 traversable, #2 (-0.74,-2.56) 5cm n=105 traversable, #3 (0.56,-0.82) 10cm n=80 avoid, #4 (0.69,-1.44) 2cm n=32 traversable, #5 (0.44,-2.32) 6cm n=97 traversable, #6 (0.85,-3.24) 3cm n=37 traversable, #7 (0.79,-0.69) 6cm n=180 caution, #8 (0.80,-0.79) 7cm n=180 caution, #9 (-0.92,-0.50) 2cm n=2825 caution, #10 (-0.14,-1.49) 5cm n=109 caution, #11 (1.57,-1.94) 1cm n=4 caution, #12 (1.58,-1.41) 5cm n=48 caution
+[INFO] [1796137402.142751857] [traversability]: [depth] floor +0.003 m, #1 (-0.95,-0.95) 2cm n=5199 traversable, #2 (-0.74,-2.56) 5cm n=105 traversable, #3 (0.56,-0.82) 10cm n=80 avoid, #4 (0.69,-1.44) 2cm n=32 traversable, #5 (0.44,-2.32) 6cm n=97 traversable, #6 (0.85,-3.24) 3cm n=37 traversable, #7 (0.79,-0.69) 6cm n=180 caution, #8 (0.83,-0.91) 6cm n=176 caution, #9 (-0.88,-0.59) 2cm n=2823 caution, #10 (-0.14,-1.61) 5cm n=109 caution, #11 (1.55,-2.13) 1cm n=3 caution, #12 (1.59,-1.60) 5cm n=50 caution
+[INFO] [1796137406.453141918] [traversability]: track 9 (2 cm at -0.8,-0.6): step_over fragile=False name='cable' (17 s)
+[INFO] [1796137407.555654157] [traversability]: [depth] floor +0.003 m, #1 (-0.95,-0.95) 2cm n=5199 traversable, #2 (-0.74,-2.56) 5cm n=105 traversable, #3 (0.56,-0.82) 10cm n=80 avoid, #4 (0.69,-1.44) 2cm n=32 traversable, #5 (0.44,-2.32) 6cm n=97 traversable, #6 (0.85,-3.24) 3cm n=37 traversable, #7 (0.79,-0.69) 6cm n=180 caution, #8 (0.86,-1.02) 6cm n=178 caution, #9 (-0.83,-0.66) 2cm n=2824 traversable, #10 (-0.12,-1.70) 5cm n=109 caution, #11 (1.56,-2.25) 1cm n=4 caution, #12 (1.61,-1.73) 5cm n=49 caution
+[INFO] [1796137412.571759470] [traversability]: [depth] floor +0.003 m, #1 (-0.95,-0.95) 2cm n=5199 traversable, #2 (-0.74,-2.56) 5cm n=105 traversable, #3 (0.56,-0.82) 10cm n=80 avoid, #4 (0.69,-1.44) 2cm n=32 traversable, #5 (0.44,-2.32) 6cm n=97 traversable, #6 (0.85,-3.24) 3cm n=37 traversable, #7 (0.79,-0.69) 6cm n=180 caution, #8 (0.91,-1.09) 6cm n=176 caution, #9 (-0.78,-0.71) 2cm n=2824 traversable, #10 (-0.08,-1.75) 5cm n=108 caution, #11 (1.59,-2.33) 1cm n=2 caution, #12 (1.65,-1.80) 5cm n=49 caution
+[INFO] [1796137418.137933259] [traversability]: [depth] floor +0.003 m, #7 (0.79,-0.69) 6cm n=180 caution, #8 (0.96,-1.13) 6cm n=179 caution, #9 (-0.73,-0.76) 2cm n=2825 traversable, #10 (-0.02,-1.80) 5cm n=109 caution, #11 (1.65,-2.36) 1cm n=3 caution, #12 (1.70,-1.85) 5cm n=50 caution
+[INFO] [1796137423.527703826] [traversability]: [depth] floor +0.003 m, #7 (0.79,-0.69) 6cm n=180 caution, #8 (1.02,-1.17) 6cm n=180 caution, #9 (-0.67,-0.80) 2cm n=2825 traversable, #10 (0.03,-1.84) 5cm n=107 caution, #11 (1.70,-2.42) 1cm n=3 caution, #12 (1.76,-1.89) 5cm n=50 caution
+[INFO] [1796137424.779882882] [traversability]: track 10 (5 cm at 0.0,-1.9): step_over fragile=False name='small object' (18 s)
+[INFO] [1796137428.632082892] [traversability]: [depth] floor +0.003 m, #8 (1.07,-1.21) 6cm n=178 caution, #9 (-0.62,-0.84) 2cm n=2822 traversable, #10 (0.08,-1.88) 5cm n=108 traversable, #11 (1.76,-2.45) 1cm n=3 caution, #12 (1.81,-1.93) 5cm n=50 caution
+[INFO] [1796137434.028127121] [traversability]: [depth] floor +0.003 m, #8 (1.10,-1.24) 6cm n=180 caution, #9 (-0.59,-0.87) 2cm n=2824 traversable, #10 (0.12,-1.91) 5cm n=108 traversable, #11 (1.79,-2.48) 1cm n=4 caution, #12 (1.84,-1.96) 5cm n=50 caution
+[INFO] [1796137439.517528131] [traversability]: [depth] floor +0.003 m, #8 (1.14,-1.26) 6cm n=178 caution, #9 (-0.56,-0.89) 2cm n=2823 traversable, #10 (0.15,-1.93) 5cm n=109 traversable, #11 (1.82,-2.50) 1cm n=4 caution, #12 (1.87,-1.98) 5cm n=50 caution
+[INFO] [1796137442.791661929] [traversability]: track 8 (6 cm at 1.2,-1.3): step_over fragile=False name='cable' (18 s)
+[INFO] [1796137444.563936093] [traversability]: [depth] floor +0.003 m, #8 (1.16,-1.29) 6cm n=177 traversable, #9 (-0.53,-0.92) 2cm n=2825 traversable, #10 (0.18,-1.96) 5cm n=109 traversable, #11 (1.85,-2.53) 1cm n=4 caution, #12 (1.90,-2.01) 5cm n=49 caution
+[INFO] [1796137450.025726877] [traversability]: [depth] floor +0.003 m, #8 (1.21,-1.27) 6cm n=179 traversable, #9 (-0.49,-0.92) 2cm n=2825 traversable, #10 (0.23,-1.95) 5cm n=109 traversable, #11 (1.91,-2.50) 1cm n=4 caution, #12 (1.95,-1.98) 5cm n=50 caution
+[INFO] [1796137455.044723483] [traversability]: [depth] floor +0.003 m, #8 (1.23,-1.27) 6cm n=176 traversable, #9 (-0.47,-0.93) 2cm n=2824 traversable, #10 (0.26,-1.96) 5cm n=109 traversable, #11 (1.94,-2.51) 1cm n=3 caution, #12 (1.98,-1.98) 5cm n=50 caution
+[INFO] [1796137460.089942732] [traversability]: [depth] floor +0.003 m, #8 (1.26,-1.25) 6cm n=179 traversable, #9 (-0.45,-0.93) 2cm n=2824 traversable, #10 (0.29,-1.95) 5cm n=109 traversable, #11 (1.98,-2.47) 1cm n=3 caution, #12 (2.01,-1.95) 5cm n=50 caution
+[INFO] [1796137460.761744501] [traversability]: track 12 (5 cm at 2.0,-2.0): step_over fragile=False name='cable' (18 s)
+[INFO] [1796137465.112777903] [traversability]: [depth] floor +0.003 m, #8 (1.30,-1.18) 6cm n=176 traversable, #9 (-0.41,-0.91) 2cm n=2824 traversable, #10 (0.35,-1.91) 5cm n=109 traversable, #11 (2.05,-2.39) 1cm n=3 caution, #12 (2.08,-1.86) 5cm n=50 traversable
+[INFO] [1796137470.600006112] [traversability]: [depth] floor +0.003 m, #8 (1.38,-1.06) 6cm n=181 traversable, #9 (-0.35,-0.87) 2cm n=2825 traversable, #10 (0.46,-1.83) 5cm n=109 traversable, #11 (2.19,-2.21) 1cm n=4 caution, #12 (2.18,-1.69) 5cm n=49 traversable
+[INFO] [1796137476.035150072] [traversability]: [depth] floor +0.003 m, #8 (1.46,-0.90) 6cm n=179 traversable, #9 (-0.27,-0.82) 2cm n=2824 traversable, #10 (0.60,-1.73) 5cm n=108 traversable, #11 (2.34,-2.01) 1cm n=3 caution, #12 (2.30,-1.49) 5cm n=50 traversable
+[INFO] [1796137478.646717081] [traversability]: track 11 (1 cm at 2.4,-2.0): step_over fragile=False name='cable' (17 s)
+[INFO] [1796137481.093427961] [traversability]: [depth] floor +0.003 m, #8 (1.51,-0.82) 6cm n=179 traversable, #9 (-0.23,-0.79) 2cm n=2825 traversable, #10 (0.67,-1.67) 5cm n=109 traversable, #11 (2.43,-1.90) 1cm n=4 traversable, #12 (2.37,-1.37) 5cm n=49 traversable
+[INFO] [1796137486.611265411] [traversability]: [depth] floor +0.003 m, #8 (1.56,-0.73) 6cm n=181 traversable, #9 (-0.17,-0.77) 2cm n=2825 traversable, #10 (0.75,-1.61) 5cm n=109 traversable, #11 (2.52,-1.77) 1cm n=3 traversable, #12 (2.44,-1.26) 5cm n=50 traversable
+[INFO] [1796137491.700024195] [traversability]: [depth] floor +0.003 m, #8 (1.60,-0.66) 6cm n=179 traversable, #9 (-0.13,-0.74) 2cm n=2824 traversable, #10 (0.83,-1.56) 5cm n=109 traversable, #11 (2.59,-1.66) 1cm n=3 traversable, #12 (2.50,-1.16) 5cm n=49 traversable
+[INFO] [1796137497.018074162] [traversability]: [depth] floor +0.003 m, #8 (1.66,-0.56) 6cm n=180 traversable, #9 (-0.07,-0.71) 2cm n=2825 traversable, #10 (0.91,-1.49) 5cm n=109 traversable, #11 (2.68,-1.54) 1cm n=4 traversable, #12 (2.57,-1.03) 5cm n=49 traversable
+[INFO] [1796137502.054552602] [traversability]: [depth] floor +0.003 m, #8 (1.69,-0.49) 6cm n=178 traversable, #9 (-0.03,-0.69) 2cm n=2824 traversable, #10 (0.98,-1.45) 5cm n=108 traversable, #11 (2.74,-1.44) 1cm n=3 traversable, #12 (2.62,-0.94) 5cm n=50 traversable, #14 (1.92,-0.69) 2cm n=3 caution
+[INFO] [1796137507.618476908] [traversability]: [depth] floor +0.003 m, #8 (1.74,-0.41) 6cm n=177 traversable, #9 (0.02,-0.66) 2cm n=2824 traversable, #10 (1.05,-1.39) 5cm n=107 traversable, #11 (2.82,-1.33) 1cm n=3 traversable, #12 (2.68,-0.82) 5cm n=50 traversable, #14 (1.92,-0.69) 2cm n=3 caution
+[INFO] [1796137509.202970661] [traversability]: track 14 (2 cm at 1.9,-0.6): step_over fragile=False name='small object' (9 s)
+[INFO] [1796137513.042806755] [traversability]: [depth] floor +0.003 m, #8 (1.78,-0.32) 6cm n=178 traversable, #9 (0.07,-0.63) 2cm n=2824 traversable, #10 (1.13,-1.32) 5cm n=108 traversable, #11 (2.89,-1.20) 1cm n=4 traversable, #12 (2.74,-0.69) 5cm n=50 traversable, #14 (2.00,-0.53) 2cm n=4 traversable
+[INFO] [1796137518.088752579] [traversability]: [depth] floor +0.003 m, #8 (1.81,-0.24) 6cm n=178 traversable, #9 (0.11,-0.60) 2cm n=2824 traversable, #10 (1.18,-1.26) 5cm n=109 traversable, #11 (2.94,-1.09) 1cm n=2 traversable, #12 (2.78,-0.59) 5cm n=50 traversable, #14 (2.00,-0.53) 2cm n=4 traversable
+[INFO] [1796137523.559041548] [traversability]: [depth] floor +0.003 m, #8 (1.83,-0.17) 6cm n=174 traversable, #9 (0.15,-0.58) 2cm n=2823 traversable, #10 (1.23,-1.21) 5cm n=107 traversable, #11 (2.99,-1.00) 1cm n=3 traversable, #12 (2.81,-0.51) 5cm n=50 traversable, #14 (2.08,-0.34) 2cm n=4 traversable
+[INFO] [1796137529.123154399] [traversability]: [depth] floor +0.003 m, #8 (1.86,-0.09) 6cm n=178 traversable, #9 (0.19,-0.54) 2cm n=2825 traversable, #10 (1.29,-1.14) 5cm n=108 traversable, #11 (3.04,-0.87) 1cm n=4 traversable, #12 (2.85,-0.39) 5cm n=50 traversable, #14 (2.09,-0.32) 2cm n=4 traversable
+[INFO] [1796137534.637997317] [traversability]: [depth] floor +0.003 m, #8 (1.88,-0.04) 6cm n=177 traversable, #9 (0.21,-0.52) 2cm n=2823 traversable, #10 (1.33,-1.10) 5cm n=109 traversable, #11 (3.07,-0.80) 1cm n=4 traversable, #12 (2.87,-0.32) 5cm n=50 traversable, #14 (2.09,-0.32) 2cm n=4 traversable
+[INFO] [1796137540.047721529] [traversability]: [depth] floor +0.003 m, #8 (1.89,-0.00) 6cm n=177 traversable, #9 (0.23,-0.50) 2cm n=2824 traversable, #10 (1.35,-1.07) 5cm n=109 traversable, #11 (3.09,-0.75) 1cm n=3 traversable, #12 (2.88,-0.26) 5cm n=49 traversable, #14 (2.09,-0.32) 2cm n=4 traversable
+[INFO] [1796137545.102510248] [traversability]: [depth] floor +0.003 m, #8 (1.84,0.21) 6cm n=175 traversable, #9 (0.23,-0.41) 2cm n=2824 traversable, #10 (1.39,-0.89) 5cm n=108 traversable, #11 (3.10,-0.45) 1cm n=3 traversable, #12 (2.86,0.01) 5cm n=50 traversable, #14 (2.09,-0.32) 2cm n=4 traversable
+[INFO] [1796137550.539900791] [traversability]: [depth] floor +0.003 m, #8 (1.75,0.54) 6cm n=177 traversable, #9 (0.21,-0.26) 2cm n=2825 traversable, #10 (1.42,-0.60) 5cm n=109 traversable, #11 (3.07,0.03) 1cm n=3 traversable, #12 (2.77,0.47) 5cm n=48 traversable, #14 (2.09,-0.32) 2cm n=4 traversable, #15 (2.07,0.35) 2cm n=3 caution
+[INFO] [1796137555.272848722] [traversability]: track 15 (2 cm at 2.1,0.4): step_over fragile=False name='cable' (9 s)
+[INFO] [1796137555.631881374] [traversability]: [depth] floor +0.003 m, #8 (1.62,0.86) 6cm n=179 traversable, #9 (0.18,-0.11) 2cm n=2824 traversable, #10 (1.42,-0.31) 5cm n=108 traversable, #11 (2.99,0.50) 1cm n=4 traversable, #12 (2.64,0.90) 5cm n=47 traversable, #15 (2.07,0.35) 2cm n=3 traversable
+[INFO] [1796137561.022306670] [traversability]: [depth] floor +0.003 m, #8 (1.45,1.18) 6cm n=175 traversable, #9 (0.13,0.04) 2cm n=2824 traversable, #10 (1.39,-0.02) 5cm n=107 traversable, #11 (2.85,0.98) 1cm n=3 traversable, #12 (2.46,1.33) 5cm n=49 traversable, #15 (2.07,0.35) 2cm n=3 traversable
+[INFO] [1796137566.042107823] [traversability]: [depth] floor +0.003 m, #8 (1.25,1.45) 6cm n=179 traversable, #9 (0.07,0.18) 2cm n=2825 traversable, #10 (1.33,0.26) 5cm n=108 traversable, #11 (2.67,1.42) 1cm n=4 traversable, #12 (2.25,1.72) 5cm n=50 traversable, #15 (2.07,0.35) 2cm n=3 traversable, #17 (1.61,1.38) 2cm n=4 caution
+[INFO] [1796137571.045057216] [traversability]: [depth] floor +0.003 m, #8 (1.06,1.68) 6cm n=180 traversable, #9 (0.01,0.30) 2cm n=2825 traversable, #10 (1.25,0.50) 5cm n=109 traversable, #11 (2.47,1.78) 1cm n=3 traversable, #12 (2.02,2.05) 5cm n=50 traversable, #15 (2.07,0.35) 2cm n=3 traversable, #17 (1.61,1.38) 2cm n=4 caution
+[INFO] [1796137572.747523667] [traversability]: track 17 (2 cm at 1.6,1.4): step_over fragile=False name='cable' (9 s)
+[INFO] [1796137576.577736584] [traversability]: [depth] floor +0.003 m, #8 (0.79,1.94) 6cm n=178 traversable, #9 (-0.08,0.44) 2cm n=2824 traversable, #10 (1.13,0.79) 5cm n=108 traversable, #11 (2.18,2.21) 1cm n=3 traversable, #12 (1.70,2.42) 5cm n=49 traversable, #15 (2.07,0.35) 2cm n=3 traversable, #17 (1.61,1.38) 2cm n=4 traversable
+[INFO] [1796137582.067331122] [traversability]: [depth] floor +0.003 m, #8 (0.51,2.15) 6cm n=181 traversable, #9 (-0.18,0.56) 2cm n=2823 traversable, #10 (0.98,1.05) 5cm n=109 traversable, #11 (1.86,2.59) 1cm n=4 traversable, #12 (1.36,2.74) 5cm n=49 traversable, #17 (1.61,1.38) 2cm n=4 traversable
+[INFO] [1796137587.610401175] [traversability]: [depth] floor +0.003 m, #8 (0.25,2.32) 6cm n=177 traversable, #9 (-0.27,0.67) 2cm n=2823 traversable, #10 (0.83,1.28) 5cm n=108 traversable, #11 (1.55,2.89) 1cm n=4 traversable, #12 (1.03,2.99) 5cm n=50 traversable, #17 (1.61,1.38) 2cm n=4 traversable
+[INFO] [1796137593.031316332] [traversability]: [depth] floor +0.003 m, #8 (0.22,2.33) 6cm n=178 traversable, #9 (-0.28,0.68) 2cm n=2824 traversable, #10 (0.82,1.30) 5cm n=109 traversable, #11 (1.51,2.92) 1cm n=4 traversable, #12 (1.00,3.01) 5cm n=50 traversable, #17 (1.61,1.38) 2cm n=4 traversable, #19 (0.08,1.00) 10cm n=526 avoid, #20 (0.52,0.53) 2cm n=340 caution
+[INFO] [1796137598.047962341] [traversability]: [depth] floor +0.003 m, #8 (0.22,2.33) 6cm n=178 traversable, #9 (-0.28,0.68) 2cm n=2824 traversable, #10 (0.82,1.30) 5cm n=109 traversable, #11 (1.51,2.92) 1cm n=4 traversable, #12 (1.00,3.01) 5cm n=50 traversable, #19 (0.14,0.95) 10cm n=555 avoid, #20 (0.56,0.46) 2cm n=455 caution
+[INFO] [1796137598.996388197] [traversability]: track 20 (2 cm at 0.6,0.5): step_over fragile=False name='tool box' (9 s)
+[INFO] [1796137603.089155678] [traversability]: [depth] floor +0.003 m, #8 (0.22,2.33) 6cm n=178 traversable, #9 (-0.28,0.68) 2cm n=2824 traversable, #10 (0.82,1.30) 5cm n=109 traversable, #11 (1.51,2.92) 1cm n=4 traversable, #12 (1.00,3.01) 5cm n=50 traversable, #19 (0.14,1.02) 10cm n=556 avoid, #20 (0.58,0.54) 2cm n=457 traversable
+[INFO] [1796137608.546201733] [traversability]: [depth] floor +0.003 m, #8 (0.22,2.33) 6cm n=178 traversable, #9 (-0.28,0.68) 2cm n=2824 traversable, #10 (0.82,1.30) 5cm n=109 traversable, #11 (1.51,2.92) 1cm n=4 traversable, #12 (1.00,3.01) 5cm n=50 traversable, #19 (0.18,1.09) 10cm n=556 avoid, #20 (0.61,0.61) 2cm n=457 traversable
+[INFO] [1796137613.561954844] [traversability]: [depth] floor +0.003 m, #8 (0.22,2.33) 6cm n=178 traversable, #9 (-0.28,0.68) 2cm n=2824 traversable, #10 (0.82,1.30) 5cm n=109 traversable, #11 (1.51,2.92) 1cm n=4 traversable, #12 (1.00,3.01) 5cm n=50 traversable, #19 (0.21,1.13) 10cm n=556 avoid, #20 (0.64,0.65) 2cm n=457 traversable
+[INFO] [1796137619.062664177] [traversability]: [depth] floor +0.003 m, #19 (0.25,1.20) 10cm n=556 avoid, #20 (0.69,0.72) 2cm n=456 traversable
+[INFO] [1796137624.678838329] [traversability]: [depth] floor +0.003 m, #19 (0.30,1.25) 10cm n=556 avoid, #20 (0.73,0.76) 2cm n=457 traversable
+[INFO] [1796137630.055991268] [traversability]: [depth] floor +0.003 m, #19 (0.33,1.27) 10cm n=556 avoid, #20 (0.75,0.78) 2cm n=456 traversable
+[INFO] [1796137635.073772367] [traversability]: [depth] floor +0.003 m, #19 (0.36,1.30) 10cm n=555 avoid, #20 (0.79,0.81) 2cm n=457 traversable
+[INFO] [1796137640.089515085] [traversability]: [depth] floor +0.003 m, #19 (0.40,1.31) 10cm n=556 avoid, #20 (0.81,0.81) 2cm n=457 traversable
+floor +0.003 m, #1 (-0.88,-0.82) 2cm n=6881 traversable, #2 (-0.54,-2.42) 5cm n=91 traversable, #3 (0.61,-0.57) 10cm n=106 avoid, #4 (0.89,-0.86) 6cm n=164 traversable, #5 (0.59,-2.08) 6cm n=107 traversable, #6 (1.10,-2.98) 5cm n=44 traversable, #9 (0.79,-1.21) 2cm n=50 traversable, #12 (0.75,-2.21) 2cm n=5 traversable, #14 (-0.74,-0.65) 2cm n=1069 caution, #15 (-0.03,-1.55) 5cm n=124 caution, #16 (1.68,-1.97) 1cm n=3 caution, #17 (1.69,-1.45) 4cm n=62 caution
+[INFO] [1796137415.595250905] [traversability]: track 14 (2 cm at -0.7,-0.7): avoid fragile=True name='phone' (16 s)
+[INFO] [1796137420.656717316] [traversability]: [depth] floor +0.003 m, #1 (-0.88,-0.82) 2cm n=6881 traversable, #2 (-0.54,-2.42) 5cm n=91 traversable, #3 (0.61,-0.57) 10cm n=106 avoid, #4 (0.95,-0.90) 6cm n=167 traversable, #5 (0.59,-2.08) 6cm n=107 traversable, #6 (1.10,-2.98) 5cm n=44 traversable, #9 (0.79,-1.21) 2cm n=50 traversable, #12 (0.75,-2.21) 2cm n=5 traversable, #14 (-0.69,-0.69) 2cm n=1070 avoid, #15 (0.02,-1.59) 5cm n=124 caution, #16 (1.74,-2.01) 1cm n=3 caution, #17 (1.75,-1.49) 4cm n=63 caution
+[INFO] [1796137425.677065634] [traversability]: [depth] floor +0.003 m, #1 (-0.88,-0.82) 2cm n=6881 traversable, #2 (-0.54,-2.42) 5cm n=91 traversable, #3 (0.61,-0.57) 10cm n=106 avoid, #4 (1.00,-0.94) 6cm n=162 traversable, #5 (0.59,-2.08) 6cm n=107 traversable, #6 (1.10,-2.98) 5cm n=44 traversable, #9 (0.79,-1.21) 2cm n=50 traversable, #14 (-0.64,-0.73) 2cm n=1069 avoid, #15 (0.07,-1.63) 5cm n=124 caution, #16 (1.79,-2.05) 1cm n=3 caution, #17 (1.80,-1.53) 4cm n=60 caution
+[INFO] [1796137430.703262201] [traversability]: [depth] floor +0.003 m, #4 (1.04,-0.97) 6cm n=167 traversable, #14 (-0.60,-0.76) 2cm n=1070 avoid, #15 (0.11,-1.66) 5cm n=124 caution, #16 (1.83,-2.08) 1cm n=2 caution, #17 (1.84,-1.56) 4cm n=63 caution
+[INFO] [1796137433.681202003] [traversability]: track 15 (5 cm at 0.1,-1.7): step_over fragile=False name='small object' (18 s)
+[INFO] [1796137435.705950588] [traversability]: [depth] floor +0.003 m, #4 (1.07,-1.00) 6cm n=163 traversable, #14 (-0.57,-0.79) 2cm n=1070 avoid, #15 (0.15,-1.69) 5cm n=123 traversable, #16 (1.86,-2.11) 1cm n=3 caution, #17 (1.87,-1.59) 4cm n=63 caution
+[INFO] [1796137440.795057313] [traversability]: [depth] floor +0.003 m, #4 (1.10,-1.02) 6cm n=163 traversable, #14 (-0.53,-0.81) 2cm n=1070 avoid, #15 (0.18,-1.71) 5cm n=124 traversable, #16 (1.89,-2.13) 1cm n=3 caution, #17 (1.90,-1.61) 4cm n=62 caution
+[INFO] [1796137446.313761700] [traversability]: [depth] floor +0.003 m, #4 (1.13,-1.04) 6cm n=163 traversable, #14 (-0.50,-0.83) 2cm n=1069 avoid, #15 (0.21,-1.73) 5cm n=124 traversable, #16 (1.93,-2.14) 1cm n=3 caution, #17 (1.94,-1.62) 4cm n=62 caution
+[INFO] [1796137451.628904173] [traversability]: [depth] floor +0.003 m, #4 (1.17,-1.02) 6cm n=167 traversable, #14 (-0.47,-0.84) 2cm n=1070 avoid, #15 (0.25,-1.72) 5cm n=124 traversable, #16 (1.98,-2.11) 1cm n=3 caution, #17 (1.98,-1.59) 4cm n=63 caution
+[INFO] [1796137451.902403236] [traversability]: track 17 (4 cm at 2.0,-1.6): step_over fragile=False name='cable' (18 s)
+[INFO] [1796137456.642635388] [traversability]: [depth] floor +0.003 m, #4 (1.20,-1.02) 6cm n=167 traversable, #14 (-0.44,-0.85) 2cm n=1070 avoid, #15 (0.29,-1.73) 5cm n=124 traversable, #16 (2.01,-2.11) 1cm n=2 caution, #17 (2.01,-1.59) 4cm n=63 traversable
+[INFO] [1796137461.872124449] [traversability]: [depth] floor +0.003 m, #4 (1.21,-1.01) 6cm n=167 traversable, #14 (-0.43,-0.85) 2cm n=1070 avoid, #15 (0.30,-1.72) 5cm n=124 traversable, #16 (2.03,-2.10) 1cm n=2 caution, #17 (2.02,-1.57) 4cm n=63 traversable
+[INFO] [1796137467.201791706] [traversability]: [depth] floor +0.003 m, #4 (1.27,-0.89) 6cm n=165 traversable, #14 (-0.38,-0.81) 2cm n=1070 avoid, #15 (0.40,-1.64) 5cm n=124 traversable, #16 (2.14,-1.92) 1cm n=2 caution, #17 (2.11,-1.41) 4cm n=62 traversable
+[INFO] [1796137469.706025855] [traversability]: track 16 (1 cm at 2.2,-1.9): step_over fragile=False name='cable' (18 s)
+[INFO] [1796137472.645658269] [traversability]: [depth] floor +0.003 m, #4 (1.33,-0.76) 6cm n=164 traversable, #14 (-0.32,-0.77) 2cm n=1070 avoid, #15 (0.50,-1.56) 5cm n=124 traversable, #16 (2.26,-1.76) 1cm n=3 traversable, #17 (2.20,-1.24) 4cm n=62 traversable
+[INFO] [1796137477.667383750] [traversability]: [depth] floor +0.003 m, #4 (1.38,-0.65) 6cm n=166 traversable, #14 (-0.26,-0.73) 2cm n=1069 avoid, #15 (0.59,-1.49) 5cm n=124 traversable, #16 (2.35,-1.60) 1cm n=2 traversable, #17 (2.27,-1.09) 4cm n=62 traversable
+[INFO] [1796137482.676139496] [traversability]: [depth] floor +0.003 m, #4 (1.43,-0.55) 6cm n=166 traversable, #14 (-0.21,-0.70) 2cm n=1070 avoid, #15 (0.67,-1.42) 5cm n=124 traversable, #16 (2.44,-1.47) 1cm n=2 traversable, #17 (2.34,-0.96) 4cm n=61 traversable
+[INFO] [1796137487.944627826] [traversability]: [depth] floor +0.003 m, #4 (1.46,-0.49) 6cm n=164 traversable, #14 (-0.17,-0.68) 2cm n=1070 avoid, #15 (0.73,-1.38) 5cm n=123 traversable, #16 (2.50,-1.38) 1cm n=2 traversable, #17 (2.38,-0.87) 4cm n=63 traversable
+[INFO] [1796137493.149259121] [traversability]: [depth] floor +0.003 m, #4 (1.51,-0.39) 6cm n=167 traversable, #14 (-0.12,-0.65) 2cm n=1070 avoid, #15 (0.81,-1.31) 5cm n=122 traversable, #16 (2.58,-1.24) 1cm n=2 traversable, #17 (2.44,-0.74) 4cm n=63 traversable
+[INFO] [1796137498.208632371] [traversability]: [depth] floor +0.003 m, #4 (1.55,-0.33) 6cm n=165 traversable, #14 (-0.08,-0.62) 2cm n=1070 avoid, #15 (0.87,-1.26) 5cm n=124 traversable, #16 (2.61,-1.18) 1cm n=3 traversable, #17 (2.49,-0.65) 4cm n=61 traversable
+[INFO] [1796137503.687480362] [traversability]: [depth] floor +0.003 m, #4 (1.58,-0.25) 6cm n=162 traversable, #14 (-0.03,-0.60) 2cm n=1069 avoid, #15 (0.94,-1.20) 5cm n=124 traversable, #16 (2.70,-1.03) 1cm n=3 traversable, #17 (2.53,-0.54) 4cm n=62 traversable
+[INFO] [1796137509.140066872] [traversability]: [depth] floor +0.003 m, #4 (1.62,-0.17) 6cm n=166 traversable, #14 (0.02,-0.57) 2cm n=1070 avoid, #15 (1.00,-1.15) 5cm n=124 traversable, #16 (2.75,-0.92) 1cm n=2 traversable, #17 (2.58,-0.43) 4cm n=63 traversable
+[INFO] [1796137514.144135590] [traversability]: [depth] floor +0.003 m, #4 (1.65,-0.09) 6cm n=165 traversable, #14 (0.06,-0.54) 2cm n=1070 avoid, #15 (1.06,-1.09) 5cm n=124 traversable, #16 (2.81,-0.80) 1cm n=3 traversable, #17 (2.61,-0.32) 4cm n=62 traversable
+[INFO] [1796137519.211053010] [traversability]: [depth] floor +0.003 m, #4 (1.67,-0.02) 6cm n=163 traversable, #14 (0.10,-0.51) 2cm n=1067 avoid, #15 (1.12,-1.03) 5cm n=124 traversable, #16 (2.85,-0.70) 1cm n=3 traversable, #17 (2.64,-0.22) 4cm n=61 traversable
+[INFO] [1796137524.639207173] [traversability]: [depth] floor +0.003 m, #4 (1.69,0.05) 6cm n=164 traversable, #14 (0.13,-0.48) 2cm n=1069 avoid, #15 (1.16,-0.98) 5cm n=124 traversable, #16 (2.89,-0.60) 1cm n=2 traversable, #17 (2.67,-0.13) 4cm n=63 traversable
+[INFO] [1796137529.701392724] [traversability]: [depth] floor +0.003 m, #4 (1.71,0.12) 6cm n=164 traversable, #14 (0.16,-0.46) 2cm n=1069 avoid, #15 (1.21,-0.92) 5cm n=122 traversable, #16 (2.92,-0.50) 1cm n=2 traversable, #17 (2.69,-0.04) 4cm n=63 traversable
+[INFO] [1796137535.141382055] [traversability]: [depth] floor +0.003 m, #4 (1.72,0.16) 6cm n=166 traversable, #14 (0.18,-0.44) 2cm n=1070 avoid, #15 (1.24,-0.89) 5cm n=124 traversable, #16 (2.94,-0.43) 1cm n=3 traversable, #17 (2.70,0.03) 4cm n=62 traversable
+[INFO] [1796137540.744304504] [traversability]: [depth] floor +0.003 m, #4 (1.73,0.20) 6cm n=166 traversable, #14 (0.20,-0.42) 2cm n=1070 avoid, #15 (1.26,-0.86) 5cm n=123 traversable, #16 (2.95,-0.38) 1cm n=2 traversable, #17 (2.71,0.08) 4cm n=62 traversable
+[INFO] [1796137546.272562535] [traversability]: [depth] floor +0.003 m, #4 (1.65,0.45) 6cm n=164 traversable, #14 (0.19,-0.30) 2cm n=1069 avoid, #15 (1.28,-0.64) 5cm n=124 traversable, #16 (2.93,-0.01) 1cm n=2 traversable, #17 (2.64,0.42) 4cm n=61 traversable
+[INFO] [1796137551.662816664] [traversability]: [depth] floor +0.003 m, #4 (1.52,0.79) 6cm n=166 traversable, #14 (0.16,-0.14) 2cm n=1070 avoid, #15 (1.29,-0.34) 5cm n=124 traversable, #16 (2.84,0.48) 1cm n=3 traversable, #17 (2.51,0.88) 4cm n=63 traversable
+[INFO] [1796137557.183637094] [traversability]: [depth] floor +0.003 m, #4 (1.34,1.11) 6cm n=163 traversable, #14 (0.11,0.01) 2cm n=1070 avoid, #15 (1.25,-0.04) 5cm n=124 traversable, #16 (2.70,0.97) 1cm n=3 traversable, #17 (2.31,1.32) 4cm n=62 traversable
+[INFO] [1796137562.646828484] [traversability]: [depth] floor +0.003 m, #4 (1.15,1.38) 6cm n=164 traversable, #14 (0.05,0.15) 2cm n=1070 avoid, #15 (1.19,0.23) 5cm n=123 traversable, #16 (2.52,1.39) 1cm n=3 traversable, #17 (2.09,1.70) 4cm n=62 traversable
+[INFO] [1796137567.651865570] [traversability]: [depth] floor +0.003 m, #4 (0.96,1.60) 6cm n=162 traversable, #14 (-0.01,0.27) 2cm n=1069 avoid, #15 (1.12,0.46) 5cm n=124 traversable, #16 (2.33,1.73) 1cm n=3 traversable, #17 (1.86,2.02) 4cm n=62 traversable
+[INFO] [1796137572.718516922] [traversability]: [depth] floor +0.003 m, #4 (0.73,1.82) 6cm n=164 traversable, #14 (-0.09,0.39) 2cm n=1070 avoid, #15 (1.01,0.70) 5cm n=123 traversable, #16 (2.06,2.11) 1cm n=2 traversable, #17 (1.58,2.33) 4cm n=63 traversable
+[INFO] [1796137578.114333364] [traversability]: [depth] floor +0.003 m, #4 (0.45,2.03) 6cm n=165 traversable, #14 (-0.19,0.51) 2cm n=1070 avoid, #15 (0.87,0.95) 5cm n=123 traversable, #16 (1.74,2.49) 1cm n=2 traversable, #17 (1.24,2.64) 4cm n=62 traversable
+[INFO] [1796137583.139806264] [traversability]: [depth] floor +0.003 m, #4 (0.19,2.19) 6cm n=167 traversable, #14 (-0.28,0.62) 2cm n=1069 avoid, #15 (0.72,1.17) 5cm n=124 traversable, #16 (1.42,2.79) 1cm n=3 traversable, #17 (0.91,2.89) 4cm n=62 traversable
+[INFO] [1796137588.161975110] [traversability]: [depth] floor +0.003 m, #4 (-0.04,2.32) 6cm n=165 traversable, #14 (-0.36,0.70) 2cm n=1070 avoid, #15 (0.58,1.34) 5cm n=124 traversable, #16 (1.12,3.02) 1cm n=2 traversable, #17 (0.61,3.07) 4cm n=60 traversable
+[INFO] [1796137593.245436418] [traversability]: [depth] floor +0.003 m, #4 (-0.28,2.43) 6cm n=162 traversable, #14 (-0.45,0.80) 2cm n=1070 avoid, #15 (0.43,1.53) 5cm n=121 traversable, #16 (0.80,3.25) 1cm n=3 traversable, #17 (0.28,3.25) 4cm n=63 traversable
+[INFO] [1796137598.648949519] [traversability]: [depth] floor +0.003 m, #4 (-0.28,2.43) 6cm n=162 traversable, #14 (-0.45,0.80) 2cm n=1070 avoid, #15 (0.43,1.53) 5cm n=121 traversable, #16 (0.80,3.25) 1cm n=3 traversable, #17 (0.28,3.25) 4cm n=63 traversable, #20 (0.14,0.95) 10cm n=555 avoid, #21 (0.56,0.46) 2cm n=455 caution
+[INFO] [1796137603.659766011] [traversability]: [depth] floor +0.003 m, #4 (-0.28,2.43) 6cm n=162 traversable, #14 (-0.45,0.80) 2cm n=1070 avoid, #15 (0.43,1.53) 5cm n=121 traversable, #16 (0.80,3.25) 1cm n=3 traversable, #17 (0.28,3.25) 4cm n=63 traversable, #20 (0.15,1.03) 10cm n=556 avoid, #21 (0.58,0.55) 2cm n=457 caution
+[INFO] [1796137608.184697449] [traversability]: track 21 (2 cm at 0.6,0.6): step_over fragile=False name='tool box' (14 s)
+[INFO] [1796137609.167433019] [traversability]: [depth] floor +0.003 m, #4 (-0.28,2.43) 6cm n=162 traversable, #14 (-0.45,0.80) 2cm n=1070 avoid, #15 (0.43,1.53) 5cm n=121 traversable, #16 (0.80,3.25) 1cm n=3 traversable, #17 (0.28,3.25) 4cm n=63 traversable, #20 (0.18,1.09) 10cm n=556 avoid, #21 (0.62,0.61) 2cm n=457 traversable
+[INFO] [1796137614.646367252] [traversability]: [depth] floor +0.003 m, #4 (-0.28,2.43) 6cm n=162 traversable, #14 (-0.45,0.80) 2cm n=1070 avoid, #15 (0.43,1.53) 5cm n=121 traversable, #16 (0.80,3.25) 1cm n=3 traversable, #17 (0.28,3.25) 4cm n=63 traversable, #20 (0.22,1.15) 10cm n=556 avoid, #21 (0.65,0.67) 2cm n=457 traversable
+[INFO] [1796137619.681958924] [traversability]: [depth] floor +0.003 m, #4 (-0.28,2.43) 6cm n=162 traversable, #14 (-0.45,0.80) 2cm n=1070 avoid, #15 (0.43,1.53) 5cm n=121 traversable, #16 (0.80,3.25) 1cm n=3 traversable, #17 (0.28,3.25) 4cm n=63 traversable, #20 (0.26,1.21) 10cm n=556 avoid, #21 (0.69,0.73) 2cm n=457 traversable
+[INFO] [1796137624.737298216] [traversability]: [depth] floor +0.003 m, #20 (0.30,1.25) 10cm n=556 avoid, #21 (0.73,0.76) 2cm n=457 traversable
+[INFO] [1796137630.159113570] [traversability]: [depth] floor +0.003 m, #20 (0.33,1.27) 10cm n=556 avoid, #21 (0.75,0.78) 2cm n=456 traversable
+[INFO] [1796137635.715721373] [traversability]: [depth] floor +0.003 m, #20 (0.37,1.30) 10cm n=556 avoid, #21 (0.79,0.81) 2cm n=456 traversable
+[INFO] [1796137641.176861390] [traversability]: [depth] floor +0.003 m, #20 (0.40,1.31) 10cm n=556 avoid, #21 (0.82,0.81) 2cm n=457 traversable
+[INFO] [1796137646.724395045] [traversability]: [depth] floor +0.003 m, #20 (0.37,1.34) 10cm n=555 avoid, #21 (0.80,0.85) 2cm n=457 traversable
+[INFO] [1796137651.898338563] [traversability]: [depth] floor +0.003 m, #20 (0.24,1.44) 10cm n=556 avoid, #21 (0.71,1.00) 2cm n=457 traversable
+[INFO] [1796137657.197078499] [traversability]: [depth] floor +0.003 m, #20 (0.10,1.53) 10cm n=556 avoid, #21 (0.61,1.13) 2cm n=457 traversable
+[INFO] [1796137662.663682119] [traversability]: [depth] floor +0.003 m, #20 (-0.07,1.61) 10cm n=556 avoid, #21 (0.48,1.27) 2cm n=457 traversable
+[INFO] [1796137667.780613747] [traversability]: [depth] floor +0.003 m, #20 (-0.21,1.66) 10cm n=556 avoid, #21 (0.36,1.37) 2cm n=457 traversable
+[INFO] [1796137673.198560608] [traversability]: [depth] floor +0.003 m, #20 (-0.38,1.71) 10cm n=556 avoid, #21 (0.23,1.48) 2cm n=457 traversable
+[INFO] [1796137678.223833700] [traversability]: [depth] floor +0.003 m, #20 (-0.53,1.74) 10cm n=556 avoid, #21 (0.10,1.56) 2cm n=457 traversable
+[INFO] [1796137684.053696451] [traversability]: [depth] floor +0.003 m, #20 (-0.57,1.74) 10cm n=556 avoid, #21 (0.05,1.59) 2cm n=457 traversable
+[INFO] [1796137689.318126423] [traversability]: [depth] floor +0.003 m, #20 (-0.61,1.75) 10cm n=556 avoid, #21 (0.02,1.60) 2cm n=457 traversable
+[INFO] [1796137694.749248049] [traversability]: [depth] floor +0.003 m, #20 (-0.72,1.76) 10cm n=555 avoid, #21 (-0.08,1.65) 2cm n=456 traversable
+[INFO] [1796137700.175601590] [traversability]: [depth] floor +0.003 m, #20 (-0.89,1.76) 10cm n=555 avoid, #21 (-0.24,1.71) 2cm n=456 traversable
+[INFO] [1796137705.198220201] [traversability]: [depth] floor +0.003 m, #20 (-1.03,1.75) 10cm n=556 avoid, #21 (-0.38,1.75) 2cm n=456 traversable
+[INFO] [1796137710.747788610] [traversability]: [depth] floor +0.003 m, #20 (-1.21,1.72) 10cm n=556 avoid, #21 (-0.56,1.79) 2cm n=457 traversable
+[INFO] [1796137716.227593011] [traversability]: [depth] floor +0.003 m, #20 (-1.40,1.66) 10cm n=556 avoid, #21 (-0.77,1.81) 2cm n=457 traversable
+[INFO] [1796137721.783171549] [traversability]: [depth] floor +0.003 m, #20 (-1.57,1.60) 10cm n=556 avoid, #21 (-0.96,1.82) 2cm n=456 traversable
+[INFO] [1796137727.201687057] [traversability]: [depth] floor +0.003 m, #20 (-1.73,1.53) 10cm n=556 avoid, #21 (-1.14,1.80) 2cm n=455 traversable
+[INFO] [1796137732.679227224] [traversability]: [depth] floor +0.003 m, #20 (-1.88,1.44) 10cm n=556 avoid, #21 (-1.33,1.77) 2cm n=456 traversable
+[INFO] [1796137738.194415932] [traversability]: [depth] floor +0.003 m, #20 (-2.05,1.34) 10cm n=556 avoid, #21 (-1.53,1.73) 2cm n=457 traversable
+[INFO] [1796137743.344312767] [traversability]: [depth] floor +0.003 m, #20 (-2.07,1.32) 10cm n=556 avoid, #21 (-1.56,1.72) 2cm n=456 traversable
+[INFO] [1796137748.810466947] [traversability]: [depth] floor +0.003 m, #20 (-2.07,1.32) 10cm n=556 avoid, #21 (-1.56,1.72) 2cm n=456 traversable
+[INFO] [1796137754.237008822] [traversability]: [depth] floor +0.003 m, #20 (-2.07,1.32) 10cm n=556 avoid, #21 (-1.56,1.72) 2cm n=456 traversable
+[INFO] [1796137759.256903000] [traversability]: [depth] floor +0.003 m, #20 (-2.07,1.32) 10cm n=556 avoid, #21 (-1.56,1.72) 2cm n=456 traversable
+[INFO] [1796137764.684295725] [traversability]: [depth] floor +0.003 m, #20 (-2.07,1.32) 10cm n=556 avoid, #21 (-1.56,1.72) 2cm n=456 traversable
+[INFO] [1796137769.697122181] [traversability]: [depth] floor +0.003 m, no objects
+[INFO] [1796137775.155656646] [traversability]: [depth] floor +0.003 m, no objects
+[INFO] [1796137780.176889264] [traversability]: [depth] floor +0.003 m, no objects
+[INFO] [1796137785.319055393] [traversability]: [depth] floor +0.003 m, no objects
+[INFO] [1796137790.654724538] [traversability]: [depth] floor +0.003 m, no objects
+[INFO] [1796137795.799923978] [traversability]: [depth] floor +0.003 m, no objects
+[INFO] [1796137801.213373382] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137806.235826251] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137811.251546459] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137816.768800456] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137822.155821138] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137827.238871001] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137832.728396185] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137838.230032614] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137843.474051852] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137848.740304686] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137853.767815789] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137859.160206772] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137864.679653530] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137869.778287821] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137875.180883296] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137880.247176504] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137885.717160999] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137891.415198201] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137896.769690440] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137901.772300417] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137907.318368245] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137912.663775119] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137917.785538218] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137923.198429187] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137928.204798483] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137933.720939909] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137938.756705167] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137944.185187091] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137949.713788700] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137955.236672561] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137960.248483974] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137965.751071465] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137971.190796399] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137976.238074644] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137981.727690512] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137986.762611257] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137991.766604446] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796137997.155777633] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138002.172999138] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138007.213669129] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138012.281093028] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138017.691768606] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138022.749786068] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138028.281901502] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138033.736219913] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138039.165170357] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138044.208924219] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138049.657187058] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138055.180275031] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138060.201959365] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138065.228884285] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138070.721366230] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138075.873182921] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138081.194451113] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138086.651105295] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138091.798828552] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138097.250087320] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138102.828333399] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138107.849876785] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138113.190754646] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138118.211038550] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138123.298062882] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138128.686072732] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138133.717972552] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138139.010462944] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138144.243788256] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138149.694167313] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138154.799790488] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138160.222633720] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138165.675009451] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138171.171791744] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138176.186236481] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138181.194136433] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138186.336375404] [traversability]: [depth] floor +0.002 m, no objects
+[INFO] [1796138191.761115990] [traversability]: [depth] floor +0.002 m, no objects
